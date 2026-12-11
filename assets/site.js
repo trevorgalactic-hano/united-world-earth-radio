@@ -54,13 +54,18 @@
   apply();
   document.addEventListener("DOMContentLoaded", function () {
     apply();
-    var host = document.querySelector(".header-in") || document.querySelector(".site-header");
+    /* Trevor, Dec 11, 2026: the light/dark switch lives at the bottom of
+       the website — a moon for dark, a circle for light. */
+    var host = document.querySelector(".site-footer") || document.querySelector("footer");
     if (!host || host.querySelector(".theme-toggle")) { return; }
+    var row = document.createElement("div");
+    row.className = "theme-row";
+    host.appendChild(row);
     var b = document.createElement("button");
     b.type = "button";
     b.className = "theme-toggle";
     function label() {
-      b.textContent = theme === "light" ? "Dark" : "Light";
+      b.textContent = theme === "light" ? "\u263E Dark" : "\u25EF Light";
       b.setAttribute("aria-label", "Switch to " + (theme === "light" ? "dark" : "light") + " mode — black on white, or white on black");
     }
     label();
@@ -68,6 +73,6 @@
       theme = theme === "light" ? "dark" : "light";
       save(theme); apply(); label();
     });
-    host.appendChild(b);
+    row.appendChild(b);
   });
 })();
