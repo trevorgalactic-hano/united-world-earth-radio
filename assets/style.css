@@ -491,6 +491,11 @@ body.uwe-light .btn:hover{color:#f7f7f7}
 body.uwe-light .btn.ghost{color:var(--ink)}
 body.uwe-light .unit-toggle button[aria-pressed="true"]{color:#f7f7f7}
 body.uwe-light .wx-error{border-color:#242424;background:rgba(0,0,0,.04)}
+.agree-details{margin:4px 0 12px}
+.agree-details summary{cursor:pointer;letter-spacing:.06em}
+.agree-text{border:1px solid var(--panel-line);border-radius:8px;padding:10px 14px;margin-top:8px}
+.agree-text p{margin:6px 0;line-height:1.55}
+.theme-row{text-align:center;padding:14px 0 4px}
 .theme-toggle{
   background:none;border:1px solid var(--panel-line);border-radius:8px;
   color:var(--ink);font-size:13px;letter-spacing:.18em;text-transform:uppercase;
@@ -546,3 +551,7 @@ body.uwe-light .bub-tab.is-on{background:#0b0b0b;color:#f7f7f7}
   .uwe-bubble{animation:none}
   .uwe-bubble-emblem{animation:none}
 }
+
+/* ---------- radio: segment list ---------- */
+.seg-btn{display:flex;justify-content:space-between;gap:12px;width:100%;text-align:left;background:none;border:1px solid var(--panel-line);border-radius:8px;color:var(--ink);padding:10px 14px;margin:6px 0;cursor:pointer;font-size:15px}
+.seg-btn span{opacity:.75;white-space:nowrap}
