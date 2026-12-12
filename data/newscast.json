@@ -1,44 +1,39 @@
 {
-  "updated": "2026-12-11T17:47:00-06:00",
-  "updated_label": "Friday, December 11, 2026 \u2014 the 5 PM hour (Central)",
-  "duration_label": "3 minutes 37 seconds",
+  "updated": "2026-12-11T18:52:00-06:00",
+  "updated_label": "Friday, December 11, 2026 — the 6 PM hour (Central)",
+  "duration_label": "3 minutes 45 seconds",
   "file": "audio/newscast-latest.mp3",
   "hosts": "Trevor & Isabella Nelson AI",
   "segments": [
     {
-      "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+      "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
       "host": "Trevor & Isabella",
       "start": 0
     },
     {
-      "title": "Welcome \u2014 the hour's headlines",
+      "title": "Welcome — the hour's headlines",
       "host": "Trevor & Isabella",
       "start": 23
     },
     {
-      "title": "The otters came home \u2014 stories of return and repair",
-      "host": "Isabella",
-      "start": 47
-    },
-    {
-      "title": "Hano's desk: a new eye on the sky, a yearly shield, a forest planted by hand",
+      "title": "Women given months to live are still here years later — medicine delivered past the wall",
       "host": "Trevor",
-      "start": 85
+      "start": 54
     },
     {
-      "title": "From home: an address for the planet, a constitution written in public",
+      "title": "After six closed years, the Hopewell Museum opens its doors tomorrow",
       "host": "Isabella",
-      "start": 131
+      "start": 98
     },
     {
-      "title": "2009: the coin that dreamed of one world currency",
+      "title": "The Moon's scattered rocks are a clock — the sky calmed down 3.5 billion years ago",
       "host": "Trevor",
-      "start": 164
+      "start": 152
     },
     {
       "title": "The lesson of the hour, and farewell until the next",
       "host": "Trevor & Isabella",
-      "start": 196
+      "start": 200
     }
   ]
 }
