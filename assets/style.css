@@ -555,3 +555,10 @@ body.uwe-light .bub-tab.is-on{background:#0b0b0b;color:#f7f7f7}
 /* ---------- radio: segment list ---------- */
 .seg-btn{display:flex;justify-content:space-between;gap:12px;width:100%;text-align:left;background:none;border:1px solid var(--panel-line);border-radius:8px;color:var(--ink);padding:10px 14px;margin:6px 0;cursor:pointer;font-size:15px}
 .seg-btn span{opacity:.75;white-space:nowrap}
+
+/* Menu groups + accordion (Trevor, Dec 12, 2026) — mirrors the main site. */
+.main-nav .nav-label{display:flex;align-items:center;padding:12px 12px 0;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted,#888)}
+.main-nav .nav-acc-btn{background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;cursor:pointer;display:flex;align-items:center;gap:10px;width:100%;text-align:left}
+.main-nav .nav-acc-btn::after{content:"\25BE";font-size:11px;transition:transform .2s ease}
+.main-nav.closed-agenda .nav-acc-btn[data-acc="agenda"]::after,.main-nav.closed-systems .nav-acc-btn[data-acc="systems"]::after{transform:rotate(-90deg)}
+.main-nav.closed-agenda .acc-agenda,.main-nav.closed-systems .acc-systems{display:none}
