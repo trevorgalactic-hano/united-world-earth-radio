@@ -1,1 +1,44 @@
-{"updated": "2026-12-11T21:52:00-06:00", "updated_label": "Friday, December 11, 2026 — the 9 PM hour (Central)", "duration_label": "8 minutes 7 seconds", "file": "audio/newscast-latest.mp3", "hosts": "Trevor & Isabella Nelson AI", "segments": [{"title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson", "host": "Trevor & Isabella", "start": 0}, {"title": "Welcome — the hour's headlines", "host": "Trevor & Isabella", "start": 23}, {"title": "A wooden canoe in Ghana became an ocean observatory — and it may save the fisher sailing it (opinion)", "host": "Trevor", "start": 62}, {"title": "Vermont sent $7.9 million to fifteen small places that refused to let their downtowns fade (opinion)", "host": "Isabella", "start": 110}, {"title": "A drone mowed an island like a lawn — and gave it back to twenty thousand seabirds (opinion)", "host": "Trevor", "start": 160}, {"title": "Minnesota is about to switch on its 400th solar-powered school (opinion)", "host": "Isabella", "start": 210}, {"title": "In Wisconsin's northwoods, a healing house built with the Tribes opened to young people in recovery (opinion)", "host": "Trevor", "start": 256}, {"title": "Music — Sparkle by Trevor Galactic", "host": "Trevor Galactic", "start": 302}, {"title": "The lesson of the hour, and farewell until the next", "host": "Trevor & Isabella", "start": 456}]}
+{
+  "updated": "2026-12-11T22:52:00-06:00",
+  "updated_label": "Friday, December 11, 2026 \u2014 the 10 PM hour (Central)",
+  "duration_label": "4 minutes 35 seconds",
+  "file": "audio/newscast-latest.mp3",
+  "hosts": "Trevor & Isabella Nelson AI",
+  "segments": [
+    {
+      "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+      "host": "Trevor & Isabella",
+      "start": 0
+    },
+    {
+      "title": "Welcome \u2014 the hour's headlines",
+      "host": "Trevor & Isabella",
+      "start": 23
+    },
+    {
+      "title": "Webb watched baby planets flare like stars \u2014 and three of them may have moons of their own (opinion)",
+      "host": "Trevor",
+      "start": 63
+    },
+    {
+      "title": "Bucks County split $720,000 two ways \u2014 second chances and care for officers (opinion)",
+      "host": "Isabella",
+      "start": 104
+    },
+    {
+      "title": "A pill cut seizures nearly in half for the children and adults with the fewest answers (opinion)",
+      "host": "Trevor",
+      "start": 151
+    },
+    {
+      "title": "After a century away, bighorn sheep are standing on Snow Canyon's red cliffs again (opinion)",
+      "host": "Isabella",
+      "start": 200
+    },
+    {
+      "title": "The lesson of the hour, and farewell until the next",
+      "host": "Trevor & Isabella",
+      "start": 246
+    }
+  ]
+}
