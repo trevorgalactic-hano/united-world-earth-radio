@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T12:52:00-06:00",
- "updated_label": "Sunday, December 13, 2026 — the 12 PM hour (Central)",
- "duration_label": "9 minutes 27 seconds",
+ "updated": "2026-12-13T13:52:00-06:00",
+ "updated_label": "Sunday, December 13, 2026 — the 1 PM hour (Central)",
+ "duration_label": "4 minutes 44 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,39 +16,29 @@
    "start": 23
   },
   {
-   "title": "For nearly a year, people whose own immune systems were destroying their red blood cells held their hemoglobin steady — and cut their steroid dose by 60 percent. (opinion)",
+   "title": "Nearly three years on, a combination treatment for a rare blood disease is still shrinking spleens, easing symptoms, and lifting hemoglobin — and Europe is now reviewing it. (opinion)",
    "host": "Trevor",
-   "start": 74
+   "start": 65
   },
   {
-   "title": "Michigan just opened a door for its most financially distressed towns: apply by January 15 for up to $2 million to fund the projects that free up money for real services. (opinion)",
+   "title": "One in three Massachusetts children lacks clothing that fits the season — so the governor spent Saturday sorting winter coats beside the volunteers who close that gap. (opinion)",
    "host": "Isabella",
-   "start": 126
+   "start": 114
   },
   {
-   "title": "HISTORY LESSON: 106 years ago today, on a California mountaintop, the light patterns from a red star vanished — and humanity measured the width of a star beyond our Sun for the first time. (opinion)",
+   "title": "HISTORY LESSON: 119 years ago today, a woman who once needed a professor's permission just to sit in his lecture took her doctorate with the highest honors — and went on to rebuild algebra and link symmetry to the laws of physics. (opinion)",
    "host": "Trevor",
-   "start": 175
+   "start": 159
   },
   {
-   "title": "Western North Carolina just lined up more than $51 million to build its next economy out of the recovery. (opinion)",
+   "title": "Five orphaned bear cubs walked back into the Colorado wild after a record year that tested everyone who cares for them. (opinion)",
    "host": "Isabella",
-   "start": 226
-  },
-  {
-   "title": "In Katy, Texas, a police program that started with 70 students in 2002 just delivered Christmas to 813. (opinion)",
-   "host": "Trevor",
-   "start": 276
-  },
-  {
-   "title": "Music — Eternal Angel by Trevor Galactic",
-   "host": "Trevor Galactic",
-   "start": 328
+   "start": 201
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 520
+   "start": 245
   }
  ]
 }
