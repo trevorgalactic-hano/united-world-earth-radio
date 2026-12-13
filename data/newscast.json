@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T06:52:00-06:00",
- "updated_label": "Sunday, December 13, 2026 — the 6 AM hour (Central)",
- "duration_label": "3 minutes 38 seconds",
+ "updated": "2026-12-13T07:52:00-06:00",
+ "updated_label": "Sunday, December 13, 2026 — the 7 AM hour (Central)",
+ "duration_label": "3 minutes 49 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 23
   },
   {
-   "title": "Eleven Spokane families who lost their homes to fire this year just went Christmas shopping with the firefighters and police officers who serve their streets — $500 each to rebuild a holiday from scratch. (opinion)",
+   "title": "Every single family on Poland's list found a donor this year — 21,715 households, and this weekend volunteers are carrying a parcel made just for each one to its door. (opinion)",
    "host": "Trevor",
-   "start": 56
+   "start": 58
   },
   {
-   "title": "Seven new officers for five small western Virginia communities — $843,749 in federal hiring help, where one more officer on the street is a department transformed. (opinion)",
+   "title": "Six schools and colleges near Joliet will share $2 million in Illinois state grants — and the biggest share, $1 million to Plainfield District 202, is dedicated entirely to safety. (opinion)",
    "host": "Isabella",
-   "start": 99
+   "start": 100
   },
   {
-   "title": "HISTORY LESSON: 384 years ago today, two small Dutch ships sighted a high, mountainous land no European had ever recorded — and the map of the world quietly grew a new country. (opinion)",
+   "title": "HISTORY LESSON: 217 years ago today, a Kentucky doctor told a patient the operation she needed had never been done and the world's best surgeons called it impossible — and she answered that she understood, and wanted it anyway. (opinion)",
    "host": "Trevor",
    "start": 143
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 185
+   "start": 189
   }
  ]
 }
