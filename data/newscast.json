@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T09:52:00-06:00",
- "updated_label": "Sunday, December 13, 2026 — the 9 AM hour (Central)",
- "duration_label": "4 minutes 10 seconds",
+ "updated": "2026-12-13T10:52:00-06:00",
+ "updated_label": "Sunday, December 13, 2026 — the 10 AM hour (Central)",
+ "duration_label": "4 minutes 51 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,29 @@
    "start": 23
   },
   {
-   "title": "Thirty-seven thousand pairs of socks for children with no home to keep them in — West Fargo just counted them, one fire boot at a time. (opinion)",
+   "title": "A mountain lion can now walk over ten lanes of Los Angeles traffic on a bridge covered in wildflowers — and coyote pups were already playing on it before it opened. (opinion)",
    "host": "Trevor",
    "start": 60
   },
   {
-   "title": "The federal government just put $3.9 million on the table for anyone who can make the bus come when people actually need it. (opinion)",
+   "title": "Seven small Kentucky bridges that towns could never afford to replace alone just got $4.9 million — because a state program decided local roads count too. (opinion)",
    "host": "Isabella",
-   "start": 107
+   "start": 109
   },
   {
-   "title": "HISTORY LESSON: 59 years ago today, a small spinning probe left Cape Canaveral to watch the Sun's weather — planned to last six months, it sent back data for nearly thirty years, and its warnings helped keep Apollo astronauts safe. (opinion)",
+   "title": "HISTORY LESSON: 34 years ago today, a 20-year-old goaltender stepped into a men's professional hockey game in Atlanta — and became the first woman ever to play in one. (opinion)",
    "host": "Trevor",
-   "start": 162
+   "start": 158
+  },
+  {
+   "title": "The next Moon base may partly build itself — magnetic tiles are learning to find each other in orbit, so astronauts can spend their time exploring instead of assembling. (opinion)",
+   "host": "Isabella",
+   "start": 206
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 213
+   "start": 250
   }
  ]
 }
