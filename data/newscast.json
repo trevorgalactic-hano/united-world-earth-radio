@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T03:52:00-06:00",
- "updated_label": "Sunday, December 13, 2026 — the 3 AM hour (Central)",
- "duration_label": "3 minutes 47 seconds",
+ "updated": "2026-12-13T04:52:00-06:00",
+ "updated_label": "Sunday, December 13, 2026 — the 4 AM hour (Central)",
+ "duration_label": "3 minutes 41 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 23
   },
   {
-   "title": "Sixty-two airmen spent their December weekends hanging Christmas lights on other people's houses — so 19 families missing a deployed loved one would not come home to a dark porch. (opinion)",
+   "title": "Tonight the sky puts on its best show of the year for free — about 50 meteors an hour, no telescope, no ticket, just a dark patch of sky and your own eyes. (opinion)",
    "host": "Trevor",
-   "start": 61
+   "start": 58
   },
   {
-   "title": "New York City's most disabled veterans will no longer be taxed on the homes they came back to — a 100% property tax exemption, years in the making, is now open to apply for. (opinion)",
+   "title": "For 25 years a Wisconsin professor has spent his Septembers in a workshop so Christmas morning would have handmade wooden horses in it — this year his volunteer woodworkers delivered again. (opinion)",
    "host": "Isabella",
-   "start": 103
+   "start": 101
   },
   {
-   "title": "HISTORY LESSON: 257 years ago today, a royal charter signed in a province that would soon rebel created a college in the New Hampshire woods — and its first classroom was a log hut. (opinion)",
+   "title": "HISTORY LESSON: 54 years ago today, two men began the last moonwalk of Apollo — and left a plaque on the Moon asking that the spirit of peace they came in be reflected in the lives of all mankind. (opinion)",
    "host": "Trevor",
-   "start": 145
+   "start": 143
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 190
+   "start": 186
   }
  ]
 }
