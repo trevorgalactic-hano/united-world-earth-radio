@@ -274,7 +274,6 @@ form.join-form{max-width:560px}
 /* ---------- member chip (site header) ---------- */
 .member-row{border-top:1px solid var(--panel-line);padding:7px 0}
 .member-chip{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;min-height:28px}
-.member-chip .chip-coins{color:var(--gold-deep);font-weight:700;letter-spacing:.04em}
 .member-chip a{color:var(--ink-soft);text-decoration:none}
 .member-chip a:hover{color:var(--cyan-deep)}
 .chip-btn{
@@ -320,14 +319,8 @@ form.join-form{max-width:560px}
   .intro-emblem,.intro-lockup{animation:none!important}
 }
 
-/* ---------- membership / wallet ---------- */
+/* ---------- membership ---------- */
 .ask-panel{border-color:var(--gold)}
-.member-wallet{
-  border:1px solid var(--gold);border-radius:14px;padding:20px 24px;margin:18px 0;
-  background:rgba(201,162,39,.05);
-}
-.wallet-balance{font-family:Georgia,serif;font-size:34px;color:var(--gold-deep);line-height:1.1}
-.wallet-balance .wallet-unit{font-size:15px;color:var(--ink-soft);letter-spacing:.08em}
 .ledger{list-style:none;margin:12px 0;padding:0;font-size:14.5px}
 .ledger li{
   display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:space-between;
@@ -335,15 +328,6 @@ form.join-form{max-width:560px}
 }
 .ledger .amt{font-weight:700;color:var(--ink)}
 .ledger .amt.plus{color:var(--gold-deep)}
-.chain-ok{color:var(--cyan-deep);font-size:13.5px}
-.chain-bad{color:#ff9d8a;font-size:13.5px}
-.mine-progress{font-size:13.5px;color:var(--muted)}
-.progress-track{height:8px;border:1px solid var(--panel-line);border-radius:99px;overflow:hidden;margin:8px 0 4px}
-.progress-fill{height:100%;background:var(--gold);width:0%}
-.send-review{
-  border:1px solid var(--cyan);border-radius:12px;padding:16px 20px;margin:14px 0;
-  background:rgba(57,213,232,.05);
-}
 
 /* ---------- weather ---------- */
 .wx-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;margin:18px 0 6px}
@@ -477,8 +461,7 @@ form.join-form{max-width:560px}
 }
 body{background:var(--bg)}
 .site-header{background:rgba(5,5,5,.94)}
-.form-error,.chain-bad{color:#d9d9d9}
-.wx-error{border-color:#d9d9d9;background:rgba(255,255,255,.05)}
+.form-error,.wx-error{border-color:#d9d9d9;background:rgba(255,255,255,.05)}
 img,canvas,.leaflet-tile{filter:grayscale(1)}
 body.uwe-light{
   --bg:#ffffff; --bg-2:#f6f6f6; --panel:#ffffff; --panel-line:#dcdcdc;
@@ -585,7 +568,7 @@ main h2{border-top:2px solid var(--ink);padding-top:14px}
 .panel h2,.card h2,.story h2,.sb-card h2,.corr-panel h2{border-top:none;padding-top:0}
 .byline{text-transform:uppercase;letter-spacing:.14em;font-size:11.5px}
 hr.rule{border-top:3px double var(--ink)}
-.panel,.card,.sb-card,.status-box,.form-done,.member-wallet{border-radius:0}
+.panel,.card,.sb-card,.status-box,.form-done{border-radius:0}
 .story{
   border:none;border-top:1px solid var(--panel-line);border-radius:0;
   background:transparent;padding:24px 2px 8px;
