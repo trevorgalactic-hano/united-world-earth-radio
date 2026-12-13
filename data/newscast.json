@@ -1,44 +1,39 @@
 {
- "updated": "2026-12-13T08:52:00-06:00",
- "updated_label": "Sunday, December 13, 2026 \u2014 the 8 AM hour (Central)",
- "duration_label": "5 minutes 43 seconds",
+ "updated": "2026-12-13T09:52:00-06:00",
+ "updated_label": "Sunday, December 13, 2026 — the 9 AM hour (Central)",
+ "duration_label": "4 minutes 10 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome \u2014 the hour's headlines",
+   "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
    "start": 23
   },
   {
-   "title": "This morning I am seeing a Jupiter-bound spacecraft look back and photograph home, physicists close in on why anything has weight at all, farmers in Costa Rica welcome back an animal their grandparents thought was gone, and 500 years of faces return to the walls in Detroit. (opinion)",
-   "host": "Isabella",
-   "start": 64
-  },
-  {
-   "title": "In St. Petersburg, one woman starts Christmas shopping in January \u2014 and this week her volunteers handed 210 gift bags to children whose families registered their real wish lists. (opinion)",
+   "title": "Thirty-seven thousand pairs of socks for children with no home to keep them in — West Fargo just counted them, one fire boot at a time. (opinion)",
    "host": "Trevor",
-   "start": 131
+   "start": 60
   },
   {
-   "title": "Louisiana just won $5 million in federal school-safety money \u2014 and the plan spends it on the unglamorous things that save minutes: shared maps for first responders, trained officers, and locked doors in rural schools. (opinion)",
+   "title": "The federal government just put $3.9 million on the table for anyone who can make the bus come when people actually need it. (opinion)",
    "host": "Isabella",
-   "start": 183
+   "start": 107
   },
   {
-   "title": "HISTORY LESSON: 48 years ago today, the Philadelphia Mint struck the first Susan B. Anthony dollar \u2014 the first United States coin ever to carry the portrait of a real woman, designed to be told from a quarter by touch alone. (opinion)",
+   "title": "HISTORY LESSON: 59 years ago today, a small spinning probe left Cape Canaveral to watch the Sun's weather — planned to last six months, it sent back data for nearly thirty years, and its warnings helped keep Apollo astronauts safe. (opinion)",
    "host": "Trevor",
-   "start": 241
+   "start": 162
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 306
+   "start": 213
   }
  ]
 }
