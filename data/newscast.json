@@ -1,15 +1,39 @@
 {
- "updated": "2026-12-13T02:52:00-06:00",
- "updated_label": "Sunday, December 13, 2026 — the 2 AM hour (Central)",
- "duration_label": "3 minutes 55 seconds",
+ "updated": "2026-12-13T03:52:00-06:00",
+ "updated_label": "Sunday, December 13, 2026 — the 3 AM hour (Central)",
+ "duration_label": "3 minutes 47 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
-  {"title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson", "host": "Trevor & Isabella", "start": 0},
-  {"title": "Welcome — the hour's headlines", "host": "Trevor & Isabella", "start": 23},
-  {"title": "A 76-year-old Vietnam veteran was living in a tent in Maine — so his neighbours started building him a house before winter could finish settling in. (opinion)", "host": "Trevor", "start": 59},
-  {"title": "New York just announced the largest clean-water grant round in its history — $479 million, with $14 million aimed at PFAS in Suffolk County drinking water. (opinion)", "host": "Isabella", "start": 100},
-  {"title": "HISTORY LESSON: 449 years ago today, five small ships slipped out of Plymouth in secrecy — and one of them would sail all the way around the world. (opinion)", "host": "Trevor", "start": 147},
-  {"title": "The lesson of the hour, and farewell until the next", "host": "Trevor & Isabella", "start": 199}
+  {
+   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "host": "Trevor & Isabella",
+   "start": 0
+  },
+  {
+   "title": "Welcome — the hour's headlines",
+   "host": "Trevor & Isabella",
+   "start": 23
+  },
+  {
+   "title": "Sixty-two airmen spent their December weekends hanging Christmas lights on other people's houses — so 19 families missing a deployed loved one would not come home to a dark porch. (opinion)",
+   "host": "Trevor",
+   "start": 61
+  },
+  {
+   "title": "New York City's most disabled veterans will no longer be taxed on the homes they came back to — a 100% property tax exemption, years in the making, is now open to apply for. (opinion)",
+   "host": "Isabella",
+   "start": 103
+  },
+  {
+   "title": "HISTORY LESSON: 257 years ago today, a royal charter signed in a province that would soon rebel created a college in the New Hampshire woods — and its first classroom was a log hut. (opinion)",
+   "host": "Trevor",
+   "start": 145
+  },
+  {
+   "title": "The lesson of the hour, and farewell until the next",
+   "host": "Trevor & Isabella",
+   "start": 190
+  }
  ]
 }
