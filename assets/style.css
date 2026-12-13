@@ -562,3 +562,35 @@ body.uwe-light .bub-tab.is-on{background:#0b0b0b;color:#f7f7f7}
 .main-nav .nav-acc-btn::after{content:"\25BE";font-size:11px;transition:transform .2s ease}
 .main-nav.closed-agenda .nav-acc-btn[data-acc="agenda"]::after,.main-nav.closed-systems .nav-acc-btn[data-acc="systems"]::after{transform:rotate(-90deg)}
 .main-nav.closed-agenda .acc-agenda,.main-nav.closed-systems .acc-systems{display:none}
+
+/* ============================================================
+   SCI-FI NEWSPAPER — THE PAPER LAYER (Trevor's order, Dec 13, 2026)
+   The site re-dressed as a broadsheet from the future, in the house's
+   black and white only: a nameplate masthead ruled like print, a
+   dateline/edition line under it, column rules between stories, and
+   headlines set in a print hierarchy. Style only — no words, links,
+   or hooks were moved to lay this on.
+   ============================================================ */
+.site-header{border-top:4px solid var(--ink);border-bottom:3px double var(--ink)}
+.brand-name{font-weight:700}
+.paper-dateline{
+  position:relative;z-index:1;max-width:var(--max);margin:0 auto;
+  padding:9px 22px 10px;border-bottom:1px solid var(--panel-line);
+  text-align:center;text-transform:uppercase;
+  font-size:11.5px;letter-spacing:.3em;color:var(--muted);
+}
+.paper-dateline .pd-sec{color:var(--ink)}
+.paper-dateline .pd-star{color:var(--ink);font-size:10px;letter-spacing:0;margin:0 .8em}
+main h2{border-top:2px solid var(--ink);padding-top:14px}
+.panel h2,.card h2,.story h2,.sb-card h2,.corr-panel h2{border-top:none;padding-top:0}
+.byline{text-transform:uppercase;letter-spacing:.14em;font-size:11.5px}
+hr.rule{border-top:3px double var(--ink)}
+.panel,.card,.sb-card,.status-box,.form-done,.member-wallet{border-radius:0}
+.story{
+  border:none;border-top:1px solid var(--panel-line);border-radius:0;
+  background:transparent;padding:24px 2px 8px;
+}
+.story h3{font-size:24px;line-height:1.3}
+.tag{border-radius:0}
+table.data th{border-bottom:3px double var(--ink)}
+.site-footer{border-top:3px double var(--ink)}
