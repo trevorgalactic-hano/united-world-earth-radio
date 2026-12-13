@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T15:52:00-06:00",
- "updated_label": "Sunday, December 13, 2026 — the 3 PM hour (Central)",
- "duration_label": "5 minutes 15 seconds",
+ "updated": "2026-12-13T16:52:00-06:00",
+ "updated_label": "Sunday, December 13, 2026 — the 4 PM hour (Central)",
+ "duration_label": "4 minutes 29 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 23
   },
   {
-   "title": "A first treatment with no chemotherapy at all beat chemotherapy at its own job — holding a rare lymphoma back for four years in nearly two of three patients. (opinion)",
+   "title": "One medicine, working alone, held a returning blood cancer back longer than a three-drug standard — and nearly two of three patients were still free of progression at three years. (opinion)",
    "host": "Trevor",
-   "start": 73
+   "start": 72
   },
   {
-   "title": "Delaware is matching the grocery money of families who can least afford food at the farm stand — and paying its schools to buy from its own farmers. (opinion)",
+   "title": "Maryland is about to study all 1,200 of its railroad crossings, one by one — so the most dangerous places where roads meet rails get fixed first. (opinion)",
    "host": "Isabella",
-   "start": 140
+   "start": 124
   },
   {
-   "title": "HISTORY LESSON: 108 years ago today, an American president stepped onto European soil for the first time in history — not to fight a war, but to end the age of fighting them in secret. (opinion)",
+   "title": "HISTORY LESSON: Tomorrow marks 115 years since five Norwegians on skis and sled dogs reached the bottom of the world first — by preparing so well that the hardest journey on Earth looked, in their leader's words, like it had been made for them. (opinion)",
    "host": "Trevor",
-   "start": 202
+   "start": 173
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 266
+   "start": 221
   }
  ]
 }
