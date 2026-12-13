@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T05:52:00-06:00",
- "updated_label": "Sunday, December 13, 2026 — the 5 AM hour (Central)",
- "duration_label": "3 minutes 51 seconds",
+ "updated": "2026-12-13T06:52:00-06:00",
+ "updated_label": "Sunday, December 13, 2026 — the 6 AM hour (Central)",
+ "duration_label": "3 minutes 38 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 23
   },
   {
-   "title": "Drivers never even got out of their cars in Minden, Nevada — they popped their trunks, and by nightfall one parking lot had gathered more than 24,000 pounds of food and about $87,000 for their neighbours. (opinion)",
+   "title": "Eleven Spokane families who lost their homes to fire this year just went Christmas shopping with the firefighters and police officers who serve their streets — $500 each to rebuild a holiday from scratch. (opinion)",
    "host": "Trevor",
-   "start": 59
+   "start": 56
   },
   {
-   "title": "California just spent its entire $46 million border-river fund at once — nine projects to stop sewage and trash in the Tijuana and New rivers before it reaches the families who live beside them. (opinion)",
+   "title": "Seven new officers for five small western Virginia communities — $843,749 in federal hiring help, where one more officer on the street is a department transformed. (opinion)",
    "host": "Isabella",
-   "start": 105
+   "start": 99
   },
   {
-   "title": "HISTORY LESSON: 98 years ago tonight, a young jazz composer walked into Carnegie Hall with four Paris taxi horns in his luggage — and walked out having changed what an American orchestra could sound like. (opinion)",
+   "title": "HISTORY LESSON: 384 years ago today, two small Dutch ships sighted a high, mountainous land no European had ever recorded — and the map of the world quietly grew a new country. (opinion)",
    "host": "Trevor",
-   "start": 150
+   "start": 143
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 196
+   "start": 185
   }
  ]
 }
