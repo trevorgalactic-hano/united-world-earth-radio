@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T14:52:00-06:00",
- "updated_label": "Sunday, December 13, 2026 — the 2 PM hour (Central)",
+ "updated": "2026-12-13T15:52:00-06:00",
+ "updated_label": "Sunday, December 13, 2026 — the 3 PM hour (Central)",
  "duration_label": "5 minutes 15 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
@@ -16,29 +16,24 @@
    "start": 23
   },
   {
-   "title": "A pill matched to one mutation more than doubled the share of leukemia patients alive and relapse-free at two years — 74 percent against 35 percent. (opinion)",
+   "title": "A first treatment with no chemotherapy at all beat chemotherapy at its own job — holding a rare lymphoma back for four years in nearly two of three patients. (opinion)",
    "host": "Trevor",
-   "start": 70
+   "start": 73
   },
   {
-   "title": "Five years after tornadoes took 81 lives, Kentucky can say the sentence every rebuilding promises and few finish: everyone who asked the state for a home now has one. (opinion)",
+   "title": "Delaware is matching the grocery money of families who can least afford food at the farm stand — and paying its schools to buy from its own farmers. (opinion)",
    "host": "Isabella",
-   "start": 119
+   "start": 140
   },
   {
-   "title": "HISTORY LESSON: 106 years ago today, the nations of the League voted unanimously to give the world a permanent court — so disputes could be settled by law instead of by war. (opinion)",
+   "title": "HISTORY LESSON: 108 years ago today, an American president stepped onto European soil for the first time in history — not to fight a war, but to end the age of fighting them in secret. (opinion)",
    "host": "Trevor",
-   "start": 166
-  },
-  {
-   "title": "Their leukemia had come back again and again — some for the third time or more — and when doctors sent in two kinds of engineered immune cells at once, the cancer vanished from nearly nine in ten of them within a month. (opinion)",
-   "host": "Isabella",
-   "start": 216
+   "start": 202
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 273
+   "start": 266
   }
  ]
 }
