@@ -1,1 +1,15 @@
-{"updated": "2026-12-13T01:52:00-06:00", "updated_label": "Sunday, December 13, 2026 \u2014 the 1 AM hour (Central)", "duration_label": "3 minutes 56 seconds", "file": "audio/newscast-latest.mp3", "hosts": "Trevor & Isabella Nelson AI", "segments": [{"title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson", "host": "Trevor & Isabella", "start": 0}, {"title": "Welcome \u2014 the hour's headlines", "host": "Trevor & Isabella", "start": 23}, {"title": "In Dallas on Saturday, 3,000 volunteers helped about 20,000 neighbours \u2014 toys, coats, groceries, mattresses and bicycles, all in one hall. (opinion)", "host": "Trevor", "start": 61}, {"title": "New York just spread $80.6 million of arts funding across all 62 counties \u2014 more than 2,700 grants, so no county is left off the map. (opinion)", "host": "Isabella", "start": 104}, {"title": "HISTORY LESSON: 64 years ago today, NASA launched a 78-kilogram repeater into the sky \u2014 and continents began talking through space. (opinion)", "host": "Trevor", "start": 150}, {"title": "The lesson of the hour, and farewell until the next", "host": "Trevor & Isabella", "start": 198}]}
+{
+ "updated": "2026-12-13T02:52:00-06:00",
+ "updated_label": "Sunday, December 13, 2026 — the 2 AM hour (Central)",
+ "duration_label": "3 minutes 55 seconds",
+ "file": "audio/newscast-latest.mp3",
+ "hosts": "Trevor & Isabella Nelson AI",
+ "segments": [
+  {"title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson", "host": "Trevor & Isabella", "start": 0},
+  {"title": "Welcome — the hour's headlines", "host": "Trevor & Isabella", "start": 23},
+  {"title": "A 76-year-old Vietnam veteran was living in a tent in Maine — so his neighbours started building him a house before winter could finish settling in. (opinion)", "host": "Trevor", "start": 59},
+  {"title": "New York just announced the largest clean-water grant round in its history — $479 million, with $14 million aimed at PFAS in Suffolk County drinking water. (opinion)", "host": "Isabella", "start": 100},
+  {"title": "HISTORY LESSON: 449 years ago today, five small ships slipped out of Plymouth in secrecy — and one of them would sail all the way around the world. (opinion)", "host": "Trevor", "start": 147},
+  {"title": "The lesson of the hour, and farewell until the next", "host": "Trevor & Isabella", "start": 199}
+ ]
+}
