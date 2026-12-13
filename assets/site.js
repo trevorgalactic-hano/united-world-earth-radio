@@ -92,3 +92,16 @@
     });
   });
 })();
+
+/* The Paper dateline (Dec 13, 2026): the edition line under the masthead
+   carries the reader's own day, set the way a newspaper sets it. */
+(function () {
+  "use strict";
+  var el = document.querySelector(".pd-date");
+  if (!el) { return; }
+  try {
+    el.textContent = new Date().toLocaleDateString([], {
+      weekday: "long", month: "long", day: "numeric", year: "numeric"
+    }).toUpperCase();
+  } catch (e) {}
+})();
