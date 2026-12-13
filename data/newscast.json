@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T11:52:00-06:00",
- "updated_label": "Sunday, December 13, 2026 — the 11 AM hour (Central)",
- "duration_label": "4 minutes 24 seconds",
+ "updated": "2026-12-13T12:52:00-06:00",
+ "updated_label": "Sunday, December 13, 2026 — the 12 PM hour (Central)",
+ "duration_label": "9 minutes 27 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,39 @@
    "start": 23
   },
   {
-   "title": "For more than 30 years, Rockford police officers have spent a December Saturday walking a store aisle beside a child — and this year more than 100 students shopped with an officer at their side. (opinion)",
+   "title": "For nearly a year, people whose own immune systems were destroying their red blood cells held their hemoglobin steady — and cut their steroid dose by 60 percent. (opinion)",
    "host": "Trevor",
-   "start": 65
+   "start": 74
   },
   {
-   "title": "An Iowa mother who could not afford the sensory tools her daughter needed got them in about a month — because neighbours across all 99 counties keep a fund for exactly the needs other programs miss. (opinion)",
+   "title": "Michigan just opened a door for its most financially distressed towns: apply by January 15 for up to $2 million to fund the projects that free up money for real services. (opinion)",
    "host": "Isabella",
-   "start": 114
+   "start": 126
   },
   {
-   "title": "HISTORY LESSON: 19 years ago today, 27 European countries signed one treaty in a Lisbon monastery — and then spent two years persuading every single one of their peoples to let it take effect. (opinion)",
+   "title": "HISTORY LESSON: 106 years ago today, on a California mountaintop, the light patterns from a red star vanished — and humanity measured the width of a star beyond our Sun for the first time. (opinion)",
    "host": "Trevor",
-   "start": 163
+   "start": 175
+  },
+  {
+   "title": "Western North Carolina just lined up more than $51 million to build its next economy out of the recovery. (opinion)",
+   "host": "Isabella",
+   "start": 226
+  },
+  {
+   "title": "In Katy, Texas, a police program that started with 70 students in 2002 just delivered Christmas to 813. (opinion)",
+   "host": "Trevor",
+   "start": 276
+  },
+  {
+   "title": "Music — Eternal Angel by Trevor Galactic",
+   "host": "Trevor Galactic",
+   "start": 328
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 218
+   "start": 520
   }
  ]
 }
