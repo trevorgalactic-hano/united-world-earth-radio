@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T10:52:00-06:00",
- "updated_label": "Sunday, December 13, 2026 — the 10 AM hour (Central)",
- "duration_label": "4 minutes 51 seconds",
+ "updated": "2026-12-13T11:52:00-06:00",
+ "updated_label": "Sunday, December 13, 2026 — the 11 AM hour (Central)",
+ "duration_label": "4 minutes 24 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,29 +16,24 @@
    "start": 23
   },
   {
-   "title": "A mountain lion can now walk over ten lanes of Los Angeles traffic on a bridge covered in wildflowers — and coyote pups were already playing on it before it opened. (opinion)",
+   "title": "For more than 30 years, Rockford police officers have spent a December Saturday walking a store aisle beside a child — and this year more than 100 students shopped with an officer at their side. (opinion)",
    "host": "Trevor",
-   "start": 60
+   "start": 65
   },
   {
-   "title": "Seven small Kentucky bridges that towns could never afford to replace alone just got $4.9 million — because a state program decided local roads count too. (opinion)",
+   "title": "An Iowa mother who could not afford the sensory tools her daughter needed got them in about a month — because neighbours across all 99 counties keep a fund for exactly the needs other programs miss. (opinion)",
    "host": "Isabella",
-   "start": 109
+   "start": 114
   },
   {
-   "title": "HISTORY LESSON: 34 years ago today, a 20-year-old goaltender stepped into a men's professional hockey game in Atlanta — and became the first woman ever to play in one. (opinion)",
+   "title": "HISTORY LESSON: 19 years ago today, 27 European countries signed one treaty in a Lisbon monastery — and then spent two years persuading every single one of their peoples to let it take effect. (opinion)",
    "host": "Trevor",
-   "start": 158
-  },
-  {
-   "title": "The next Moon base may partly build itself — magnetic tiles are learning to find each other in orbit, so astronauts can spend their time exploring instead of assembling. (opinion)",
-   "host": "Isabella",
-   "start": 206
+   "start": 163
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 250
+   "start": 218
   }
  ]
 }
