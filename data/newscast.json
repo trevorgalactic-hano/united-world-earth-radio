@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T13:52:00-06:00",
- "updated_label": "Sunday, December 13, 2026 — the 1 PM hour (Central)",
- "duration_label": "4 minutes 44 seconds",
+ "updated": "2026-12-13T14:52:00-06:00",
+ "updated_label": "Sunday, December 13, 2026 — the 2 PM hour (Central)",
+ "duration_label": "5 minutes 15 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,29 +16,29 @@
    "start": 23
   },
   {
-   "title": "Nearly three years on, a combination treatment for a rare blood disease is still shrinking spleens, easing symptoms, and lifting hemoglobin — and Europe is now reviewing it. (opinion)",
+   "title": "A pill matched to one mutation more than doubled the share of leukemia patients alive and relapse-free at two years — 74 percent against 35 percent. (opinion)",
    "host": "Trevor",
-   "start": 65
+   "start": 70
   },
   {
-   "title": "One in three Massachusetts children lacks clothing that fits the season — so the governor spent Saturday sorting winter coats beside the volunteers who close that gap. (opinion)",
+   "title": "Five years after tornadoes took 81 lives, Kentucky can say the sentence every rebuilding promises and few finish: everyone who asked the state for a home now has one. (opinion)",
    "host": "Isabella",
-   "start": 114
+   "start": 119
   },
   {
-   "title": "HISTORY LESSON: 119 years ago today, a woman who once needed a professor's permission just to sit in his lecture took her doctorate with the highest honors — and went on to rebuild algebra and link symmetry to the laws of physics. (opinion)",
+   "title": "HISTORY LESSON: 106 years ago today, the nations of the League voted unanimously to give the world a permanent court — so disputes could be settled by law instead of by war. (opinion)",
    "host": "Trevor",
-   "start": 159
+   "start": 166
   },
   {
-   "title": "Five orphaned bear cubs walked back into the Colorado wild after a record year that tested everyone who cares for them. (opinion)",
+   "title": "Their leukemia had come back again and again — some for the third time or more — and when doctors sent in two kinds of engineered immune cells at once, the cancer vanished from nearly nine in ten of them within a month. (opinion)",
    "host": "Isabella",
-   "start": 201
+   "start": 216
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 245
+   "start": 273
   }
  ]
 }
