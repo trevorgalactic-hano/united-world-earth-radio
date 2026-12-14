@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T17:52:00-06:00",
- "updated_label": "Sunday, December 13, 2026 — the 5 PM hour (Central)",
- "duration_label": "4 minutes 20 seconds",
+ "updated": "2026-12-14T10:52:00-06:00",
+ "updated_label": "Monday, December 14, 2026 — the 10 AM hour (Central)",
+ "duration_label": "5 minutes 12 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,29 @@
    "start": 23
   },
   {
-   "title": "More than half of patients with one hard genetic form of a returning leukemia reached remission on a single oral drug — in a disease where survival after a second relapse can be measured in months. (opinion)",
+   "title": "A whole country has now made it true that a mother living with HIV can expect her baby to be born free of it — Guyana eliminated mother-to-child transmission of HIV and syphilis, and the world health authorities have certified it. (opinion)",
    "host": "Trevor",
-   "start": 66
+   "start": 64
   },
   {
-   "title": "Nevada just put $2.4 million into the shelves, cold rooms and trucks that decide whether a family eats — food security built as infrastructure, not as an afterthought. (opinion)",
+   "title": "After two decades of patient counting at 2,590 river sites, England's own records say the fish are coming back — native species up, invaders down, and a clear map of the work still left. (opinion)",
    "host": "Isabella",
-   "start": 120
+   "start": 119
   },
   {
-   "title": "HISTORY LESSON: 480 years ago tomorrow, a boy was born who would measure the heavens more accurately than anyone before the telescope — and hand the next generation the numbers that revealed how planets truly move. (opinion)",
+   "title": "HISTORY LESSON: 126 years ago today, a careful 42-year-old stood up in Berlin to explain how a hot oven glows — and, almost apologetically, split energy into tiny indivisible packets and started the quantum age. (opinion)",
    "host": "Trevor",
-   "start": 169
+   "start": 171
+  },
+  {
+   "title": "Four young quartets will now learn their craft on both sides of the Atlantic — with tuition, housing and meals covered, so the only ticket they need is talent. (opinion)",
+   "host": "Isabella",
+   "start": 221
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 216
+   "start": 269
   }
  ]
 }
