@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T11:52:00-06:00",
- "updated_label": "Monday, December 14, 2026 — the 11 AM hour (Central)",
- "duration_label": "4 minutes 14 seconds",
+ "updated": "2026-12-14T12:52:00-06:00",
+ "updated_label": "Monday, December 14, 2026 — the 12 PM hour (Central)",
+ "duration_label": "8 minutes 37 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,39 @@
    "start": 23
   },
   {
-   "title": "A privately built fusion machine in Shanghai just held a miniature sun steady for five and a half hours — breaking a 23-year-old world record and proving a commercial crew can do the long, patient work clean power will require. (opinion)",
+   "title": "A once-daily pill helped people with returned myeloma live more than twice as long without their cancer worsening — 42 months against 20 — in an 800-patient trial spanning 31 countries. (opinion)",
    "host": "Trevor",
-   "start": 65
+   "start": 68
   },
   {
-   "title": "Scientists can now look up which switch flips which protein inside a cell — more than 150 million predictions, free to every researcher on Earth, in a first draft of the cell's wiring diagram. (opinion)",
+   "title": "In one Michigan county, a traffic stop this month may end with a deputy handing your family a complete turkey dinner instead of a ticket — for the twelfth year running. (opinion)",
    "host": "Isabella",
-   "start": 114
+   "start": 119
   },
   {
-   "title": "HISTORY LESSON: 64 years ago today, a 447-pound spacecraft built in about a year flew past Venus and sent home the first close-up measurements of another planet — opening the age of planetary exploration. (opinion)",
+   "title": "HISTORY LESSON: 82 years ago today, a single Navy letter to MIT set out to build a machine that could think in real time — and the two-story computer it produced became the ancestor of every live system we use today. (opinion)",
    "host": "Trevor",
-   "start": 161
+   "start": 166
+  },
+  {
+   "title": "For the fifth straight year, New Hampshire is the healthiest state in America — and its own report shows exactly why. (opinion)",
+   "host": "Isabella",
+   "start": 211
+  },
+  {
+   "title": "Kentucky just handed a former school site to the Louisville Urban League — and freed $2.4 million to build nearly 100 homes on it instead. (opinion)",
+   "host": "Trevor",
+   "start": 257
+  },
+  {
+   "title": "Music — Perfume High by Trevor Galactic",
+   "host": "Trevor Galactic",
+   "start": 304
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 215
+   "start": 467
   }
  ]
 }
