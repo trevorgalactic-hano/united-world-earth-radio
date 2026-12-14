@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T15:52:00-06:00",
- "updated_label": "Monday, December 14, 2026 — the 3 PM hour (Central)",
- "duration_label": "4 minutes 5 seconds",
+ "updated": "2026-12-14T16:52:00-06:00",
+ "updated_label": "Monday, December 14, 2026 — the 4 PM hour (Central)",
+ "duration_label": "4 minutes 2 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 23
   },
   {
-   "title": "Kentucky just opened $4.8 million to the people who answer on a family's hardest day — the advocates, shelters, and counselors who stand beside victims of crime until they feel safe again. (opinion)",
+   "title": "Nova Scotia just protected the water its people drink and the wild ground its grandchildren will walk — more than fifteen per cent of the whole province, kept for good. (opinion)",
    "host": "Trevor",
-   "start": 63
+   "start": 61
   },
   {
-   "title": "A ridge, a stream, and a 600-year-old fishpond above Hanalei Bay are now protected forever — a $91.9 million gift just turned 122 acres of Hawaii into a preserve held for the whole community. (opinion)",
+   "title": "For people whose rare disease had come back and resisted treatment, a cell therapy just cleared the disease completely in 89 out of every 100 patients studied — with no severe cytokine storm and no neurotoxicity seen. (opinion)",
    "host": "Isabella",
-   "start": 110
+   "start": 106
   },
   {
-   "title": "HISTORY LESSON: 31 years ago today in Paris, leaders signed the peace that ended the Bosnian War — proof, written in ink, that enemies who negotiate in earnest can choose a shared future over a shared graveyard. (opinion)",
+   "title": "HISTORY LESSON: 62 years ago today, the Supreme Court unanimously opened the motel door to every traveller — and taught America that a welcome written into law must be honoured at the front desk. (opinion)",
    "host": "Trevor",
-   "start": 155
+   "start": 152
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 200
+   "start": 197
   }
  ]
 }
