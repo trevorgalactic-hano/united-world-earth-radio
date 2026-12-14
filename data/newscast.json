@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T16:52:00-06:00",
- "updated_label": "Sunday, December 13, 2026 — the 4 PM hour (Central)",
- "duration_label": "4 minutes 29 seconds",
+ "updated": "2026-12-13T17:52:00-06:00",
+ "updated_label": "Sunday, December 13, 2026 — the 5 PM hour (Central)",
+ "duration_label": "4 minutes 20 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 23
   },
   {
-   "title": "One medicine, working alone, held a returning blood cancer back longer than a three-drug standard — and nearly two of three patients were still free of progression at three years. (opinion)",
+   "title": "More than half of patients with one hard genetic form of a returning leukemia reached remission on a single oral drug — in a disease where survival after a second relapse can be measured in months. (opinion)",
    "host": "Trevor",
-   "start": 72
+   "start": 66
   },
   {
-   "title": "Maryland is about to study all 1,200 of its railroad crossings, one by one — so the most dangerous places where roads meet rails get fixed first. (opinion)",
+   "title": "Nevada just put $2.4 million into the shelves, cold rooms and trucks that decide whether a family eats — food security built as infrastructure, not as an afterthought. (opinion)",
    "host": "Isabella",
-   "start": 124
+   "start": 120
   },
   {
-   "title": "HISTORY LESSON: Tomorrow marks 115 years since five Norwegians on skis and sled dogs reached the bottom of the world first — by preparing so well that the hardest journey on Earth looked, in their leader's words, like it had been made for them. (opinion)",
+   "title": "HISTORY LESSON: 480 years ago tomorrow, a boy was born who would measure the heavens more accurately than anyone before the telescope — and hand the next generation the numbers that revealed how planets truly move. (opinion)",
    "host": "Trevor",
-   "start": 173
+   "start": 169
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 221
+   "start": 216
   }
  ]
 }
