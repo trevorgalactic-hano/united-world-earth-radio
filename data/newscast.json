@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T12:52:00-06:00",
- "updated_label": "Monday, December 14, 2026 — the 12 PM hour (Central)",
- "duration_label": "8 minutes 37 seconds",
+ "updated": "2026-12-14T13:52:00-06:00",
+ "updated_label": "Monday, December 14, 2026 — the 1 PM hour (Central)",
+ "duration_label": "5 minutes 2 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,39 +16,29 @@
    "start": 23
   },
   {
-   "title": "A once-daily pill helped people with returned myeloma live more than twice as long without their cancer worsening — 42 months against 20 — in an 800-patient trial spanning 31 countries. (opinion)",
+   "title": "Five years after a single infusion of their own re-engineered immune cells, more than half of patients with an aggressive lymphoma that had refused first treatment were alive with no sign of the disease progressing. (opinion)",
    "host": "Trevor",
-   "start": 68
+   "start": 65
   },
   {
-   "title": "In one Michigan county, a traffic stop this month may end with a deputy handing your family a complete turkey dinner instead of a ticket — for the twelfth year running. (opinion)",
+   "title": "A Wyoming foundation read three families' hardship applications, was moved by what it found, and doubled every grant on the spot — $5,000 each, aimed at a furnace, a rent bill, and a family's way to work. (opinion)",
    "host": "Isabella",
-   "start": 119
+   "start": 114
   },
   {
-   "title": "HISTORY LESSON: 82 years ago today, a single Navy letter to MIT set out to build a machine that could think in real time — and the two-story computer it produced became the ancestor of every live system we use today. (opinion)",
+   "title": "HISTORY LESSON: 22 years ago today, France inaugurated a bridge taller than the Eiffel Tower — built in three years, pushed into place from both ends of a gorge, without the loss of a single life. (opinion)",
    "host": "Trevor",
-   "start": 166
+   "start": 161
   },
   {
-   "title": "For the fifth straight year, New Hampshire is the healthiest state in America — and its own report shows exactly why. (opinion)",
+   "title": "Rockland Harbor is getting its own health network — a $183,030 promise that Maine will watch its water before trouble starts. (opinion)",
    "host": "Isabella",
    "start": 211
   },
   {
-   "title": "Kentucky just handed a former school site to the Louisville Urban League — and freed $2.4 million to build nearly 100 homes on it instead. (opinion)",
-   "host": "Trevor",
-   "start": 257
-  },
-  {
-   "title": "Music — Perfume High by Trevor Galactic",
-   "host": "Trevor Galactic",
-   "start": 304
-  },
-  {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 467
+   "start": 257
   }
  ]
 }
