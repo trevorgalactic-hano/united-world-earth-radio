@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T10:52:00-06:00",
- "updated_label": "Monday, December 14, 2026 — the 10 AM hour (Central)",
- "duration_label": "5 minutes 12 seconds",
+ "updated": "2026-12-14T11:52:00-06:00",
+ "updated_label": "Monday, December 14, 2026 — the 11 AM hour (Central)",
+ "duration_label": "4 minutes 14 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,29 +16,24 @@
    "start": 23
   },
   {
-   "title": "A whole country has now made it true that a mother living with HIV can expect her baby to be born free of it — Guyana eliminated mother-to-child transmission of HIV and syphilis, and the world health authorities have certified it. (opinion)",
+   "title": "A privately built fusion machine in Shanghai just held a miniature sun steady for five and a half hours — breaking a 23-year-old world record and proving a commercial crew can do the long, patient work clean power will require. (opinion)",
    "host": "Trevor",
-   "start": 64
+   "start": 65
   },
   {
-   "title": "After two decades of patient counting at 2,590 river sites, England's own records say the fish are coming back — native species up, invaders down, and a clear map of the work still left. (opinion)",
+   "title": "Scientists can now look up which switch flips which protein inside a cell — more than 150 million predictions, free to every researcher on Earth, in a first draft of the cell's wiring diagram. (opinion)",
    "host": "Isabella",
-   "start": 119
+   "start": 114
   },
   {
-   "title": "HISTORY LESSON: 126 years ago today, a careful 42-year-old stood up in Berlin to explain how a hot oven glows — and, almost apologetically, split energy into tiny indivisible packets and started the quantum age. (opinion)",
+   "title": "HISTORY LESSON: 64 years ago today, a 447-pound spacecraft built in about a year flew past Venus and sent home the first close-up measurements of another planet — opening the age of planetary exploration. (opinion)",
    "host": "Trevor",
-   "start": 171
-  },
-  {
-   "title": "Four young quartets will now learn their craft on both sides of the Atlantic — with tuition, housing and meals covered, so the only ticket they need is talent. (opinion)",
-   "host": "Isabella",
-   "start": 221
+   "start": 161
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 269
+   "start": 215
   }
  ]
 }
