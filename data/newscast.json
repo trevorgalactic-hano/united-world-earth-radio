@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T14:52:00-06:00",
- "updated_label": "Monday, December 14, 2026 — the 2 PM hour (Central)",
- "duration_label": "4 minutes 56 seconds",
+ "updated": "2026-12-14T15:52:00-06:00",
+ "updated_label": "Monday, December 14, 2026 — the 3 PM hour (Central)",
+ "duration_label": "4 minutes 5 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,29 +16,24 @@
    "start": 23
   },
   {
-   "title": "When someone reaches out for help, the door will now be open in 217 more communities — America just put $218.5 million behind clinics that answer at any hour, for anyone, whatever they can pay. (opinion)",
+   "title": "Kentucky just opened $4.8 million to the people who answer on a family's hardest day — the advocates, shelters, and counselors who stand beside victims of crime until they feel safe again. (opinion)",
    "host": "Trevor",
-   "start": 69
+   "start": 63
   },
   {
-   "title": "In northern Canada, Indigenous guardians shelter newborn caribou through their first fragile weeks — and those calves are now nearly four times as likely to see their first birthday. (opinion)",
+   "title": "A ridge, a stream, and a 600-year-old fishpond above Hanalei Bay are now protected forever — a $91.9 million gift just turned 122 acres of Hawaii into a preserve held for the whole community. (opinion)",
    "host": "Isabella",
-   "start": 116
+   "start": 110
   },
   {
-   "title": "HISTORY LESSON: 123 years ago today, Wilbur Wright won a coin toss, climbed onto a fragile machine of wood and cloth, flew for three and a half seconds, and crashed — and that failed first try is the reason December 17 belongs to history. (opinion)",
+   "title": "HISTORY LESSON: 31 years ago today in Paris, leaders signed the peace that ended the Bosnian War — proof, written in ink, that enemies who negotiate in earnest can choose a shared future over a shared graveyard. (opinion)",
    "host": "Trevor",
-   "start": 163
-  },
-  {
-   "title": "For the first time in any ALS trial, a medicine built to quiet the faulty gene itself helped people keep their function and live longer — and today the FDA put it on the fast track. (opinion)",
-   "host": "Isabella",
-   "start": 206
+   "start": 155
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 249
+   "start": 200
   }
  ]
 }
