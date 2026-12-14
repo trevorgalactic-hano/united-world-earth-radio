@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T13:52:00-06:00",
- "updated_label": "Monday, December 14, 2026 — the 1 PM hour (Central)",
- "duration_label": "5 minutes 2 seconds",
+ "updated": "2026-12-14T14:52:00-06:00",
+ "updated_label": "Monday, December 14, 2026 — the 2 PM hour (Central)",
+ "duration_label": "4 minutes 56 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,29 +16,29 @@
    "start": 23
   },
   {
-   "title": "Five years after a single infusion of their own re-engineered immune cells, more than half of patients with an aggressive lymphoma that had refused first treatment were alive with no sign of the disease progressing. (opinion)",
+   "title": "When someone reaches out for help, the door will now be open in 217 more communities — America just put $218.5 million behind clinics that answer at any hour, for anyone, whatever they can pay. (opinion)",
    "host": "Trevor",
-   "start": 65
+   "start": 69
   },
   {
-   "title": "A Wyoming foundation read three families' hardship applications, was moved by what it found, and doubled every grant on the spot — $5,000 each, aimed at a furnace, a rent bill, and a family's way to work. (opinion)",
+   "title": "In northern Canada, Indigenous guardians shelter newborn caribou through their first fragile weeks — and those calves are now nearly four times as likely to see their first birthday. (opinion)",
    "host": "Isabella",
-   "start": 114
+   "start": 116
   },
   {
-   "title": "HISTORY LESSON: 22 years ago today, France inaugurated a bridge taller than the Eiffel Tower — built in three years, pushed into place from both ends of a gorge, without the loss of a single life. (opinion)",
+   "title": "HISTORY LESSON: 123 years ago today, Wilbur Wright won a coin toss, climbed onto a fragile machine of wood and cloth, flew for three and a half seconds, and crashed — and that failed first try is the reason December 17 belongs to history. (opinion)",
    "host": "Trevor",
-   "start": 161
+   "start": 163
   },
   {
-   "title": "Rockland Harbor is getting its own health network — a $183,030 promise that Maine will watch its water before trouble starts. (opinion)",
+   "title": "For the first time in any ALS trial, a medicine built to quiet the faulty gene itself helped people keep their function and live longer — and today the FDA put it on the fast track. (opinion)",
    "host": "Isabella",
-   "start": 211
+   "start": 206
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 257
+   "start": 249
   }
  ]
 }
