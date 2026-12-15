@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T16:52:00-06:00",
- "updated_label": "Monday, December 14, 2026 — the 4 PM hour (Central)",
- "duration_label": "4 minutes 2 seconds",
+ "updated": "2026-12-14T17:52:00-06:00",
+ "updated_label": "Monday, December 14, 2026 — the 5 PM hour (Central)",
+ "duration_label": "4 minutes 24 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 23
   },
   {
-   "title": "Nova Scotia just protected the water its people drink and the wild ground its grandchildren will walk — more than fifteen per cent of the whole province, kept for good. (opinion)",
+   "title": "America just opened $65 million so community colleges can train workers for high-paying careers without forcing them into unnecessary student debt. (opinion)",
    "host": "Trevor",
-   "start": 61
+   "start": 64
   },
   {
-   "title": "For people whose rare disease had come back and resisted treatment, a cell therapy just cleared the disease completely in 89 out of every 100 patients studied — with no severe cytokine storm and no neurotoxicity seen. (opinion)",
+   "title": "For older patients with a new leukemia diagnosis who cannot endure intensive chemotherapy, a three-drug combination just produced responses in 17 of 18 patients at the dose chosen to move forward. (opinion)",
    "host": "Isabella",
-   "start": 106
+   "start": 117
   },
   {
-   "title": "HISTORY LESSON: 62 years ago today, the Supreme Court unanimously opened the motel door to every traveller — and taught America that a welcome written into law must be honoured at the front desk. (opinion)",
+   "title": "HISTORY LESSON: 207 years ago today, Alabama became the 22nd state — proof that a place becomes a state first on paper, in a constitution its people write and a resolution its nation signs. (opinion)",
    "host": "Trevor",
-   "start": 152
+   "start": 170
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 197
+   "start": 221
   }
  ]
 }
