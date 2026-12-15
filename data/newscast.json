@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T14:52:00-06:00",
- "updated_label": "Tuesday, December 15, 2026 \u2014 the 2 PM hour (Central)",
- "duration_label": "4 minutes 57 seconds",
+ "updated": "2026-12-15T15:52:00-06:00",
+ "updated_label": "Tuesday, December 15, 2026 \u2014 the 3 PM hour (Central)",
+ "duration_label": "4 minutes 7 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,29 +16,24 @@
    "start": 23
   },
   {
-   "title": "A new every-six-weeks maintenance option for a long-acting schizophrenia medicine means fewer clinic visits standing between a person and steady treatment. (opinion)",
+   "title": "Four First Nations, Manitoba, and Canada have agreed in principle to protect nearly fifty thousand square kilometres of intact watershed, creating the largest land-based protected area in Canada. (opinion)",
    "host": "Trevor",
-   "start": 60
+   "start": 61
   },
   {
-   "title": "America's food safety inspectors just gained a fully funded path to about five hundred new awards, training, and mentors for the towns they protect. (opinion)",
+   "title": "Delaware has cleared more than half a million old cases automatically, opening doors to jobs, housing, and education for thousands of people ready to work. (opinion)",
    "host": "Isabella",
-   "start": 109
+   "start": 111
   },
   {
-   "title": "HISTORY LESSON: One hundred and ninety-four years ago today, a boy was born in Dijon who would hold up the Statue of Liberty from the inside and raise the tallest tower on Earth. (opinion)",
+   "title": "HISTORY LESSON: In the first week of December 1877, a tinfoil cylinder in a New Jersey workshop spoke a nursery rhyme back to its maker, and recorded sound was born. (opinion)",
    "host": "Trevor",
    "start": 160
   },
   {
-   "title": "Ninety days after a stroke that could have left them disabled, nearly two in three patients who took a simple pill twice a day had little or no disability at all. (opinion)",
-   "host": "Isabella",
-   "start": 210
-  },
-  {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 260
+   "start": 208
   }
  ]
 }
