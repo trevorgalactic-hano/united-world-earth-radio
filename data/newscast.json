@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T18:52:00-06:00",
- "updated_label": "Monday, December 14, 2026 — the 6 PM hour (Central)",
- "duration_label": "4 minutes 55 seconds",
+ "updated": "2026-12-14T19:52:00-06:00",
+ "updated_label": "Monday, December 14, 2026 — the 7 PM hour (Central)",
+ "duration_label": "4 minutes 16 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,29 +16,24 @@
    "start": 23
   },
   {
-   "title": "A county in New Mexico just put $3.64 million behind one simple idea: help a family pay the rent on time, and a child gets to stay in the same home, the same school, and the same neighbourhood. (opinion)",
+   "title": "America just sent more than $96 million to six storm-hit states so that towns can rebuild their water, their roads, and their rail lines stronger than the weather that broke them. (opinion)",
    "host": "Trevor",
-   "start": 65
+   "start": 64
   },
   {
-   "title": "Colorado just sent nearly $10 million to seventeen local partnerships and one Tribal Nation so that the people who know a landscape best can heal it, open it, and hand it on in better shape. (opinion)",
+   "title": "Nineteen rural Maine projects just won a share of $7 million in federal grants — for rail lines, clean water, trained counsellors, ocean science, and trails that small towns could never fund alone. (opinion)",
    "host": "Isabella",
-   "start": 111
+   "start": 112
   },
   {
-   "title": "HISTORY LESSON: 130 years ago today, Glasgow opened the third-oldest underground railway on Earth — and when its first day went wrong, the city closed it, made it safe, and ran it for the next thirteen decades. (opinion)",
+   "title": "HISTORY LESSON: 124 years ago today, a cable ship left San Francisco carrying a wire across the whole Pacific — and a governor's young daughter christened it with a wish that it would always carry messages of happiness. (opinion)",
    "host": "Trevor",
-   "start": 157
-  },
-  {
-   "title": "In Kalamazoo, the school day now ends with an orchestra — and Michigan just put $249,860 behind the children who stay after class to play in it. (opinion)",
-   "host": "Isabella",
-   "start": 201
+   "start": 163
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 248
+   "start": 206
   }
  ]
 }
