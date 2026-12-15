@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T00:52:00-06:00",
- "updated_label": "Tuesday, December 15, 2026 \u2014 the 12 AM hour (Central)",
- "duration_label": "4 minutes 8 seconds",
+ "updated": "2026-12-15T01:52:00-06:00",
+ "updated_label": "Tuesday, December 15, 2026 \u2014 the 1 AM hour (Central)",
+ "duration_label": "3 minutes 52 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 23
   },
   {
-   "title": "A treatment that asks for one pill a week instead of one pill every day has just cleared the door of two regulators on two continents, and people living with HIV may soon have a choice that fits life better. (opinion)",
+   "title": "For the first time, people living with severe Sjogren's disease in the United States have a targeted treatment approved for their condition, ending a long wait in which doctors could only manage symptoms. (opinion)",
    "host": "Trevor",
    "start": 66
   },
   {
-   "title": "In the largest trial ever run for people whose painful skin disease had already resisted biologic treatment, nearly half reached a clear response measure in sixteen weeks, and their pain eased within a month. (opinion)",
+   "title": "More than eleven hundred cars lined up before early afternoon in Victoria, and ninety volunteers loaded them with thirty thousand kilograms of food so that Christmas could still feel like Christmas. (opinion)",
    "host": "Isabella",
-   "start": 114
+   "start": 108
   },
   {
-   "title": "HISTORY LESSON: Fifty-six years ago today, a battered capsule hit Venus at free-fall speed, tipped onto its side, and whispered for twenty-three minutes, the first voice ever heard from the surface of another planet. (opinion)",
+   "title": "HISTORY LESSON: Sixty-one years ago today, two spacecraft launched on different days found each other in orbit and flew together for five hours, proving that human beings could meet in space on purpose. (opinion)",
    "host": "Trevor",
-   "start": 163
+   "start": 151
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 211
+   "start": 194
   }
  ]
 }
