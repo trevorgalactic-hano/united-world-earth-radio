@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T15:52:00-06:00",
- "updated_label": "Tuesday, December 15, 2026 \u2014 the 3 PM hour (Central)",
- "duration_label": "4 minutes 7 seconds",
+ "updated": "2026-12-15T16:52:00-06:00",
+ "updated_label": "Tuesday, December 15, 2026 \u2014 the 4 PM hour (Central)",
+ "duration_label": "4 minutes 0 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 23
   },
   {
-   "title": "Four First Nations, Manitoba, and Canada have agreed in principle to protect nearly fifty thousand square kilometres of intact watershed, creating the largest land-based protected area in Canada. (opinion)",
+   "title": "A medicine that teaches the immune system to find myeloma kept three out of four patients free of progression for a year, far ahead of the standard treatments it faced. (opinion)",
    "host": "Trevor",
-   "start": 61
+   "start": 62
   },
   {
-   "title": "Delaware has cleared more than half a million old cases automatically, opening doors to jobs, housing, and education for thousands of people ready to work. (opinion)",
+   "title": "Texas is putting more than sixteen million dollars into the hometowns of its bases, so the people who serve and the towns that stand beside them can keep building together. (opinion)",
    "host": "Isabella",
-   "start": 111
+   "start": 108
   },
   {
-   "title": "HISTORY LESSON: In the first week of December 1877, a tinfoil cylinder in a New Jersey workshop spoke a nursery rhyme back to its maker, and recorded sound was born. (opinion)",
+   "title": "HISTORY LESSON: Two hundred and fifty-three years ago tomorrow, about sixty Bostonians threw three hundred and forty-two chests of tea into a cold harbour, and an argument about who gets a voice became a country in the making. (opinion)",
    "host": "Trevor",
-   "start": 160
+   "start": 155
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 208
+   "start": 202
   }
  ]
 }
