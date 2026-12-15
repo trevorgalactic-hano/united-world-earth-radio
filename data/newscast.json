@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T16:52:00-06:00",
- "updated_label": "Tuesday, December 15, 2026 \u2014 the 4 PM hour (Central)",
- "duration_label": "4 minutes 0 seconds",
+ "updated": "2026-12-15T17:52:00-06:00",
+ "updated_label": "Tuesday, December 15, 2026 \u2014 the 5 PM hour (Central)",
+ "duration_label": "4 minutes 1 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 23
   },
   {
-   "title": "A medicine that teaches the immune system to find myeloma kept three out of four patients free of progression for a year, far ahead of the standard treatments it faced. (opinion)",
+   "title": "A weekly pill kept more than half the malaria hospital admissions from happening for 1,795 Ugandan children with sickle cell disease, and the trial was stopped early so every child could switch to the better medicine. (opinion)",
    "host": "Trevor",
-   "start": 62
+   "start": 64
   },
   {
-   "title": "Texas is putting more than sixteen million dollars into the hometowns of its bases, so the people who serve and the towns that stand beside them can keep building together. (opinion)",
+   "title": "Twenty nonprofit housing builders are each receiving one million dollars to get affordable homes through the hardest early steps, so that more families can finally receive keys. (opinion)",
    "host": "Isabella",
-   "start": 108
+   "start": 109
   },
   {
-   "title": "HISTORY LESSON: Two hundred and fifty-three years ago tomorrow, about sixty Bostonians threw three hundred and forty-two chests of tea into a cold harbour, and an argument about who gets a voice became a country in the making. (opinion)",
+   "title": "HISTORY LESSON: Two hundred and fifty-one years ago tomorrow, Jane Austen was born in a Hampshire rectory, and the quiet girl who wrote at a small table would teach the novel to tell the truth about ordinary life. (opinion)",
    "host": "Trevor",
-   "start": 155
+   "start": 156
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 202
+   "start": 205
   }
  ]
 }
