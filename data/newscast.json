@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T17:52:00-06:00",
- "updated_label": "Monday, December 14, 2026 — the 5 PM hour (Central)",
- "duration_label": "4 minutes 24 seconds",
+ "updated": "2026-12-14T18:52:00-06:00",
+ "updated_label": "Monday, December 14, 2026 — the 6 PM hour (Central)",
+ "duration_label": "4 minutes 55 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,29 @@
    "start": 23
   },
   {
-   "title": "America just opened $65 million so community colleges can train workers for high-paying careers without forcing them into unnecessary student debt. (opinion)",
+   "title": "A county in New Mexico just put $3.64 million behind one simple idea: help a family pay the rent on time, and a child gets to stay in the same home, the same school, and the same neighbourhood. (opinion)",
    "host": "Trevor",
-   "start": 64
+   "start": 65
   },
   {
-   "title": "For older patients with a new leukemia diagnosis who cannot endure intensive chemotherapy, a three-drug combination just produced responses in 17 of 18 patients at the dose chosen to move forward. (opinion)",
+   "title": "Colorado just sent nearly $10 million to seventeen local partnerships and one Tribal Nation so that the people who know a landscape best can heal it, open it, and hand it on in better shape. (opinion)",
    "host": "Isabella",
-   "start": 117
+   "start": 111
   },
   {
-   "title": "HISTORY LESSON: 207 years ago today, Alabama became the 22nd state — proof that a place becomes a state first on paper, in a constitution its people write and a resolution its nation signs. (opinion)",
+   "title": "HISTORY LESSON: 130 years ago today, Glasgow opened the third-oldest underground railway on Earth — and when its first day went wrong, the city closed it, made it safe, and ran it for the next thirteen decades. (opinion)",
    "host": "Trevor",
-   "start": 170
+   "start": 157
+  },
+  {
+   "title": "In Kalamazoo, the school day now ends with an orchestra — and Michigan just put $249,860 behind the children who stay after class to play in it. (opinion)",
+   "host": "Isabella",
+   "start": 201
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 221
+   "start": 248
   }
  ]
 }
