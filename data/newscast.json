@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T05:52:00-06:00",
- "updated_label": "Tuesday, December 15, 2026 \u2014 the 5 AM hour (Central)",
- "duration_label": "4 minutes 13 seconds",
+ "updated": "2026-12-15T06:52:00-06:00",
+ "updated_label": "Tuesday, December 15, 2026 \u2014 the 6 AM hour (Central)",
+ "duration_label": "4 minutes 0 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 23
   },
   {
-   "title": "A treatment aimed at the very gene behind a severe childhood epilepsy cut seizures by seventy-seven percent, and some children went a full month with none at all. (opinion)",
+   "title": "For the first time in more than twenty years, women healing from the most common kind of breast cancer have a new hormone pill, and in a trial of 4,170 people it cut the risk of the cancer returning by thirty percent. (opinion)",
    "host": "Trevor",
-   "start": 57
+   "start": 58
   },
   {
-   "title": "North Carolina just said yes to savings accounts for children in foster care, so that a child who starts life in the care of the state can still start adulthood with something saved. (opinion)",
+   "title": "South Carolina is putting six and a half million dollars into sidewalks, parks, and accessible community centers in seventeen towns, because a town a child can walk through safely is a town that is working. (opinion)",
    "host": "Isabella",
-   "start": 113
+   "start": 106
   },
   {
-   "title": "HISTORY LESSON: Eighty-seven years ago today, Atlanta threw a three-day festival for a film nearly four hours long, and the actress who would make Oscar history was not allowed through its door. (opinion)",
+   "title": "HISTORY LESSON: Forty years ago today, a concert hall that had once been saved from demolition reopened its doors after seven silent months, and Horowitz, Sinatra, and Yo-Yo Ma played it back to life in a single night. (opinion)",
    "host": "Trevor",
-   "start": 158
+   "start": 151
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 210
+   "start": 198
   }
  ]
 }
