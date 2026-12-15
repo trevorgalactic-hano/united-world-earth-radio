@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T02:52:00-06:00",
- "updated_label": "Tuesday, December 15, 2026 \u2014 the 2 AM hour (Central)",
- "duration_label": "4 minutes 2 seconds",
+ "updated": "2026-12-15T03:52:00-06:00",
+ "updated_label": "Tuesday, December 15, 2026 \u2014 the 3 AM hour (Central)",
+ "duration_label": "4 minutes 3 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 23
   },
   {
-   "title": "Australia just opened a park larger than many American counties to keep twelve thousand koalas, thirty-six thousand greater gliders, and more than a hundred threatened species safe in their own forest. (opinion)",
+   "title": "Brazil just kept more of the Amazon standing than in any year since satellites began watching in 1988, cutting clearing by nearly forty-two percent in a single year. (opinion)",
    "host": "Trevor",
-   "start": 64
+   "start": 61
   },
   {
-   "title": "Measles deaths have never been lower in recorded history, and vaccination has saved more than sixty million lives since the year 2000. (opinion)",
+   "title": "Three food companies that compete for your grocery dollar just spent a year working together instead, and more than one hundred twenty thousand Americans ate fresh because of it. (opinion)",
    "host": "Isabella",
-   "start": 109
+   "start": 107
   },
   {
-   "title": "HISTORY LESSON: Twenty-five years ago today, the Leaning Tower of Pisa reopened after eleven years of careful work that saved it by straightening it only a little, keeping both the tower and its famous lean. (opinion)",
+   "title": "HISTORY LESSON: One hundred fifty-one years ago today, a church worker who refused to look away from one hurt child founded the world's first agency built to protect children. (opinion)",
    "host": "Trevor",
-   "start": 156
+   "start": 155
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 203
+   "start": 200
   }
  ]
 }
