@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T13:52:00-06:00",
- "updated_label": "Tuesday, December 15, 2026 \u2014 the 1 PM hour (Central)",
- "duration_label": "4 minutes 54 seconds",
+ "updated": "2026-12-15T14:52:00-06:00",
+ "updated_label": "Tuesday, December 15, 2026 \u2014 the 2 PM hour (Central)",
+ "duration_label": "4 minutes 57 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,29 +16,29 @@
    "start": 23
   },
   {
-   "title": "A once-daily pill cut sickle cell pain crises by twenty-seven percent and raised hemoglobin in nearly half of patients, the first therapy since hydroxyurea to improve both measures at once. (opinion)",
+   "title": "A new every-six-weeks maintenance option for a long-acting schizophrenia medicine means fewer clinic visits standing between a person and steady treatment. (opinion)",
    "host": "Trevor",
    "start": 60
   },
   {
-   "title": "North Carolina will gain three hundred good-paying aerospace jobs as Airbus invests more than two hundred and three million dollars to expand its Kinston composites plant. (opinion)",
+   "title": "America's food safety inspectors just gained a fully funded path to about five hundred new awards, training, and mentors for the towns they protect. (opinion)",
    "host": "Isabella",
-   "start": 113
+   "start": 109
   },
   {
-   "title": "HISTORY LESSON: One hundred and thirty-five years ago today, a Canadian teacher in Massachusetts wrote thirteen rules for a game with two peach baskets, and basketball began. (opinion)",
+   "title": "HISTORY LESSON: One hundred and ninety-four years ago today, a boy was born in Dijon who would hold up the Statue of Liberty from the inside and raise the tallest tower on Earth. (opinion)",
    "host": "Trevor",
-   "start": 157
+   "start": 160
   },
   {
-   "title": "Arizona is linking its cancer data into one platform \u2014 so doctors can spot the disease earlier, especially far from the big hospitals. (opinion)",
+   "title": "Ninety days after a stroke that could have left them disabled, nearly two in three patients who took a simple pill twice a day had little or no disability at all. (opinion)",
    "host": "Isabella",
-   "start": 200
+   "start": 210
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 245
+   "start": 260
   }
  ]
 }
