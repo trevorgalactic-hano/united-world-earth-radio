@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T11:52:00-06:00",
- "updated_label": "Tuesday, December 15, 2026 \u2014 the 11 AM hour (Central)",
- "duration_label": "4 minutes 9 seconds",
+ "updated": "2026-12-15T12:52:00-06:00",
+ "updated_label": "Tuesday, December 15, 2026 \u2014 the 12 PM hour (Central)",
+ "duration_label": "9 minutes 12 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,39 @@
    "start": 23
   },
   {
-   "title": "Eight hundred and seven thousand dollars of patient, early money could help build or preserve about three hundred and thirty homes for Cincinnati-area families. (opinion)",
+   "title": "A new heart centre in Cairo will treat about one hundred and thirty-two thousand patients a year for free, and perform twelve thousand free heart surgeries for children and the elderly. (opinion)",
    "host": "Trevor",
-   "start": 61
+   "start": 68
   },
   {
-   "title": "New York State just put about two million dollars behind a simple, wealth-building idea: fix what you own and pass on what you do not need. (opinion)",
+   "title": "Virginia just invested more than three million dollars to bring four worn-down properties back to work, and the projects are expected to create one hundred and thirty-six jobs and twenty-eight homes. (opinion)",
    "host": "Isabella",
-   "start": 107
+   "start": 115
   },
   {
-   "title": "HISTORY LESSON: Sixty years ago today, the man who taught the world that imagination is a trade you practise daily finished his work, and the park he was still building opened without him. (opinion)",
+   "title": "HISTORY LESSON: Sixty-one years ago today, after some two hundred and fifty speeches and a vote taken at two in the morning, Canada chose a single maple leaf as the flag its children would grow up under. (opinion)",
    "host": "Trevor",
-   "start": 156
+   "start": 159
+  },
+  {
+   "title": "Syracuse is rebuilding Parkside Commons \u2014 $269 million to renew 200 homes and add 194 more for the families who need them most. (opinion)",
+   "host": "Isabella",
+   "start": 205
+  },
+  {
+   "title": "Georgia is training its own rural doctors \u2014 a $1.625 million grant that sends every medical student out into the communities that need care most. (opinion)",
+   "host": "Trevor",
+   "start": 250
+  },
+  {
+   "title": "Music \u2014 Safe Travels by Trevor Galactic",
+   "host": "Trevor Galactic",
+   "start": 301
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 204
+   "start": 502
   }
  ]
 }
