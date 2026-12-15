@@ -1,39 +1,44 @@
 {
- "updated": "2026-12-14T19:52:00-06:00",
- "updated_label": "Monday, December 14, 2026 — the 7 PM hour (Central)",
- "duration_label": "4 minutes 16 seconds",
+ "updated": "2026-12-14T20:52:00-06:00",
+ "updated_label": "Monday, December 14, 2026 \u2014 the 8 PM hour (Central)",
+ "duration_label": "5 minutes 13 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome — the hour's headlines",
+   "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
    "start": 23
   },
   {
-   "title": "America just sent more than $96 million to six storm-hit states so that towns can rebuild their water, their roads, and their rail lines stronger than the weather that broke them. (opinion)",
-   "host": "Trevor",
-   "start": 64
-  },
-  {
-   "title": "Nineteen rural Maine projects just won a share of $7 million in federal grants — for rail lines, clean water, trained counsellors, ocean science, and trails that small towns could never fund alone. (opinion)",
+   "title": "Tonight I am seeing cancer-fighting cells made inside the patient's own body, jaguar cubs in a forest where jaguars were thought not to live, two neighbors honored for turning one street into a whole neighborhood, and the nation whose launch site sent the first humans into space join the coalition writing the next chapter. (opinion)",
    "host": "Isabella",
-   "start": 112
+   "start": 68
   },
   {
-   "title": "HISTORY LESSON: 124 years ago today, a cable ship left San Francisco carrying a wire across the whole Pacific — and a governor's young daughter christened it with a wish that it would always carry messages of happiness. (opinion)",
+   "title": "Finland just proved a whole country can power itself without coal, and its air is measurably cleaner for it. (opinion)",
    "host": "Trevor",
+   "start": 118
+  },
+  {
+   "title": "Twenty-two concrete cars parked on the seafloor off Miami Beach are now home to 240 per cent more marine life than the bare sand they replaced. (opinion)",
+   "host": "Isabella",
    "start": 163
+  },
+  {
+   "title": "HISTORY LESSON: Sixty-six years ago today, the nations of the world signed a promise that no child would be turned away from learning because of who they are. (opinion)",
+   "host": "Trevor",
+   "start": 213
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 206
+   "start": 262
   }
  ]
 }
