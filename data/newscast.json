@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T10:52:00-06:00",
- "updated_label": "Tuesday, December 15, 2026 \u2014 the 10 AM hour (Central)",
- "duration_label": "8 minutes 51 seconds",
+ "updated": "2026-12-15T11:52:00-06:00",
+ "updated_label": "Tuesday, December 15, 2026 \u2014 the 11 AM hour (Central)",
+ "duration_label": "4 minutes 9 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,39 +16,24 @@
    "start": 23
   },
   {
-   "title": "One blood draw can now screen for a signal from about one hundred kinds of cancer at once, and the United States has approved it for adults fifty and older. (opinion)",
+   "title": "Eight hundred and seven thousand dollars of patient, early money could help build or preserve about three hundred and thirty homes for Cincinnati-area families. (opinion)",
    "host": "Trevor",
-   "start": 69
+   "start": 61
   },
   {
-   "title": "An artificial intelligence system designed RNA molecules in a computer, and in the laboratory they bound their target tightly and made gene editing up to two and a half times more efficient. (opinion)",
+   "title": "New York State just put about two million dollars behind a simple, wealth-building idea: fix what you own and pass on what you do not need. (opinion)",
    "host": "Isabella",
-   "start": 119
+   "start": 107
   },
   {
-   "title": "HISTORY LESSON: Thirty-three years ago today, two prime ministers signed a declaration that made consent, not coercion, the only road to Ireland's future, and the ceasefires followed within a year. (opinion)",
+   "title": "HISTORY LESSON: Sixty years ago today, the man who taught the world that imagination is a trade you practise daily finished his work, and the park he was still building opened without him. (opinion)",
    "host": "Trevor",
-   "start": 170
-  },
-  {
-   "title": "Two satellites no bigger than microwave ovens just became whole spacecraft, and flying hours apart they will watch the highest ice clouds over the tropics through one full day. (opinion)",
-   "host": "Isabella",
-   "start": 221
-  },
-  {
-   "title": "Before you throw away the toaster, the lamp, or anything else you love, sit down with it the way a radio man sits down with a silent set. (opinion)",
-   "host": "Trevor",
-   "start": 275
-  },
-  {
-   "title": "Music \u2014 Artsy by Trevor Galactic",
-   "host": "Trevor Galactic",
-   "start": 331
+   "start": 156
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 483
+   "start": 204
   }
  ]
 }
