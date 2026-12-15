@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T06:52:00-06:00",
- "updated_label": "Tuesday, December 15, 2026 \u2014 the 6 AM hour (Central)",
- "duration_label": "4 minutes 0 seconds",
+ "updated": "2026-12-15T07:52:00-06:00",
+ "updated_label": "Tuesday, December 15, 2026 \u2014 the 7 AM hour (Central)",
+ "duration_label": "3 minutes 56 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 23
   },
   {
-   "title": "For the first time in more than twenty years, women healing from the most common kind of breast cancer have a new hormone pill, and in a trial of 4,170 people it cut the risk of the cancer returning by thirty percent. (opinion)",
+   "title": "Every single patient who could be counted in the final results of the first CRISPR medicine's big sickle cell trial went at least one full year without a severe pain crisis, and the average stretch without one ran to nearly four years. (opinion)",
    "host": "Trevor",
-   "start": 58
+   "start": 61
   },
   {
-   "title": "South Carolina is putting six and a half million dollars into sidewalks, parks, and accessible community centers in seventeen towns, because a town a child can walk through safely is a town that is working. (opinion)",
+   "title": "New York is putting another ten million dollars between hackers and the water its families drink, because the safest tap in town is the one somebody guarded before anything went wrong. (opinion)",
    "host": "Isabella",
-   "start": 106
+   "start": 107
   },
   {
-   "title": "HISTORY LESSON: Forty years ago today, a concert hall that had once been saved from demolition reopened its doors after seven silent months, and Horowitz, Sinatra, and Yo-Yo Ma played it back to life in a single night. (opinion)",
+   "title": "HISTORY LESSON: Sixty-two years ago today, a patent was granted for a memory made of tiny iron rings threaded on wires, and that woven memory carried the first generation of computers, including the machines that learned to forecast the weather. (opinion)",
    "host": "Trevor",
-   "start": 151
+   "start": 149
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 198
+   "start": 195
   }
  ]
 }
