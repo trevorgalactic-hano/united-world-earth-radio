@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T22:52:00-06:00",
- "updated_label": "Monday, December 14, 2026 \u2014 the 10 PM hour (Central)",
- "duration_label": "3 minutes 53 seconds",
+ "updated": "2026-12-14T23:52:00-06:00",
+ "updated_label": "Monday, December 14, 2026 \u2014 the 11 PM hour (Central)",
+ "duration_label": "4 minutes 4 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 23
   },
   {
-   "title": "Nine cheetahs are walking free again in a Zambian valley where no cheetah had been recorded since 1998, and the neighbours who built their sanctuary are sharing in the work and the reward. (opinion)",
+   "title": "For twenty-five straight years, sixty-eight wild places that people mostly left alone kept quietly breathing in more carbon than they breathed out, through droughts, heat waves, and deluges alike. (opinion)",
    "host": "Trevor",
    "start": 62
   },
   {
-   "title": "Every single older adult in a vaccine trial answered the shot, all 120 of them, against the virus behind the common cold and the flare-ups that send lung patients to hospital. (opinion)",
+   "title": "Teenagers whose hands hurt too much for ordinary school days now have the first treatment the FDA has ever approved specifically for their condition, and nearly two in three reached clear or almost clear skin in its trial. (opinion)",
    "host": "Isabella",
-   "start": 106
+   "start": 108
   },
   {
-   "title": "HISTORY LESSON: Thirteen years ago today, a spacecraft hovered a hundred metres above the Moon, chose its own landing spot, and set down gently, ending a 37-year silence of soft landings and giving the Moon its Jade Rabbit. (opinion)",
+   "title": "HISTORY LESSON: Two hundred thirty-five years ago on December 15, one state's vote turned ten written promises into law, and a young republic learned that a constitution earns trust by limiting its own power. (opinion)",
    "host": "Trevor",
-   "start": 152
+   "start": 155
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 192
+   "start": 203
   }
  ]
 }
