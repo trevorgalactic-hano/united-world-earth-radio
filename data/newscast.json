@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T04:52:00-06:00",
- "updated_label": "Tuesday, December 15, 2026 \u2014 the 4 AM hour (Central)",
- "duration_label": "4 minutes 4 seconds",
+ "updated": "2026-12-15T05:52:00-06:00",
+ "updated_label": "Tuesday, December 15, 2026 \u2014 the 5 AM hour (Central)",
+ "duration_label": "4 minutes 13 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 23
   },
   {
-   "title": "Namibia just proved that the world's leading infectious cause of blindness can be eliminated, becoming the thirty-fifth country on Earth to do it. (opinion)",
+   "title": "A treatment aimed at the very gene behind a severe childhood epilepsy cut seizures by seventy-seven percent, and some children went a full month with none at all. (opinion)",
    "host": "Trevor",
-   "start": 58
+   "start": 57
   },
   {
-   "title": "West Virginia just sent more than five point seven million dollars into the Eastern Panhandle so that rural patients can be watched over, driven to care, and helped back to work. (opinion)",
+   "title": "North Carolina just said yes to savings accounts for children in foster care, so that a child who starts life in the care of the state can still start adulthood with something saved. (opinion)",
    "host": "Isabella",
-   "start": 103
+   "start": 113
   },
   {
-   "title": "HISTORY LESSON: Seventeen years ago today, an aeroplane built mostly of a material no passenger jet had ever trusted lifted off in the rain, more than two years late, and opened the twenty-first century of flight. (opinion)",
+   "title": "HISTORY LESSON: Eighty-seven years ago today, Atlanta threw a three-day festival for a film nearly four hours long, and the actress who would make Oscar history was not allowed through its door. (opinion)",
    "host": "Trevor",
-   "start": 154
+   "start": 158
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 200
+   "start": 210
   }
  ]
 }
