@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T09:52:00-06:00",
- "updated_label": "Tuesday, December 15, 2026 \u2014 the 9 AM hour (Central)",
- "duration_label": "3 minutes 37 seconds",
+ "updated": "2026-12-15T10:52:00-06:00",
+ "updated_label": "Tuesday, December 15, 2026 \u2014 the 10 AM hour (Central)",
+ "duration_label": "8 minutes 51 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,39 @@
    "start": 23
   },
   {
-   "title": "The world protected a tenth of its ocean, brought wild tigers back by more than seventy percent, and put eight point three billion dollars behind keeping tropical forests standing, all in the work of a single hopeful year. (opinion)",
+   "title": "One blood draw can now screen for a signal from about one hundred kinds of cancer at once, and the United States has approved it for adults fifty and older. (opinion)",
    "host": "Trevor",
-   "start": 59
+   "start": 69
   },
   {
-   "title": "For people whose own blood turns sunlight into pain, an oral medicine gave back twelve extra hours of pain-free sunshine in a single month and cut painful reactions by seventy-one percent. (opinion)",
+   "title": "An artificial intelligence system designed RNA molecules in a computer, and in the laboratory they bound their target tightly and made gene editing up to two and a half times more efficient. (opinion)",
    "host": "Isabella",
-   "start": 101
+   "start": 119
   },
   {
-   "title": "HISTORY LESSON: One hundred thirty-two years ago today, a New York audience first heard the New World Symphony in public rehearsal, and a Bohemian composer proved that America's own songs could carry a great symphony. (opinion)",
+   "title": "HISTORY LESSON: Thirty-three years ago today, two prime ministers signed a declaration that made consent, not coercion, the only road to Ireland's future, and the ceasefires followed within a year. (opinion)",
    "host": "Trevor",
-   "start": 141
+   "start": 170
+  },
+  {
+   "title": "Two satellites no bigger than microwave ovens just became whole spacecraft, and flying hours apart they will watch the highest ice clouds over the tropics through one full day. (opinion)",
+   "host": "Isabella",
+   "start": 221
+  },
+  {
+   "title": "Before you throw away the toaster, the lamp, or anything else you love, sit down with it the way a radio man sits down with a silent set. (opinion)",
+   "host": "Trevor",
+   "start": 275
+  },
+  {
+   "title": "Music \u2014 Artsy by Trevor Galactic",
+   "host": "Trevor Galactic",
+   "start": 331
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 180
+   "start": 483
   }
  ]
 }
