@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T07:52:00-06:00",
- "updated_label": "Tuesday, December 15, 2026 \u2014 the 7 AM hour (Central)",
- "duration_label": "3 minutes 56 seconds",
+ "updated": "2026-12-15T08:52:00-06:00",
+ "updated_label": "Tuesday, December 15, 2026 \u2014 the 8 AM hour (Central)",
+ "duration_label": "4 minutes 49 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,29 @@
    "start": 23
   },
   {
-   "title": "Every single patient who could be counted in the final results of the first CRISPR medicine's big sickle cell trial went at least one full year without a severe pain crisis, and the average stretch without one ran to nearly four years. (opinion)",
-   "host": "Trevor",
-   "start": 61
-  },
-  {
-   "title": "New York is putting another ten million dollars between hackers and the water its families drink, because the safest tap in town is the one somebody guarded before anything went wrong. (opinion)",
+   "title": "This morning I am seeing a stepping stone to amino acids in the sky of Saturn's largest moon, a crop plant talk back to the parasite feeding on it, eighteen ordinary people honored for risking everything to save strangers, and the little Detroit house where Motown was born open its doors again. (opinion)",
    "host": "Isabella",
-   "start": 107
+   "start": 67
   },
   {
-   "title": "HISTORY LESSON: Sixty-two years ago today, a patent was granted for a memory made of tiny iron rings threaded on wires, and that woven memory carried the first generation of computers, including the machines that learned to forecast the weather. (opinion)",
+   "title": "Two years after a precision stem cell transplant, nearly three of every four patients in a large trial were alive and free of the chronic immune attack that so often shadows a cure, against fewer than one in five after a conventional transplant. (opinion)",
    "host": "Trevor",
-   "start": 149
+   "start": 113
+  },
+  {
+   "title": "Massachusetts just approved more than forty-four million dollars for clean water, and the largest share buys one Cape Cod town a modern wastewater plant at zero percent interest. (opinion)",
+   "host": "Isabella",
+   "start": 161
+  },
+  {
+   "title": "HISTORY LESSON: One hundred eighty-nine years ago today, a fire took nearly ten thousand of America's first patents, and the recovery that began with inventors mailing back their own copies is still finding lost inventions today. (opinion)",
+   "host": "Trevor",
+   "start": 204
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 195
+   "start": 246
   }
  ]
 }
