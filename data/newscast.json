@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T08:52:00-06:00",
- "updated_label": "Wednesday, December 16, 2026 \u2014 the 8 AM hour (Central)",
- "duration_label": "5 minutes 45 seconds",
+ "updated": "2026-12-16T09:52:00-06:00",
+ "updated_label": "Wednesday, December 16, 2026 \u2014 the 9 AM hour (Central)",
+ "duration_label": "4 minutes 30 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,29 +16,24 @@
    "start": 23
   },
   {
-   "title": "This morning I am seeing a tiny snail thought lost forever found alive on a Tahiti mountain, more than nine thousand food items packed by neighbors in Ohio, and a first real hope moving through review for people who have never had an approved medicine at all. (opinion)",
-   "host": "Isabella",
-   "start": 70
-  },
-  {
-   "title": "Wisconsin has put another thirty-five million dollars within reach of families whose wells carry forever chemicals, and one island village of forty-five hundred people is showing the whole state how a town climbs out of contaminated water for good. (opinion)",
+   "title": "A woman who began by searching for missing children in her own villages has now helped about seventy-four thousand survivors rebuild their lives, and the world's migration agency has given her its very first Crossroads Award. (opinion)",
    "host": "Trevor",
-   "start": 133
+   "start": 74
   },
   {
-   "title": "A medicine aimed at a signal no approved treatment targets has now passed a full year-long Phase 3 test in ulcerative colitis, roughly tripling remission over placebo at both twelve weeks and fifty-two weeks. (opinion)",
+   "title": "Fifty-five of fifty-six people who once needed blood transfusions for life have now gone at least a full year without one, in the final results of the first CRISPR medicine's thalassaemia trial. (opinion)",
    "host": "Isabella",
-   "start": 187
+   "start": 125
   },
   {
-   "title": "HISTORY LESSON: Forty-three years ago today, a chemist completed the first successful experiment of a method that copies a single stretch of DNA into billions, and the enzyme that made it practical had been found years earlier in a Yellowstone hot spring. (opinion)",
+   "title": "HISTORY LESSON: Three hundred and thirty-seven years ago today, a bill of rights received royal assent in England and wrote into law the simple, world-changing rule that no ruler stands above the consent of the governed. (opinion)",
    "host": "Trevor",
-   "start": 243
+   "start": 182
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 305
+   "start": 229
   }
  ]
 }
