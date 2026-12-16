@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T12:52:00-06:00",
- "updated_label": "Wednesday, December 16, 2026 \u2014 the 12 PM hour (Central)",
- "duration_label": "9 minutes 48 seconds",
+ "updated": "2026-12-16T13:52:00-06:00",
+ "updated_label": "Wednesday, December 16, 2026 \u2014 the 1 PM hour (Central)",
+ "duration_label": "4 minutes 16 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,42 +13,27 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Depression care that once asked for thirty-six visits over two months can now be completed in less than two weeks. (opinion)",
+   "title": "Nine thousand young people, from Tuskegee to Bluefield and across seventeen countries, are about to meet face to face without leaving home, and learn to lead together. (opinion)",
    "host": "Trevor",
-   "start": 66
+   "start": 61
   },
   {
-   "title": "From ten million miles away, a spacecraft caught sunlight shining off Earth's oceans, and that small glint may one day reveal oceans on other worlds. (opinion)",
+   "title": "More than $111 million in federal investment is on its way to twelve states, to rebuild the water, power, and training ground that good jobs stand on. (opinion)",
    "host": "Isabella",
-   "start": 116
+   "start": 110
   },
   {
-   "title": "HISTORY LESSON: Seventy-two years ago today, a scientist working with a press he built himself made the first diamond that anyone could make again, and proved that a result is only knowledge when it can be repeated. (opinion)",
+   "title": "HISTORY LESSON: Two hundred and fifty years ago today, Johann Wilhelm Ritter was born, the young experimenter who proved that sunlight carries light no eye can see, and built some of the first batteries to store electricity. (opinion)",
    "host": "Trevor",
-   "start": 169
-  },
-  {
-   "title": "Pennsylvania just put $4 million behind the clinics closest to home \u2014 sixteen local health organizations expanding care where doctors are scarcest. (opinion)",
-   "host": "Isabella",
-   "start": 216
-  },
-  {
-   "title": "Florida is rebuilding its first line of defense \u2014 oyster reefs, pine forests and small-town plans, backed by $200,000 for twelve local groups. (opinion)",
-   "host": "Trevor",
-   "start": 267
-  },
-  {
-   "title": "Music \u2014 Save Me Now by Trevor Galactic",
-   "host": "Trevor Galactic",
-   "start": 326
+   "start": 161
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 537
+   "start": 211
   }
  ]
 }
