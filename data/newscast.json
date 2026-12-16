@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T05:52:00-06:00",
- "updated_label": "Wednesday, December 16, 2026 \u2014 the 5 AM hour (Central)",
- "duration_label": "4 minutes 14 seconds",
+ "updated": "2026-12-16T06:52:00-06:00",
+ "updated_label": "Wednesday, December 16, 2026 \u2014 the 6 AM hour (Central)",
+ "duration_label": "4 minutes 17 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 23
   },
   {
-   "title": "In Flint this week, neighbours are walking six hundred and twenty-five families through a Christmas Town built for them, so that one thousand seven hundred and three children wake up warm, fed, and remembered. (opinion)",
+   "title": "The first cholesterol medicine of its kind that is taken as a once-a-day pill just lowered harmful cholesterol further with a familiar statin beside it than either medicine managed alone, in a study of nine hundred and ninety-six people who had never been treated before. (opinion)",
    "host": "Trevor",
-   "start": 68
+   "start": 65
   },
   {
-   "title": "A faulty brain enzyme left a measurable fingerprint in the spinal fluid of every Parkinson's patient in a small year-long study, and after twelve months of a pill designed to repair that enzyme, the fingerprint had faded by a median of eighty-seven percent. (opinion)",
+   "title": "More than half of the patients given a new eye medicine for retinas swollen by inflammation could read at least fifteen more letters on the eye chart after six months, against fewer than four in a hundred of those given a sham treatment. (opinion)",
    "host": "Isabella",
-   "start": 112
+   "start": 118
   },
   {
-   "title": "HISTORY LESSON: Fifty-five years ago today, a general signed one short document on a racecourse in Dhaka, a nine-month war ended that same afternoon, and a new nation named Bangladesh stood up in peace. (opinion)",
+   "title": "HISTORY LESSON: Thirty-five years ago today, the last republic of a dissolving empire voted itself free by law, two hundred and seventy deputies to twelve, and a president signed a nation's independence into being before the evening was out. (opinion)",
    "host": "Trevor",
-   "start": 159
+   "start": 164
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 212
+   "start": 216
   }
  ]
 }
