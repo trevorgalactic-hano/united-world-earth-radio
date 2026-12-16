@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T20:52:00-06:00",
- "updated_label": "Tuesday, December 15, 2026 \u2014 the 8 PM hour (Central)",
- "duration_label": "5 minutes 10 seconds",
+ "updated": "2026-12-15T21:52:00-06:00",
+ "updated_label": "Tuesday, December 15, 2026 \u2014 the 9 PM hour (Central)",
+ "duration_label": "4 minutes 25 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,29 +16,24 @@
    "start": 23
   },
   {
-   "title": "Tonight I am seeing retired cranberry bogs become living wetlands again, a small Ohio pantry empty its shelves into the arms of its neighbors, twenty-three thousand toys fill eleven trailers in Idaho, and a museum in the Arizona pines open its doors after six quiet years. (opinion)",
-   "host": "Isabella",
-   "start": 73
-  },
-  {
-   "title": "Safe sewer service is coming for the first time to hundreds of families in Tornillo, Texas, because a 13.75 million dollar clean-water project just won its funding. (opinion)",
+   "title": "More than twenty-one thousand people across five Solomon Islands provinces are about to gain solar light, safe water, and power for their schools and clinics, because two nations signed a treaty and then kept their word. (opinion)",
    "host": "Trevor",
-   "start": 124
+   "start": 68
   },
   {
-   "title": "Thirty-seven neighborhood organizations across New York just received 7.3 million dollars to clean their own air and water, and to train their own young people to keep doing it. (opinion)",
+   "title": "Clean water in Oregon is receiving 6.1 million dollars of reinforcements, because two senators did the unglamorous work of bringing federal money home to the tap. (opinion)",
    "host": "Isabella",
-   "start": 172
+   "start": 119
   },
   {
-   "title": "HISTORY LESSON: In 1854 a London doctor mapped a deadly outbreak house by house, traced it to one water pump, and taught the world that clean water is medicine. (opinion)",
+   "title": "HISTORY LESSON: One hundred and nineteen years ago tomorrow, sixteen white battleships steamed out of Virginia on a fourteen-month voyage around the world, and the chapter sailors remembered longest was the one where they stopped to help strangers. (opinion)",
    "host": "Trevor",
-   "start": 223
+   "start": 170
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 270
+   "start": 222
   }
  ]
 }
