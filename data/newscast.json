@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T21:52:00-06:00",
- "updated_label": "Tuesday, December 15, 2026 \u2014 the 9 PM hour (Central)",
- "duration_label": "4 minutes 25 seconds",
+ "updated": "2026-12-15T22:52:00-06:00",
+ "updated_label": "Tuesday, December 15, 2026 \u2014 the 10 PM hour (Central)",
+ "duration_label": "4 minutes 15 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 23
   },
   {
-   "title": "More than twenty-one thousand people across five Solomon Islands provinces are about to gain solar light, safe water, and power for their schools and clinics, because two nations signed a treaty and then kept their word. (opinion)",
+   "title": "Texas just won a 22.6 billion dollar chip campus that will create 2,099 jobs in its first phase, because public servants and the world's largest chipmaker chose to build the future in Brazos County. (opinion)",
    "host": "Trevor",
-   "start": 68
+   "start": 66
   },
   {
-   "title": "Clean water in Oregon is receiving 6.1 million dollars of reinforcements, because two senators did the unglamorous work of bringing federal money home to the tap. (opinion)",
+   "title": "America is building a national center to help teenagers read and write with strength, because a child who can read deeply can shape his or her own future. (opinion)",
    "host": "Isabella",
-   "start": 119
+   "start": 115
   },
   {
-   "title": "HISTORY LESSON: One hundred and nineteen years ago tomorrow, sixteen white battleships steamed out of Virginia on a fourteen-month voyage around the world, and the chapter sailors remembered longest was the one where they stopped to help strangers. (opinion)",
+   "title": "HISTORY LESSON: Seventy-nine years ago tomorrow, two scientists pressed gold contacts against a slab of germanium and made a signal one hundred times stronger, and every chip in the world still stands on that afternoon. (opinion)",
    "host": "Trevor",
-   "start": 170
+   "start": 161
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 222
+   "start": 214
   }
  ]
 }
