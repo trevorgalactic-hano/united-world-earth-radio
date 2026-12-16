@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T17:52:00-06:00",
- "updated_label": "Tuesday, December 15, 2026 \u2014 the 5 PM hour (Central)",
- "duration_label": "4 minutes 1 seconds",
+ "updated": "2026-12-15T18:52:00-06:00",
+ "updated_label": "Tuesday, December 15, 2026 \u2014 the 6 PM hour (Central)",
+ "duration_label": "5 minutes 0 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,29 @@
    "start": 23
   },
   {
-   "title": "A weekly pill kept more than half the malaria hospital admissions from happening for 1,795 Ugandan children with sickle cell disease, and the trial was stopped early so every child could switch to the better medicine. (opinion)",
+   "title": "One gift of one billion dollars is now moving through more than 250 food banks to the tables of American families, the largest donation Feeding America has ever received. (opinion)",
    "host": "Trevor",
-   "start": 64
+   "start": 66
   },
   {
-   "title": "Twenty nonprofit housing builders are each receiving one million dollars to get affordable homes through the hardest early steps, so that more families can finally receive keys. (opinion)",
+   "title": "Alabama is sending more than 3.5 million dollars to the centers that sit beside abused children and tell their story to a court only once, so healing can begin sooner. (opinion)",
    "host": "Isabella",
-   "start": 109
+   "start": 111
   },
   {
-   "title": "HISTORY LESSON: Two hundred and fifty-one years ago tomorrow, Jane Austen was born in a Hampshire rectory, and the quiet girl who wrote at a small table would teach the novel to tell the truth about ordinary life. (opinion)",
+   "title": "HISTORY LESSON: Two hundred and fifty-six years ago tomorrow, a baby baptized in Bonn grew up to write the most joyful music ever composed after he could no longer hear it. (opinion)",
    "host": "Trevor",
-   "start": 156
+   "start": 161
+  },
+  {
+   "title": "Georgia is building an honor chorus where every voice belongs \u2014 high school singers with and without disabilities on one stage, backed by $130,000 and a promise that no singer sits out. (opinion)",
+   "host": "Isabella",
+   "start": 215
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 205
+   "start": 264
   }
  ]
 }
