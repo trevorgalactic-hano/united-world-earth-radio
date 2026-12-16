@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T18:52:00-06:00",
- "updated_label": "Tuesday, December 15, 2026 \u2014 the 6 PM hour (Central)",
- "duration_label": "5 minutes 0 seconds",
+ "updated": "2026-12-15T19:52:00-06:00",
+ "updated_label": "Tuesday, December 15, 2026 \u2014 the 7 PM hour (Central)",
+ "duration_label": "4 minutes 5 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,29 +16,24 @@
    "start": 23
   },
   {
-   "title": "One gift of one billion dollars is now moving through more than 250 food banks to the tables of American families, the largest donation Feeding America has ever received. (opinion)",
+   "title": "More than one hundred million dollars is on its way to sixty-five airport safety projects in thirteen states, so the runways American families trust are rebuilt before they fail. (opinion)",
    "host": "Trevor",
-   "start": 66
+   "start": 62
   },
   {
-   "title": "Alabama is sending more than 3.5 million dollars to the centers that sit beside abused children and tell their story to a court only once, so healing can begin sooner. (opinion)",
+   "title": "A Mississippi family home passed down without a will can now stay in the family, because legal aid teams just received the money to clear the titles that protect it. (opinion)",
    "host": "Isabella",
    "start": 111
   },
   {
-   "title": "HISTORY LESSON: Two hundred and fifty-six years ago tomorrow, a baby baptized in Bonn grew up to write the most joyful music ever composed after he could no longer hear it. (opinion)",
+   "title": "HISTORY LESSON: Twenty-two years ago tomorrow, a spacecraft launched in 1977 crossed the invisible shock wave where the Sun's wind finally slows, and entered a region no machine had ever explored. (opinion)",
    "host": "Trevor",
-   "start": 161
-  },
-  {
-   "title": "Georgia is building an honor chorus where every voice belongs \u2014 high school singers with and without disabilities on one stage, backed by $130,000 and a promise that no singer sits out. (opinion)",
-   "host": "Isabella",
-   "start": 215
+   "start": 159
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 264
+   "start": 207
   }
  ]
 }
