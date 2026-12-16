@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T11:52:00-06:00",
- "updated_label": "Wednesday, December 16, 2026 \u2014 the 11 AM hour (Central)",
- "duration_label": "4 minutes 20 seconds",
+ "updated": "2026-12-16T12:52:00-06:00",
+ "updated_label": "Wednesday, December 16, 2026 \u2014 the 12 PM hour (Central)",
+ "duration_label": "9 minutes 48 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,39 @@
    "start": 22
   },
   {
-   "title": "Europe has authorized the first small molecule GLP-1 pill for both weight management and type 2 diabetes, a once-daily tablet that can be taken without fasting and could reach up to thirty countries. (opinion)",
+   "title": "Depression care that once asked for thirty-six visits over two months can now be completed in less than two weeks. (opinion)",
    "host": "Trevor",
-   "start": 67
+   "start": 66
   },
   {
-   "title": "Scientists have built the most complete blueprint of brain wiring ever assembled for a vertebrate brain, and they have made the data free for anyone to rebuild about one hundred thousand neurons. (opinion)",
+   "title": "From ten million miles away, a spacecraft caught sunlight shining off Earth's oceans, and that small glint may one day reveal oceans on other worlds. (opinion)",
    "host": "Isabella",
-   "start": 120
+   "start": 116
   },
   {
-   "title": "HISTORY LESSON: Ninety-seven years ago today, a small cartoon studio reorganized itself as Walt Disney Productions, and a partnership became a company built to carry a dream for a century. (opinion)",
+   "title": "HISTORY LESSON: Seventy-two years ago today, a scientist working with a press he built himself made the first diamond that anyone could make again, and proved that a result is only knowledge when it can be repeated. (opinion)",
    "host": "Trevor",
-   "start": 173
+   "start": 169
+  },
+  {
+   "title": "Pennsylvania just put $4 million behind the clinics closest to home \u2014 sixteen local health organizations expanding care where doctors are scarcest. (opinion)",
+   "host": "Isabella",
+   "start": 216
+  },
+  {
+   "title": "Florida is rebuilding its first line of defense \u2014 oyster reefs, pine forests and small-town plans, backed by $200,000 for twelve local groups. (opinion)",
+   "host": "Trevor",
+   "start": 267
+  },
+  {
+   "title": "Music \u2014 Save Me Now by Trevor Galactic",
+   "host": "Trevor Galactic",
+   "start": 326
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 222
+   "start": 537
   }
  ]
 }
