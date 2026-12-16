@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T16:52:00-06:00",
- "updated_label": "Wednesday, December 16, 2026 \u2014 the 4 PM hour (Central)",
- "duration_label": "9 minutes 52 seconds",
+ "updated": "2026-12-16T17:52:00-06:00",
+ "updated_label": "Wednesday, December 16, 2026 \u2014 the 5 PM hour (Central)",
+ "duration_label": "7 minutes 42 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,39 +16,39 @@
    "start": 22
   },
   {
-   "title": "Sixty-two of every hundred Louisiana third graders started this school year reading on or above grade level \u2014 the strongest start any grade has ever posted since the state began checking every young reader. (opinion)",
+   "title": "For the first time in history, a treatment for Sanfilippo Syndrome Type B is in front of the FDA, carried there by twenty-two children, their families, and seven years of careful science. (opinion)",
    "host": "Trevor",
-   "start": 68
+   "start": 64
   },
   {
-   "title": "They were gone from this desert for more than a century \u2014 and this spring, bison calves opened their eyes again on the grasslands of Cuatro Ci\u00e9negas. (opinion)",
+   "title": "Five and a half million dollars is on its way to eight West Virginia health teams, aimed at shorter waits, care closer to home, and more help for mothers and newborns. (opinion)",
    "host": "Isabella",
-   "start": 124
+   "start": 116
   },
   {
-   "title": "Two hundred million dollars is now aimed at the two quiet killers that take the most vulnerable first, and eleven thousand newborns are about to be watched every minute so that warning signs are caught in time. (opinion)",
+   "title": "HISTORY LESSON: On December 17, 1989, a Christmas cartoon about a struggling family and a rescued greyhound became the first half-hour episode of a series still running more than three and a half decades later. (opinion)",
    "host": "Trevor",
-   "start": 187
+   "start": 163
   },
   {
-   "title": "New York just put more than sixty-one million dollars into the air its schoolchildren breathe, and twenty-seven school buildings are about to get cleaner, quieter, and cheaper to run. (opinion)",
+   "title": "A patch no bigger than a postage stamp has learned the oldest move in medicine \u2014 the slow, careful pinch of a doctor's fingers \u2014 and it can keep feeling for twelve hours straight. (opinion)",
    "host": "Isabella",
-   "start": 252
+   "start": 210
   },
   {
-   "title": "HISTORY LESSON: For forty years the best neonatal ward in America stood on a boardwalk, where a quarter bought a look at tiny babies in glass boxes, and the admission money paid for the care that saved more than six thousand of them. (opinion)",
+   "title": "His team had just won its playoff game in overtime, and on his way to celebrate he stopped instead \u2014 to put an arm around the other coach's crying eleven-year-old son. (opinion)",
    "host": "Trevor",
-   "start": 310
+   "start": 259
   },
   {
-   "title": "Music \u2014 Blackhole by Trevor Galactic",
+   "title": "Music \u2014 Old Shoes by Trevor Galactic",
    "host": "Trevor Galactic",
-   "start": 376
+   "start": 312
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 549
+   "start": 419
   }
  ]
 }
