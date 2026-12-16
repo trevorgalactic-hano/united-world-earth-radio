@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T19:52:00-06:00",
- "updated_label": "Tuesday, December 15, 2026 \u2014 the 7 PM hour (Central)",
- "duration_label": "4 minutes 5 seconds",
+ "updated": "2026-12-15T20:52:00-06:00",
+ "updated_label": "Tuesday, December 15, 2026 \u2014 the 8 PM hour (Central)",
+ "duration_label": "5 minutes 10 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,29 @@
    "start": 23
   },
   {
-   "title": "More than one hundred million dollars is on its way to sixty-five airport safety projects in thirteen states, so the runways American families trust are rebuilt before they fail. (opinion)",
-   "host": "Trevor",
-   "start": 62
-  },
-  {
-   "title": "A Mississippi family home passed down without a will can now stay in the family, because legal aid teams just received the money to clear the titles that protect it. (opinion)",
+   "title": "Tonight I am seeing retired cranberry bogs become living wetlands again, a small Ohio pantry empty its shelves into the arms of its neighbors, twenty-three thousand toys fill eleven trailers in Idaho, and a museum in the Arizona pines open its doors after six quiet years. (opinion)",
    "host": "Isabella",
-   "start": 111
+   "start": 73
   },
   {
-   "title": "HISTORY LESSON: Twenty-two years ago tomorrow, a spacecraft launched in 1977 crossed the invisible shock wave where the Sun's wind finally slows, and entered a region no machine had ever explored. (opinion)",
+   "title": "Safe sewer service is coming for the first time to hundreds of families in Tornillo, Texas, because a 13.75 million dollar clean-water project just won its funding. (opinion)",
    "host": "Trevor",
-   "start": 159
+   "start": 124
+  },
+  {
+   "title": "Thirty-seven neighborhood organizations across New York just received 7.3 million dollars to clean their own air and water, and to train their own young people to keep doing it. (opinion)",
+   "host": "Isabella",
+   "start": 172
+  },
+  {
+   "title": "HISTORY LESSON: In 1854 a London doctor mapped a deadly outbreak house by house, traced it to one water pump, and taught the world that clean water is medicine. (opinion)",
+   "host": "Trevor",
+   "start": 223
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 207
+   "start": 270
   }
  ]
 }
