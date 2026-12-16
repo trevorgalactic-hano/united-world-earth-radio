@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T09:52:00-06:00",
- "updated_label": "Wednesday, December 16, 2026 \u2014 the 9 AM hour (Central)",
- "duration_label": "4 minutes 30 seconds",
+ "updated": "2026-12-16T10:52:00-06:00",
+ "updated_label": "Wednesday, December 16, 2026 \u2014 the 10 AM hour (Central)",
+ "duration_label": "5 minutes 55 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,29 @@
    "start": 23
   },
   {
-   "title": "A woman who began by searching for missing children in her own villages has now helped about seventy-four thousand survivors rebuild their lives, and the world's migration agency has given her its very first Crossroads Award. (opinion)",
+   "title": "The first patients have now been treated for kidney stones while fully awake, with no incisions and no anesthesia, by sound waves delivered from outside the body. (opinion)",
    "host": "Trevor",
    "start": 74
   },
   {
-   "title": "Fifty-five of fifty-six people who once needed blood transfusions for life have now gone at least a full year without one, in the final results of the first CRISPR medicine's thalassaemia trial. (opinion)",
+   "title": "Minnesota has sent more than twenty million dollars to thirty-four small communities to repair homes, fix water systems, and renew the main streets where ordinary life happens. (opinion)",
    "host": "Isabella",
-   "start": 125
+   "start": 132
   },
   {
-   "title": "HISTORY LESSON: Three hundred and thirty-seven years ago today, a bill of rights received royal assent in England and wrote into law the simple, world-changing rule that no ruler stands above the consent of the governed. (opinion)",
+   "title": "HISTORY LESSON: Five hundred and twenty-nine years ago today, a small Portuguese fleet sailed past the furthest point any European ship had ever reached on the African coast, and into waters no European vessel had ever entered. (opinion)",
    "host": "Trevor",
-   "start": 182
+   "start": 190
+  },
+  {
+   "title": "A single small blue dot below the bright heart of a distant galaxy is now helping astronomers measure how fast the whole universe is growing. (opinion)",
+   "host": "Isabella",
+   "start": 246
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 229
+   "start": 307
   }
  ]
 }
