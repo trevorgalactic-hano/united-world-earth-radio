@@ -1,39 +1,54 @@
 {
- "updated": "2026-12-16T15:52:00-06:00",
- "updated_label": "Wednesday, December 16, 2026 — the 3 PM hour (Central)",
- "duration_label": "4 minutes 8 seconds",
+ "updated": "2026-12-16T16:52:00-06:00",
+ "updated_label": "Wednesday, December 16, 2026 \u2014 the 4 PM hour (Central)",
+ "duration_label": "9 minutes 52 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome — the hour's headlines",
+   "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "Wisconsin just won five million dollars to make its schools safer, and the first work is training the adults who protect its children. (opinion)",
+   "title": "Sixty-two of every hundred Louisiana third graders started this school year reading on or above grade level \u2014 the strongest start any grade has ever posted since the state began checking every young reader. (opinion)",
    "host": "Trevor",
-   "start": 59
+   "start": 68
   },
   {
-   "title": "Fourteen of sixteen people tethered to a glucose drip came free of it, because a new antibody quieted the signal that was draining the sugar from their blood. (opinion)",
+   "title": "They were gone from this desert for more than a century \u2014 and this spring, bison calves opened their eyes again on the grasslands of Cuatro Ci\u00e9negas. (opinion)",
    "host": "Isabella",
-   "start": 113
+   "start": 124
   },
   {
-   "title": "HISTORY LESSON: Sixty-one years ago today, two astronauts played Jingle Bells from orbit, and a harmonica small enough to hide in a fist became the first musical instrument in space. (opinion)",
+   "title": "Two hundred million dollars is now aimed at the two quiet killers that take the most vulnerable first, and eleven thousand newborns are about to be watched every minute so that warning signs are caught in time. (opinion)",
    "host": "Trevor",
-   "start": 169
+   "start": 187
+  },
+  {
+   "title": "New York just put more than sixty-one million dollars into the air its schoolchildren breathe, and twenty-seven school buildings are about to get cleaner, quieter, and cheaper to run. (opinion)",
+   "host": "Isabella",
+   "start": 252
+  },
+  {
+   "title": "HISTORY LESSON: For forty years the best neonatal ward in America stood on a boardwalk, where a quarter bought a look at tiny babies in glass boxes, and the admission money paid for the care that saved more than six thousand of them. (opinion)",
+   "host": "Trevor",
+   "start": 310
+  },
+  {
+   "title": "Music \u2014 Blackhole by Trevor Galactic",
+   "host": "Trevor Galactic",
+   "start": 376
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 219
+   "start": 549
   }
  ]
 }
