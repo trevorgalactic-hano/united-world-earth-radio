@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T00:52:00-06:00",
- "updated_label": "Wednesday, December 16, 2026 \u2014 the 12 AM hour (Central)",
- "duration_label": "4 minutes 22 seconds",
+ "updated": "2026-12-16T01:52:00-06:00",
+ "updated_label": "Wednesday, December 16, 2026 \u2014 the 1 AM hour (Central)",
+ "duration_label": "3 minutes 44 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 23
   },
   {
-   "title": "The Senate just voted unanimously to put 1.8 billion dollars a year back into America's public lands, so the roads, trails, and boat ramps families love can be repaired instead of left to crumble. (opinion)",
+   "title": "Miami-Dade just won the largest school energy award in its program, 15 million dollars to cut energy bills, clean the air inside classrooms, and modernize the buildings where about 7,460 students learn. (opinion)",
    "host": "Trevor",
    "start": 65
   },
   {
-   "title": "Scientists at UCLA have reversed the most common form of heart failure in mice and rats by interrupting one recycling pathway, and the damage they once thought permanent moved backward. (opinion)",
+   "title": "Three years into a one-hundred-year promise to heal a Scottish Highland estate, a rare plant unseen since the 1980s has come back on its own, and nearly 18,000 young trees are growing where nobody planted them. (opinion)",
    "host": "Isabella",
-   "start": 109
+   "start": 104
   },
   {
-   "title": "HISTORY LESSON: One hundred and twenty-five years ago today, Margaret Mead was born in Philadelphia, and the girl raised largely at home would cross oceans to learn how other peoples raise their children, then come home and teach America about itself. (opinion)",
+   "title": "HISTORY LESSON: One hundred and twenty-five years ago today, Beatrix Potter printed 250 copies of The Tale of Peter Rabbit herself, after at least six publishers turned her down, because she insisted a child's book should be small enough for a child's hands and cheap enough for a child to own. (opinion)",
    "host": "Trevor",
-   "start": 164
+   "start": 144
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 222
+   "start": 183
   }
  ]
 }
