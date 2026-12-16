@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T06:52:00-06:00",
- "updated_label": "Wednesday, December 16, 2026 \u2014 the 6 AM hour (Central)",
- "duration_label": "4 minutes 17 seconds",
+ "updated": "2026-12-16T07:52:00-06:00",
+ "updated_label": "Wednesday, December 16, 2026 \u2014 the 7 AM hour (Central)",
+ "duration_label": "4 minutes 14 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 23
   },
   {
-   "title": "The first cholesterol medicine of its kind that is taken as a once-a-day pill just lowered harmful cholesterol further with a familiar statin beside it than either medicine managed alone, in a study of nine hundred and ninety-six people who had never been treated before. (opinion)",
+   "title": "Michigan has finished a once-in-a-generation repair of the parks its families live by, completing two hundred and seventy-three million dollars of work across nearly two hundred projects and opening a brand new state park in Flint. (opinion)",
    "host": "Trevor",
-   "start": 65
+   "start": 66
   },
   {
-   "title": "More than half of the patients given a new eye medicine for retinas swollen by inflammation could read at least fifteen more letters on the eye chart after six months, against fewer than four in a hundred of those given a sham treatment. (opinion)",
+   "title": "Every patient in a small first study of a topical genetic medicine for a painful inherited skin disease improved, and nine of the ten treated places on their skin improved by at least two full steps on a five-step scale. (opinion)",
    "host": "Isabella",
-   "start": 118
+   "start": 113
   },
   {
-   "title": "HISTORY LESSON: Thirty-five years ago today, the last republic of a dissolving empire voted itself free by law, two hundred and seventy deputies to twelve, and a president signed a nation's independence into being before the evening was out. (opinion)",
+   "title": "HISTORY LESSON: One hundred and seventy-six years ago today, a sailing ship anchored at ten in the morning in a far southern harbour, and the first settler leapt ashore to begin a city that had been planned on paper an ocean away. (opinion)",
    "host": "Trevor",
-   "start": 164
+   "start": 165
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 216
+   "start": 214
   }
  ]
 }
