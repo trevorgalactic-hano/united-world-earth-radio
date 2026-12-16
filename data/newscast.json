@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T03:52:00-06:00",
- "updated_label": "Wednesday, December 16, 2026 \u2014 the 3 AM hour (Central)",
- "duration_label": "4 minutes 26 seconds",
+ "updated": "2026-12-16T04:52:00-06:00",
+ "updated_label": "Wednesday, December 16, 2026 \u2014 the 4 AM hour (Central)",
+ "duration_label": "4 minutes 23 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 23
   },
   {
-   "title": "With a pinch of iron catalyst, scientists changed only the skin of the world's most common plastic, and it held on to glass and steel ninety times more strongly, without losing the strength that made it useful in the first place. (opinion)",
+   "title": "For the first time, a one-time gene therapy has clearly slowed Huntington's disease, holding back its progression by 75 percent over three years in the patients who received the higher dose. (opinion)",
    "host": "Trevor",
-   "start": 69
+   "start": 68
   },
   {
-   "title": "NASA's Roman telescope learned to make a star all but disappear, blocking more than 99.9999 percent of its light, so that faint planets hiding in the glare can finally be seen. (opinion)",
+   "title": "The same field can grow food and make power: panels raised over just one percent of the world's farmland could, in theory, hold more than ten times all the solar capacity on Earth today. (opinion)",
    "host": "Isabella",
-   "start": 116
+   "start": 115
   },
   {
-   "title": "HISTORY LESSON: Two hundred and thirty-six years ago tomorrow, workers paving Mexico City's great square uncovered a buried basalt disc nearly twelve feet across, and the world got its most famous picture of how the Mexica understood time itself. (opinion)",
+   "title": "HISTORY LESSON: Sixty-one years ago today, NASA launched a small spinning probe into an orbit around the Sun itself, and it became the first sentinel of the first solar weather network. (opinion)",
    "host": "Trevor",
-   "start": 170
+   "start": 163
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 218
+   "start": 213
   }
  ]
 }
