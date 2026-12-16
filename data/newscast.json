@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T01:52:00-06:00",
- "updated_label": "Wednesday, December 16, 2026 \u2014 the 1 AM hour (Central)",
- "duration_label": "3 minutes 44 seconds",
+ "updated": "2026-12-16T02:52:00-06:00",
+ "updated_label": "Wednesday, December 16, 2026 \u2014 the 2 AM hour (Central)",
+ "duration_label": "3 minutes 51 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 23
   },
   {
-   "title": "Miami-Dade just won the largest school energy award in its program, 15 million dollars to cut energy bills, clean the air inside classrooms, and modernize the buildings where about 7,460 students learn. (opinion)",
+   "title": "Instead of suppressing the immune system even harder, doctors in Seattle restored a patient's gut microbes with capsules from a healthy donor, and the most feared complication after a stem cell transplant fell by about half. (opinion)",
    "host": "Trevor",
-   "start": 65
+   "start": 61
   },
   {
-   "title": "Three years into a one-hundred-year promise to heal a Scottish Highland estate, a rare plant unseen since the 1980s has come back on its own, and nearly 18,000 young trees are growing where nobody planted them. (opinion)",
+   "title": "On a worked-out china clay site in Cornwall where 100,000 young trees are now growing, the bat count has tripled in a single year and ninety bird species have been counted where mining once ruled. (opinion)",
    "host": "Isabella",
-   "start": 104
+   "start": 101
   },
   {
-   "title": "HISTORY LESSON: One hundred and twenty-five years ago today, Beatrix Potter printed 250 copies of The Tale of Peter Rabbit herself, after at least six publishers turned her down, because she insisted a child's book should be small enough for a child's hands and cheap enough for a child to own. (opinion)",
+   "title": "HISTORY LESSON: One hundred and twenty-three years ago tomorrow, two bicycle mechanics from Ohio flew a powered airplane for twelve seconds at Kitty Hawk, and the world has been getting smaller, in the best way, ever since. (opinion)",
    "host": "Trevor",
-   "start": 144
+   "start": 146
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 183
+   "start": 187
   }
  ]
 }
