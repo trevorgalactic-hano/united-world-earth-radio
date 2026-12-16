@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T13:52:00-06:00",
- "updated_label": "Wednesday, December 16, 2026 \u2014 the 1 PM hour (Central)",
- "duration_label": "4 minutes 16 seconds",
+ "updated": "2026-12-16T14:52:00-06:00",
+ "updated_label": "Wednesday, December 16, 2026 \u2014 the 2 PM hour (Central)",
+ "duration_label": "5 minutes 7 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,29 @@
    "start": 21
   },
   {
-   "title": "Nine thousand young people, from Tuskegee to Bluefield and across seventeen countries, are about to meet face to face without leaving home, and learn to lead together. (opinion)",
+   "title": "Bhutan is malaria free today, eight countries have ended the blindness of trachoma this year, and 21 million children have caught up on the vaccines they missed. (opinion)",
    "host": "Trevor",
-   "start": 61
+   "start": 65
   },
   {
-   "title": "More than $111 million in federal investment is on its way to twelve states, to rebuild the water, power, and training ground that good jobs stand on. (opinion)",
+   "title": "In the soil of a farmer's field near Regina, scientists found a completely new kind of antibiotic, and it kills the tuberculosis bacterium with surgical precision. (opinion)",
    "host": "Isabella",
-   "start": 110
+   "start": 116
   },
   {
-   "title": "HISTORY LESSON: Two hundred and fifty years ago today, Johann Wilhelm Ritter was born, the young experimenter who proved that sunlight carries light no eye can see, and built some of the first batteries to store electricity. (opinion)",
+   "title": "HISTORY LESSON: In 1882 one doctor proved that a single invisible bacterium causes tuberculosis, and medicine gained the method it still uses to hunt every germ. (opinion)",
    "host": "Trevor",
-   "start": 161
+   "start": 172
+  },
+  {
+   "title": "The pump was meant to keep them alive until a stranger's heart arrived \u2014 instead, for 603 people, it rested their own hearts back to strength, and nine in ten were alive a year after it came out. (opinion)",
+   "host": "Isabella",
+   "start": 221
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 211
+   "start": 265
   }
  ]
 }
