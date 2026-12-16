@@ -1,44 +1,39 @@
 {
- "updated": "2026-12-16T14:52:00-06:00",
- "updated_label": "Wednesday, December 16, 2026 \u2014 the 2 PM hour (Central)",
- "duration_label": "5 minutes 7 seconds",
+ "updated": "2026-12-16T15:52:00-06:00",
+ "updated_label": "Wednesday, December 16, 2026 — the 3 PM hour (Central)",
+ "duration_label": "4 minutes 8 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome \u2014 the hour's headlines",
+   "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Bhutan is malaria free today, eight countries have ended the blindness of trachoma this year, and 21 million children have caught up on the vaccines they missed. (opinion)",
+   "title": "Wisconsin just won five million dollars to make its schools safer, and the first work is training the adults who protect its children. (opinion)",
    "host": "Trevor",
-   "start": 65
+   "start": 59
   },
   {
-   "title": "In the soil of a farmer's field near Regina, scientists found a completely new kind of antibiotic, and it kills the tuberculosis bacterium with surgical precision. (opinion)",
+   "title": "Fourteen of sixteen people tethered to a glucose drip came free of it, because a new antibody quieted the signal that was draining the sugar from their blood. (opinion)",
    "host": "Isabella",
-   "start": 116
+   "start": 113
   },
   {
-   "title": "HISTORY LESSON: In 1882 one doctor proved that a single invisible bacterium causes tuberculosis, and medicine gained the method it still uses to hunt every germ. (opinion)",
+   "title": "HISTORY LESSON: Sixty-one years ago today, two astronauts played Jingle Bells from orbit, and a harmonica small enough to hide in a fist became the first musical instrument in space. (opinion)",
    "host": "Trevor",
-   "start": 172
-  },
-  {
-   "title": "The pump was meant to keep them alive until a stranger's heart arrived \u2014 instead, for 603 people, it rested their own hearts back to strength, and nine in ten were alive a year after it came out. (opinion)",
-   "host": "Isabella",
-   "start": 221
+   "start": 169
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 265
+   "start": 219
   }
  ]
 }
