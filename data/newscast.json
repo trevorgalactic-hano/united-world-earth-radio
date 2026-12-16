@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T07:52:00-06:00",
- "updated_label": "Wednesday, December 16, 2026 \u2014 the 7 AM hour (Central)",
- "duration_label": "4 minutes 14 seconds",
+ "updated": "2026-12-16T08:52:00-06:00",
+ "updated_label": "Wednesday, December 16, 2026 \u2014 the 8 AM hour (Central)",
+ "duration_label": "5 minutes 45 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,29 @@
    "start": 23
   },
   {
-   "title": "Michigan has finished a once-in-a-generation repair of the parks its families live by, completing two hundred and seventy-three million dollars of work across nearly two hundred projects and opening a brand new state park in Flint. (opinion)",
-   "host": "Trevor",
-   "start": 66
-  },
-  {
-   "title": "Every patient in a small first study of a topical genetic medicine for a painful inherited skin disease improved, and nine of the ten treated places on their skin improved by at least two full steps on a five-step scale. (opinion)",
+   "title": "This morning I am seeing a tiny snail thought lost forever found alive on a Tahiti mountain, more than nine thousand food items packed by neighbors in Ohio, and a first real hope moving through review for people who have never had an approved medicine at all. (opinion)",
    "host": "Isabella",
-   "start": 113
+   "start": 70
   },
   {
-   "title": "HISTORY LESSON: One hundred and seventy-six years ago today, a sailing ship anchored at ten in the morning in a far southern harbour, and the first settler leapt ashore to begin a city that had been planned on paper an ocean away. (opinion)",
+   "title": "Wisconsin has put another thirty-five million dollars within reach of families whose wells carry forever chemicals, and one island village of forty-five hundred people is showing the whole state how a town climbs out of contaminated water for good. (opinion)",
    "host": "Trevor",
-   "start": 165
+   "start": 133
+  },
+  {
+   "title": "A medicine aimed at a signal no approved treatment targets has now passed a full year-long Phase 3 test in ulcerative colitis, roughly tripling remission over placebo at both twelve weeks and fifty-two weeks. (opinion)",
+   "host": "Isabella",
+   "start": 187
+  },
+  {
+   "title": "HISTORY LESSON: Forty-three years ago today, a chemist completed the first successful experiment of a method that copies a single stretch of DNA into billions, and the enzyme that made it practical had been found years earlier in a Yellowstone hot spring. (opinion)",
+   "host": "Trevor",
+   "start": 243
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 214
+   "start": 305
   }
  ]
 }
