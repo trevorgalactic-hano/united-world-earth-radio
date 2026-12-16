@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T10:52:00-06:00",
- "updated_label": "Wednesday, December 16, 2026 \u2014 the 10 AM hour (Central)",
- "duration_label": "5 minutes 55 seconds",
+ "updated": "2026-12-16T11:52:00-06:00",
+ "updated_label": "Wednesday, December 16, 2026 \u2014 the 11 AM hour (Central)",
+ "duration_label": "4 minutes 20 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,32 +13,27 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "The first patients have now been treated for kidney stones while fully awake, with no incisions and no anesthesia, by sound waves delivered from outside the body. (opinion)",
+   "title": "Europe has authorized the first small molecule GLP-1 pill for both weight management and type 2 diabetes, a once-daily tablet that can be taken without fasting and could reach up to thirty countries. (opinion)",
    "host": "Trevor",
-   "start": 74
+   "start": 67
   },
   {
-   "title": "Minnesota has sent more than twenty million dollars to thirty-four small communities to repair homes, fix water systems, and renew the main streets where ordinary life happens. (opinion)",
+   "title": "Scientists have built the most complete blueprint of brain wiring ever assembled for a vertebrate brain, and they have made the data free for anyone to rebuild about one hundred thousand neurons. (opinion)",
    "host": "Isabella",
-   "start": 132
+   "start": 120
   },
   {
-   "title": "HISTORY LESSON: Five hundred and twenty-nine years ago today, a small Portuguese fleet sailed past the furthest point any European ship had ever reached on the African coast, and into waters no European vessel had ever entered. (opinion)",
+   "title": "HISTORY LESSON: Ninety-seven years ago today, a small cartoon studio reorganized itself as Walt Disney Productions, and a partnership became a company built to carry a dream for a century. (opinion)",
    "host": "Trevor",
-   "start": 190
-  },
-  {
-   "title": "A single small blue dot below the bright heart of a distant galaxy is now helping astronomers measure how fast the whole universe is growing. (opinion)",
-   "host": "Isabella",
-   "start": 246
+   "start": 173
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 307
+   "start": 222
   }
  ]
 }
