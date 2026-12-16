@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T02:52:00-06:00",
- "updated_label": "Wednesday, December 16, 2026 \u2014 the 2 AM hour (Central)",
- "duration_label": "3 minutes 51 seconds",
+ "updated": "2026-12-16T03:52:00-06:00",
+ "updated_label": "Wednesday, December 16, 2026 \u2014 the 3 AM hour (Central)",
+ "duration_label": "4 minutes 26 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 23
   },
   {
-   "title": "Instead of suppressing the immune system even harder, doctors in Seattle restored a patient's gut microbes with capsules from a healthy donor, and the most feared complication after a stem cell transplant fell by about half. (opinion)",
+   "title": "With a pinch of iron catalyst, scientists changed only the skin of the world's most common plastic, and it held on to glass and steel ninety times more strongly, without losing the strength that made it useful in the first place. (opinion)",
    "host": "Trevor",
-   "start": 61
+   "start": 69
   },
   {
-   "title": "On a worked-out china clay site in Cornwall where 100,000 young trees are now growing, the bat count has tripled in a single year and ninety bird species have been counted where mining once ruled. (opinion)",
+   "title": "NASA's Roman telescope learned to make a star all but disappear, blocking more than 99.9999 percent of its light, so that faint planets hiding in the glare can finally be seen. (opinion)",
    "host": "Isabella",
-   "start": 101
+   "start": 116
   },
   {
-   "title": "HISTORY LESSON: One hundred and twenty-three years ago tomorrow, two bicycle mechanics from Ohio flew a powered airplane for twelve seconds at Kitty Hawk, and the world has been getting smaller, in the best way, ever since. (opinion)",
+   "title": "HISTORY LESSON: Two hundred and thirty-six years ago tomorrow, workers paving Mexico City's great square uncovered a buried basalt disc nearly twelve feet across, and the world got its most famous picture of how the Mexica understood time itself. (opinion)",
    "host": "Trevor",
-   "start": 146
+   "start": 170
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 187
+   "start": 218
   }
  ]
 }
