@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-15T23:52:00-06:00",
- "updated_label": "Tuesday, December 15, 2026 \u2014 the 11 PM hour (Central)",
- "duration_label": "4 minutes 26 seconds",
+ "updated": "2026-12-16T00:52:00-06:00",
+ "updated_label": "Wednesday, December 16, 2026 \u2014 the 12 AM hour (Central)",
+ "duration_label": "4 minutes 22 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 23
   },
   {
-   "title": "Five hundred mothers in St. Louis are about to receive fresh food at their own doors, because a federal grant just chose healthy beginnings as its mission. (opinion)",
+   "title": "The Senate just voted unanimously to put 1.8 billion dollars a year back into America's public lands, so the roads, trails, and boat ramps families love can be repaired instead of left to crumble. (opinion)",
    "host": "Trevor",
-   "start": 68
+   "start": 65
   },
   {
-   "title": "Two Chicago-area nonprofits just received four hundred thousand dollars to turn rent into ownership and language lessons into family-sustaining jobs. (opinion)",
+   "title": "Scientists at UCLA have reversed the most common form of heart failure in mice and rats by interrupting one recycling pathway, and the damage they once thought permanent moved backward. (opinion)",
    "host": "Isabella",
-   "start": 119
+   "start": 109
   },
   {
-   "title": "HISTORY LESSON: One hundred and nine years ago tomorrow, a boy was born in a Somerset seaside town who would one day draw three satellites around the Earth and connect the whole world. (opinion)",
+   "title": "HISTORY LESSON: One hundred and twenty-five years ago today, Margaret Mead was born in Philadelphia, and the girl raised largely at home would cross oceans to learn how other peoples raise their children, then come home and teach America about itself. (opinion)",
    "host": "Trevor",
-   "start": 166
+   "start": 164
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
