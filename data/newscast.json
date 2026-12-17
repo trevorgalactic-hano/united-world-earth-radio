@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T21:52:00-06:00",
- "updated_label": "Wednesday, December 16, 2026 \u2014 the 9 PM hour (Central)",
- "duration_label": "4 minutes 12 seconds",
+ "updated": "2026-12-16T22:52:00-06:00",
+ "updated_label": "Wednesday, December 16, 2026 \u2014 the 10 PM hour (Central)",
+ "duration_label": "4 minutes 32 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 22
   },
   {
-   "title": "California just put more than 806 million dollars behind 2,091 affordable homes near transit and the permanent protection of 25,308 acres of the farmland that feeds its families. (opinion)",
+   "title": "The people who work the land hold a way to cut the planet's years above 1.5 degrees roughly in half, and most of the tools are already in their hands. (opinion)",
    "host": "Trevor",
-   "start": 70
+   "start": 67
   },
   {
-   "title": "Seventy-three Indiana nonprofits just received more than 17.1 million dollars to feed, house, teach, and keep safe the more than 153,000 neighbors they serve. (opinion)",
+   "title": "Fifty million dollars is moving to finish 56 clean-water projects in Tribal communities and to test for lead in the water where Tribal children learn. (opinion)",
    "host": "Isabella",
-   "start": 124
+   "start": 125
   },
   {
-   "title": "HISTORY LESSON: Tomorrow marks 114 years since the flag that flew over Fort McHenry became the permanent gift of a commander's grandson, so that no generation after his would have to take its survival on faith. (opinion)",
+   "title": "HISTORY LESSON: Sixty-three years ago today, America signed its first real promise that the air above every town was worth protecting by law. (opinion)",
    "host": "Trevor",
    "start": 175
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 221
+   "start": 235
   }
  ]
 }
