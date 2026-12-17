@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T19:52:00-06:00",
- "updated_label": "Wednesday, December 16, 2026 \u2014 the 7 PM hour (Central)",
- "duration_label": "8 minutes 5 seconds",
+ "updated": "2026-12-16T20:52:00-06:00",
+ "updated_label": "Wednesday, December 16, 2026 \u2014 the 8 PM hour (Central)",
+ "duration_label": "4 minutes 53 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,42 +13,32 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "A depression treatment that began helping in the first week, and restored the ability to feel pleasure as well as lifting mood, just passed its Phase 3 test in 357 adults. (opinion)",
-   "host": "Trevor",
+   "title": "Tonight I am seeing a university drive thirty-eight miles to help tornado-torn neighbors, farm volunteers turn leftover crops into fresh food for families, guardsmen serve as delivery elves for 3,100 children, and a quiet supersonic jet complete its fiftieth flight. (opinion)",
+   "host": "Isabella",
    "start": 65
   },
   {
-   "title": "Florida just protected more than 4,300 acres in a single day of decisions, keeping cattle ranches working, rivers cleaner, and wild corridors connected for the grandchildren of everyone alive today. (opinion)",
-   "host": "Isabella",
-   "start": 108
-  },
-  {
-   "title": "HISTORY LESSON: Tomorrow marks 63 years since two sides that could not even agree on what to call each other agreed on one thing that mattered more, that families divided by a wall should be able to embrace at Christmas. (opinion)",
+   "title": "Europe just opened a targeted prostate cancer treatment to men earlier in their illness, after a trial of 599 men cut the risk of the cancer progressing, or of death, by 52 percent. (opinion)",
    "host": "Trevor",
-   "start": 154
+   "start": 112
   },
   {
-   "title": "The Screen Is a Doorway: How Weavers, Codebreakers, and Radar Operators Taught Machines to Show Us Their Minds (opinion)",
+   "title": "China just approved the first therapy made specifically for liver scarring in chronic hepatitis B, and in its trial more than half of treated patients saw their fibrosis move a full step backward. (opinion)",
    "host": "Isabella",
-   "start": 197
+   "start": 159
   },
   {
-   "title": "The strongest nation on the planet grows stronger: hosting the world at Doral, President Trump closed the G20 with nearly $700 billion in deals, a Christmas ceasefire for Ukraine, and a widened peace corridor.",
+   "title": "HISTORY LESSON: Tomorrow marks 91 years since an airliner first rose from a California field on the very anniversary of the Wright brothers' first flight, and went on to teach the whole world to travel by air. (opinion)",
    "host": "Trevor",
-   "start": 240
-  },
-  {
-   "title": "Music \u2014 Soulless by Trevor Galactic",
-   "host": "Trevor Galactic",
-   "start": 289
+   "start": 209
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 453
+   "start": 256
   }
  ]
 }
