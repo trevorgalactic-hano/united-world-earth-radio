@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T13:52:00-06:00",
- "updated_label": "Thursday, December 17, 2026 \u2014 the 1 PM hour (Central)",
- "duration_label": "9 minutes 2 seconds",
+ "updated": "2026-12-17T14:52:00-06:00",
+ "updated_label": "Thursday, December 17, 2026 \u2014 the 2 PM hour (Central)",
+ "duration_label": "7 minutes 32 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,42 +13,42 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "More than $110 million in medical debt is about to vanish for nearly 83,000 Michigan residents, and none of them has to lift a finger to receive it.",
+   "title": "Twenty-seven thousand five hundred older Nigerians are each receiving two hundred thousand naira this December, in a support scheme that has grown from nine thousand five hundred people to the whole nation in two years.",
    "host": "Trevor",
-   "start": 69
+   "start": 72
   },
   {
-   "title": "A brain implant built to give people back their voice just opened its study doors to many more of the people who need it.",
+   "title": "A mobile clinic in Tucson handed women living without a home the swab, a private room, and the dignity of testing themselves, and every single sample came back good enough for the laboratory.",
    "host": "Isabella",
-   "start": 113
+   "start": 117
   },
   {
-   "title": "HISTORY LESSON: On this day in ancient Rome, the year's work stopped, small gifts changed hands, and the people who served dinner were seated and served in their turn. (opinion)",
+   "title": "HISTORY LESSON: A Greek immigrant doctor was laughed out of the room in 1928 for saying shed cells could reveal a hidden cancer, and he kept working for fifteen years until a trial of three thousand women proved him right. (opinion)",
    "host": "Trevor",
-   "start": 161
+   "start": 164
   },
   {
-   "title": "Michigan just put $12.7 million back into its local parks \u2014 and one Lake Michigan beach got its stairs back after two summers away. (opinion)",
+   "title": "Three years after one injection placed a working copy of a faulty gene beneath their retinas, people born with a blindness that starts in infancy could still detect light about one hundred times fainter than they could before treatment. (opinion)",
    "host": "Isabella",
-   "start": 210
+   "start": 218
   },
   {
-   "title": "Indiana is sending $2.68 million home \u2014 repair money for the houses small towns already love, and planning money for what they build next. (opinion)",
+   "title": "A Knoxville teacher led her fifth graders into the gym expecting to celebrate their test scores \u2014 and heard her own name called for a $25,000 national teaching award instead. (opinion)",
    "host": "Trevor",
-   "start": 258
+   "start": 265
   },
   {
-   "title": "Music \u2014 Gone Forever by Trevor Galactic",
+   "title": "Music \u2014 Call Me Crazy by Trevor Galactic",
    "host": "Trevor Galactic",
-   "start": 305
+   "start": 319
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 507
+   "start": 416
   }
  ]
 }
