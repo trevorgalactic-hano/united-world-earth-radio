@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T05:52:00-06:00",
- "updated_label": "Thursday, December 17, 2026 \u2014 the 5 AM hour (Central)",
- "duration_label": "3 minutes 45 seconds",
+ "updated": "2026-12-17T06:52:00-06:00",
+ "updated_label": "Thursday, December 17, 2026 \u2014 the 6 AM hour (Central)",
+ "duration_label": "3 minutes 53 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,27 +13,27 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "America just installed more battery storage in three months than in any quarter before it, and that quiet record is how a growing grid stays steady and keeps bills in check. (opinion)",
+   "title": "Britain has put sixty billion pounds behind a new generation of council homes, and the families who will benefit first are the one hundred and seventy-nine thousand children now growing up in temporary rooms. (opinion)",
    "host": "Trevor",
-   "start": 60
+   "start": 59
   },
   {
-   "title": "Nineteen Orinoco crocodiles have gone home to the Tomo River, bringing a decade of patient returns to one hundred and fifteen, and giving a critically endangered species a real chance to raise its own young in the wild. (opinion)",
+   "title": "Tasmania has put five million dollars into the front door of justice, so a person who cannot afford a lawyer can still be heard, helped after hours, and taught how the law protects them. (opinion)",
    "host": "Isabella",
    "start": 105
   },
   {
-   "title": "HISTORY LESSON: On December 17, 1843, an artist walked in with a design that let one busy man greet every friend at once, and the Christmas card was born carrying two messages at the same time: celebration and charity. (opinion)",
+   "title": "HISTORY LESSON: Humphry Davy was born on December 17, 1778, and the Cornish boy who pulled new elements out of compounds with electricity later gave miners a lamp whose flame could light a tunnel without setting its air on fire. (opinion)",
    "host": "Trevor",
-   "start": 151
+   "start": 156
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 193
+   "start": 200
   }
  ]
 }
