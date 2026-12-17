@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T00:52:00-06:00",
- "updated_label": "Thursday, December 17, 2026 \u2014 the 12 AM hour (Central)",
- "duration_label": "3 minutes 55 seconds",
+ "updated": "2026-12-17T01:52:00-06:00",
+ "updated_label": "Thursday, December 17, 2026 \u2014 the 1 AM hour (Central)",
+ "duration_label": "3 minutes 58 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,27 +13,27 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "One insulin shot a week instead of seven is now a real choice for people with type 2 diabetes, and the doctors who treat them say it could quietly change daily life for millions. (opinion)",
+   "title": "The world's fires released less carbon in 2026 than in any year in nearly a quarter of a century of satellite records, and the scientists who track every plume say the tools for watching smoke have never been better. (opinion)",
    "host": "Trevor",
-   "start": 62
+   "start": 66
   },
   {
-   "title": "A three-inch shrew hiding in Colorado's high mountains is the first new land mammal found in the United States in more than eighty years. (opinion)",
+   "title": "In one December weekend, volunteers in 287 towns built and delivered a record 4,977 beds, so nearly five thousand children who had been sleeping on floors now have a bed of their own. (opinion)",
    "host": "Isabella",
-   "start": 106
+   "start": 116
   },
   {
-   "title": "HISTORY LESSON: On this day in 1865, Vienna finally heard Schubert's Unfinished Symphony, forty-three years after he wrote it and thirty-seven years after he died. (opinion)",
+   "title": "HISTORY LESSON: On this day in 2014, after eighteen months of quiet talks, the United States and Cuba announced they would restore the diplomatic relations severed in 1961. (opinion)",
    "host": "Trevor",
-   "start": 155
+   "start": 161
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 200
+   "start": 207
   }
  ]
 }
