@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T17:52:00-06:00",
- "updated_label": "Wednesday, December 16, 2026 \u2014 the 5 PM hour (Central)",
- "duration_label": "7 minutes 42 seconds",
+ "updated": "2026-12-16T18:52:00-06:00",
+ "updated_label": "Wednesday, December 16, 2026 \u2014 the 6 PM hour (Central)",
+ "duration_label": "8 minutes 16 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,42 +13,42 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "For the first time in history, a treatment for Sanfilippo Syndrome Type B is in front of the FDA, carried there by twenty-two children, their families, and seven years of careful science. (opinion)",
+   "title": "Nine more months of life, measured across 15,385 real patients, is what a breast cancer combination delivered when doctors looked at ordinary practice, not just a trial. (opinion)",
    "host": "Trevor",
-   "start": 64
+   "start": 60
   },
   {
-   "title": "Five and a half million dollars is on its way to eight West Virginia health teams, aimed at shorter waits, care closer to home, and more help for mothers and newborns. (opinion)",
+   "title": "Two Northwest Indiana school districts just won nearly a million dollars in federal help to keep their children safe, and their superintendents are talking about trust. (opinion)",
    "host": "Isabella",
-   "start": 116
+   "start": 111
   },
   {
-   "title": "HISTORY LESSON: On December 17, 1989, a Christmas cartoon about a struggling family and a rescued greyhound became the first half-hour episode of a series still running more than three and a half decades later. (opinion)",
+   "title": "HISTORY LESSON: Tomorrow marks 249 years since France decided to stand with a new nation it had not yet formally recognized, and that decision, carried by letter and by courage, changed the course of American independence. (opinion)",
    "host": "Trevor",
-   "start": 163
+   "start": 156
   },
   {
-   "title": "A patch no bigger than a postage stamp has learned the oldest move in medicine \u2014 the slow, careful pinch of a doctor's fingers \u2014 and it can keep feeling for twelve hours straight. (opinion)",
+   "title": "More than 100 artworks made by neighbors in community programs across three Michigan counties now fill the Detroit Institute of Arts \u2014 proof that a great museum can be a place where a whole city makes art together. (opinion)",
    "host": "Isabella",
-   "start": 210
+   "start": 205
   },
   {
-   "title": "His team had just won its playoff game in overtime, and on his way to celebrate he stopped instead \u2014 to put an arm around the other coach's crying eleven-year-old son. (opinion)",
+   "title": "Three or four mornings a week, before most of his campus is awake, a Green Bay cross-country runner is already up \u2014 serving breakfast at a homeless shelter. (opinion)",
    "host": "Trevor",
-   "start": 259
+   "start": 250
   },
   {
-   "title": "Music \u2014 Old Shoes by Trevor Galactic",
+   "title": "Music \u2014 Hurt by Trevor Galactic",
    "host": "Trevor Galactic",
-   "start": 312
+   "start": 294
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 419
+   "start": 457
   }
  ]
 }
