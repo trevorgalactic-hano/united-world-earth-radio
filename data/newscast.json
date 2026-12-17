@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T04:52:00-06:00",
- "updated_label": "Thursday, December 17, 2026 \u2014 the 4 AM hour (Central)",
- "duration_label": "3 minutes 55 seconds",
+ "updated": "2026-12-17T05:52:00-06:00",
+ "updated_label": "Thursday, December 17, 2026 \u2014 the 5 AM hour (Central)",
+ "duration_label": "3 minutes 45 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 21
   },
   {
-   "title": "Six million extra baby turtles have reached the ocean from one small island, because governments and the island's Traditional Owners spent twelve years doing unglamorous work very well. (opinion)",
+   "title": "America just installed more battery storage in three months than in any quarter before it, and that quiet record is how a growing grid stays steady and keeps bills in check. (opinion)",
    "host": "Trevor",
-   "start": 62
+   "start": 60
   },
   {
-   "title": "A daily pill that already helps adults with relentless hives has now shown real relief for teenagers too, and nearly half of young patients have been waiting for exactly this kind of option. (opinion)",
+   "title": "Nineteen Orinoco crocodiles have gone home to the Tomo River, bringing a decade of patient returns to one hundred and fifteen, and giving a critically endangered species a real chance to raise its own young in the wild. (opinion)",
    "host": "Isabella",
-   "start": 108
+   "start": 105
   },
   {
-   "title": "HISTORY LESSON: On December 17, 1900, a fireproof hall of brick and limestone opened on Ellis Island, examined 2,251 newcomers on its first day, and became the doorway through which almost twelve million people walked into American life. (opinion)",
+   "title": "HISTORY LESSON: On December 17, 1843, an artist walked in with a design that let one busy man greet every friend at once, and the Christmas card was born carrying two messages at the same time: celebration and charity. (opinion)",
    "host": "Trevor",
-   "start": 159
+   "start": 151
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 206
+   "start": 193
   }
  ]
 }
