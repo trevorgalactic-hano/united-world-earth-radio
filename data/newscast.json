@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T11:52:00-06:00",
- "updated_label": "Thursday, December 17, 2026 \u2014 the 11 AM hour (Central)",
- "duration_label": "5 minutes 4 seconds",
+ "updated": "2026-12-17T12:52:00-06:00",
+ "updated_label": "Thursday, December 17, 2026 \u2014 the 12 PM hour (Central)",
+ "duration_label": "9 minutes 34 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,32 +13,42 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "Nearly fifty-nine million American adults struggle with basic reading, and a nearly two million dollar grant is now backing the family way out of that quiet trap. (opinion)",
+   "title": "A sight-threatening eye disease with no approved treatment of its own just moved one clear step closer to its first one.",
    "host": "Trevor",
    "start": 67
   },
   {
-   "title": "The largest gift in one Indiana college's history, nearly forty-seven million dollars, will build a shared data exchange so a whole state's colleges can learn together. (opinion)",
+   "title": "Fifty-one American communities just received seed money for the simplest civic work there is: sitting down together and talking about what comes next.",
    "host": "Isabella",
-   "start": 114
+   "start": 126
   },
   {
-   "title": "HISTORY LESSON: One hundred ninety-six years ago today, the Liberator of South America died at forty-seven, far from the capitals he had freed, and the nations he raised still stand. (opinion)",
+   "title": "HISTORY LESSON: One hundred nineteen years ago today, a Himalayan kingdom chose its first hereditary king by unanimous agreement, and Bhutan still marks the day as its National Day. (opinion)",
    "host": "Trevor",
-   "start": 168
+   "start": 185
   },
   {
-   "title": "A fish no longer than a child's hand, found nowhere else on Earth, came home this November to a Tennessee spring it had been missing from for more than fifteen years. (opinion)",
+   "title": "Virginia is paying rural learners while they train \u2014 nearly $4.7 million to grow healthcare workers from the communities that need them. (opinion)",
    "host": "Isabella",
-   "start": 222
+   "start": 242
+  },
+  {
+   "title": "Illinois is funding the conversation itself \u2014 147 neighborhood groups sharing $4.3 million to heal their communities from the inside. (opinion)",
+   "host": "Trevor",
+   "start": 297
+  },
+  {
+   "title": "Music \u2014 Salt Lake by Trevor Galactic",
+   "host": "Trevor Galactic",
+   "start": 352
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 271
+   "start": 539
   }
  ]
 }
