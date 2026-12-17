@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T18:52:00-06:00",
- "updated_label": "Wednesday, December 16, 2026 \u2014 the 6 PM hour (Central)",
- "duration_label": "8 minutes 16 seconds",
+ "updated": "2026-12-16T19:52:00-06:00",
+ "updated_label": "Wednesday, December 16, 2026 \u2014 the 7 PM hour (Central)",
+ "duration_label": "8 minutes 5 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,39 +16,39 @@
    "start": 21
   },
   {
-   "title": "Nine more months of life, measured across 15,385 real patients, is what a breast cancer combination delivered when doctors looked at ordinary practice, not just a trial. (opinion)",
+   "title": "A depression treatment that began helping in the first week, and restored the ability to feel pleasure as well as lifting mood, just passed its Phase 3 test in 357 adults. (opinion)",
    "host": "Trevor",
-   "start": 60
+   "start": 65
   },
   {
-   "title": "Two Northwest Indiana school districts just won nearly a million dollars in federal help to keep their children safe, and their superintendents are talking about trust. (opinion)",
+   "title": "Florida just protected more than 4,300 acres in a single day of decisions, keeping cattle ranches working, rivers cleaner, and wild corridors connected for the grandchildren of everyone alive today. (opinion)",
    "host": "Isabella",
-   "start": 111
+   "start": 108
   },
   {
-   "title": "HISTORY LESSON: Tomorrow marks 249 years since France decided to stand with a new nation it had not yet formally recognized, and that decision, carried by letter and by courage, changed the course of American independence. (opinion)",
+   "title": "HISTORY LESSON: Tomorrow marks 63 years since two sides that could not even agree on what to call each other agreed on one thing that mattered more, that families divided by a wall should be able to embrace at Christmas. (opinion)",
    "host": "Trevor",
-   "start": 156
+   "start": 154
   },
   {
-   "title": "More than 100 artworks made by neighbors in community programs across three Michigan counties now fill the Detroit Institute of Arts \u2014 proof that a great museum can be a place where a whole city makes art together. (opinion)",
+   "title": "The Screen Is a Doorway: How Weavers, Codebreakers, and Radar Operators Taught Machines to Show Us Their Minds (opinion)",
    "host": "Isabella",
-   "start": 205
+   "start": 197
   },
   {
-   "title": "Three or four mornings a week, before most of his campus is awake, a Green Bay cross-country runner is already up \u2014 serving breakfast at a homeless shelter. (opinion)",
+   "title": "The strongest nation on the planet grows stronger: hosting the world at Doral, President Trump closed the G20 with nearly $700 billion in deals, a Christmas ceasefire for Ukraine, and a widened peace corridor.",
    "host": "Trevor",
-   "start": 250
+   "start": 240
   },
   {
-   "title": "Music \u2014 Hurt by Trevor Galactic",
+   "title": "Music \u2014 Soulless by Trevor Galactic",
    "host": "Trevor Galactic",
-   "start": 294
+   "start": 289
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 457
+   "start": 453
   }
  ]
 }
