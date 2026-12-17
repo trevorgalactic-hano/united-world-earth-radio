@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T12:52:00-06:00",
- "updated_label": "Thursday, December 17, 2026 \u2014 the 12 PM hour (Central)",
- "duration_label": "9 minutes 34 seconds",
+ "updated": "2026-12-17T13:52:00-06:00",
+ "updated_label": "Thursday, December 17, 2026 \u2014 the 1 PM hour (Central)",
+ "duration_label": "9 minutes 2 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,39 +16,39 @@
    "start": 22
   },
   {
-   "title": "A sight-threatening eye disease with no approved treatment of its own just moved one clear step closer to its first one.",
+   "title": "More than $110 million in medical debt is about to vanish for nearly 83,000 Michigan residents, and none of them has to lift a finger to receive it.",
    "host": "Trevor",
-   "start": 67
+   "start": 69
   },
   {
-   "title": "Fifty-one American communities just received seed money for the simplest civic work there is: sitting down together and talking about what comes next.",
+   "title": "A brain implant built to give people back their voice just opened its study doors to many more of the people who need it.",
    "host": "Isabella",
-   "start": 126
+   "start": 113
   },
   {
-   "title": "HISTORY LESSON: One hundred nineteen years ago today, a Himalayan kingdom chose its first hereditary king by unanimous agreement, and Bhutan still marks the day as its National Day. (opinion)",
+   "title": "HISTORY LESSON: On this day in ancient Rome, the year's work stopped, small gifts changed hands, and the people who served dinner were seated and served in their turn. (opinion)",
    "host": "Trevor",
-   "start": 185
+   "start": 161
   },
   {
-   "title": "Virginia is paying rural learners while they train \u2014 nearly $4.7 million to grow healthcare workers from the communities that need them. (opinion)",
+   "title": "Michigan just put $12.7 million back into its local parks \u2014 and one Lake Michigan beach got its stairs back after two summers away. (opinion)",
    "host": "Isabella",
-   "start": 242
+   "start": 210
   },
   {
-   "title": "Illinois is funding the conversation itself \u2014 147 neighborhood groups sharing $4.3 million to heal their communities from the inside. (opinion)",
+   "title": "Indiana is sending $2.68 million home \u2014 repair money for the houses small towns already love, and planning money for what they build next. (opinion)",
    "host": "Trevor",
-   "start": 297
+   "start": 258
   },
   {
-   "title": "Music \u2014 Salt Lake by Trevor Galactic",
+   "title": "Music \u2014 Gone Forever by Trevor Galactic",
    "host": "Trevor Galactic",
-   "start": 352
+   "start": 305
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 539
+   "start": 507
   }
  ]
 }
