@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T07:52:00-06:00",
- "updated_label": "Thursday, December 17, 2026 \u2014 the 7 AM hour (Central)",
- "duration_label": "3 minutes 46 seconds",
+ "updated": "2026-12-17T08:52:00-06:00",
+ "updated_label": "Thursday, December 17, 2026 \u2014 the 8 AM hour (Central)",
+ "duration_label": "6 minutes 2 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,29 @@
    "start": 22
   },
   {
-   "title": "Portugal is doubling the family allowance this December, and the extra month of support will reach about seven hundred thousand families and more than a million children and young people. (opinion)",
-   "host": "Trevor",
-   "start": 58
-  },
-  {
-   "title": "Two injections in six months helped people with severe nasal polyps breathe, smell, and in many cases avoid surgery, and the results now stand in one of medicine's most respected journals. (opinion)",
+   "title": "This morning I am seeing people who sleep for hours and still wake up exhausted find a first real reason for hope, an orphaned lynx walk free in the Black Forest, one hundred holiday dinners packed by neighbors in Montana, and Milan open a free room for the designer who taught it lightness. (opinion)",
    "host": "Isabella",
-   "start": 103
+   "start": 63
   },
   {
-   "title": "HISTORY LESSON: On December 17, 1892, a ten-cent weekly paper in New York set out to chronicle the ceremonial side of life, and it grew into the most influential fashion magazine in the world. (opinion)",
+   "title": "The world is now restoring an area of land and sea as large as Kazakhstan, and the first global count of that work covers 252 million hectares in 149 countries. (opinion)",
    "host": "Trevor",
-   "start": 152
+   "start": 147
+  },
+  {
+   "title": "Adding a fourth drug to a standard myeloma treatment cut the risk of the cancer progressing or death by sixty-five percent, and more than half of the patients treated reached a depth of response where no cancer could be detected. (opinion)",
+   "host": "Isabella",
+   "start": 203
+  },
+  {
+   "title": "HISTORY LESSON: Joseph Henry, born on December 17, 1797, wrapped wire in insulation to build the strongest magnets on Earth, helped lay the groundwork for the telegraph, and then spent three decades building the Smithsonian into a home for American science. (opinion)",
+   "host": "Trevor",
+   "start": 267
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 193
+   "start": 326
   }
  ]
 }
