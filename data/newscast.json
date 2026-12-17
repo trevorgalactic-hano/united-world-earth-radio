@@ -1,39 +1,39 @@
 {
- "updated": "2026-12-17T15:52:00-06:00",
- "updated_label": "Thursday, December 17, 2026 \u2014 the 3 PM hour (Central)",
- "duration_label": "4 minutes 10 seconds",
+ "updated": "2026-12-17T16:52:00-06:00",
+ "updated_label": "Thursday, December 17, 2026 — the 4 PM hour (Central)",
+ "duration_label": "4 minutes 28 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome \u2014 the hour's headlines",
+   "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Changing the salt itself, rather than asking the whole world to eat food that tastes of less, could prevent nearly three million deaths from heart and kidney disease every year.",
+   "title": "Scientists in Japan have pulled carbon dioxide straight out of ordinary air and turned it into a plastic that turns hard the instant something strikes it.",
    "host": "Trevor",
-   "start": 57
+   "start": 68
   },
   {
-   "title": "Forty-one years of carrying other people's children safely home have made a Maryland bus driver the first National School Bus Driver of the Year, beside the Virginia officer who put safety cameras on an entire fleet.",
+   "title": "Ohio is sending more than twenty million dollars to the shelters and housing programs that will carry over twenty-nine thousand of its people through the hardest nights of the year.",
    "host": "Isabella",
-   "start": 110
+   "start": 116
   },
   {
-   "title": "HISTORY LESSON: On December 17, 1992, the leaders of the United States, Canada, and Mexico signed one trade agreement in three capitals, choosing to settle the continent's business by correspondence and contract rather than by rivalry. (opinion)",
+   "title": "HISTORY LESSON: In December 1906 a Canadian inventor on the Massachusetts coast proved that the air itself could carry a human voice and music, and every broadcast since then has been walking through the door he opened. (opinion)",
    "host": "Trevor",
-   "start": 162
+   "start": 168
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 218
+   "start": 227
   }
  ]
 }
