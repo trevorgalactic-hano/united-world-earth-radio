@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T08:52:00-06:00",
- "updated_label": "Thursday, December 17, 2026 \u2014 the 8 AM hour (Central)",
- "duration_label": "6 minutes 2 seconds",
+ "updated": "2026-12-17T10:52:00-06:00",
+ "updated_label": "Thursday, December 17, 2026 \u2014 the 10 AM hour (Central)",
+ "duration_label": "8 minutes 49 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,32 +13,42 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "This morning I am seeing people who sleep for hours and still wake up exhausted find a first real reason for hope, an orphaned lynx walk free in the Black Forest, one hundred holiday dinners packed by neighbors in Montana, and Milan open a free room for the designer who taught it lightness. (opinion)",
-   "host": "Isabella",
+   "title": "A heart procedure that once took careful, repeated work can now deliver its treatment in 3.8 seconds, and the first real-world results behind it are strong. (opinion)",
+   "host": "Trevor",
    "start": 63
   },
   {
-   "title": "The world is now restoring an area of land and sea as large as Kazakhstan, and the first global count of that work covers 252 million hectares in 149 countries. (opinion)",
-   "host": "Trevor",
-   "start": 147
-  },
-  {
-   "title": "Adding a fourth drug to a standard myeloma treatment cut the risk of the cancer progressing or death by sixty-five percent, and more than half of the patients treated reached a depth of response where no cancer could be detected. (opinion)",
+   "title": "A rural library is replacing an elevator that served for nearly fifty years, so every reader in town can reach every floor again. (opinion)",
    "host": "Isabella",
-   "start": 203
+   "start": 113
   },
   {
-   "title": "HISTORY LESSON: Joseph Henry, born on December 17, 1797, wrapped wire in insulation to build the strongest magnets on Earth, helped lay the groundwork for the telegraph, and then spent three decades building the Smithsonian into a home for American science. (opinion)",
+   "title": "A tiny galaxy made of almost nothing but the first two elements in the universe stayed untouched for more than a billion years, and astronomers just found it hiding in the light of a far brighter one. (opinion)",
    "host": "Trevor",
-   "start": 267
+   "start": 162
+  },
+  {
+   "title": "A helicopter that weighs about one gram and is barely wider than a quarter has lifted more than four times its own weight, kept upright by a stabiliser folded from a single sheet of carbon fibre. (opinion)",
+   "host": "Isabella",
+   "start": 207
+  },
+  {
+   "title": "HISTORY LESSON: A quartz thread thinner than a hair learned to write down the heartbeat in 1903, and every heart tracing since then follows the road it opened. (opinion)",
+   "host": "Trevor",
+   "start": 252
+  },
+  {
+   "title": "Music \u2014 U or Me by Trevor Galactic",
+   "host": "Trevor Galactic",
+   "start": 302
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 326
+   "start": 492
   }
  ]
 }
