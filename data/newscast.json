@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T03:52:00-06:00",
- "updated_label": "Thursday, December 17, 2026 \u2014 the 3 AM hour (Central)",
- "duration_label": "4 minutes 7 seconds",
+ "updated": "2026-12-17T04:52:00-06:00",
+ "updated_label": "Thursday, December 17, 2026 \u2014 the 4 AM hour (Central)",
+ "duration_label": "3 minutes 55 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,27 +13,27 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "America now has enough clean power built to supply eighty-five million homes, and the newest hundred gigawatts arrived in just two years. (opinion)",
+   "title": "Six million extra baby turtles have reached the ocean from one small island, because governments and the island's Traditional Owners spent twelve years doing unglamorous work very well. (opinion)",
    "host": "Trevor",
-   "start": 67
+   "start": 62
   },
   {
-   "title": "Farmers and conservation teams working the same fields together raised nearly one thousand young harriers this year, and lifted the birds' breeding success from thirteen percent to fifty-six. (opinion)",
+   "title": "A daily pill that already helps adults with relentless hives has now shown real relief for teenagers too, and nearly half of young patients have been waiting for exactly this kind of option. (opinion)",
    "host": "Isabella",
-   "start": 114
+   "start": 108
   },
   {
-   "title": "HISTORY LESSON: In December 1938, two chemists in Berlin found an element that should not have been there, and a physicist in exile in Sweden explained by letter that the atom itself had split in two. (opinion)",
+   "title": "HISTORY LESSON: On December 17, 1900, a fireproof hall of brick and limestone opened on Ellis Island, examined 2,251 newcomers on its first day, and became the doorway through which almost twelve million people walked into American life. (opinion)",
    "host": "Trevor",
-   "start": 165
+   "start": 159
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 217
+   "start": 206
   }
  ]
 }
