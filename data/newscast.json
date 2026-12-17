@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T10:52:00-06:00",
- "updated_label": "Thursday, December 17, 2026 \u2014 the 10 AM hour (Central)",
- "duration_label": "8 minutes 49 seconds",
+ "updated": "2026-12-17T11:52:00-06:00",
+ "updated_label": "Thursday, December 17, 2026 \u2014 the 11 AM hour (Central)",
+ "duration_label": "5 minutes 4 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,42 +13,32 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "A heart procedure that once took careful, repeated work can now deliver its treatment in 3.8 seconds, and the first real-world results behind it are strong. (opinion)",
+   "title": "Nearly fifty-nine million American adults struggle with basic reading, and a nearly two million dollar grant is now backing the family way out of that quiet trap. (opinion)",
    "host": "Trevor",
-   "start": 63
+   "start": 67
   },
   {
-   "title": "A rural library is replacing an elevator that served for nearly fifty years, so every reader in town can reach every floor again. (opinion)",
+   "title": "The largest gift in one Indiana college's history, nearly forty-seven million dollars, will build a shared data exchange so a whole state's colleges can learn together. (opinion)",
    "host": "Isabella",
-   "start": 113
+   "start": 114
   },
   {
-   "title": "A tiny galaxy made of almost nothing but the first two elements in the universe stayed untouched for more than a billion years, and astronomers just found it hiding in the light of a far brighter one. (opinion)",
+   "title": "HISTORY LESSON: One hundred ninety-six years ago today, the Liberator of South America died at forty-seven, far from the capitals he had freed, and the nations he raised still stand. (opinion)",
    "host": "Trevor",
-   "start": 162
+   "start": 168
   },
   {
-   "title": "A helicopter that weighs about one gram and is barely wider than a quarter has lifted more than four times its own weight, kept upright by a stabiliser folded from a single sheet of carbon fibre. (opinion)",
+   "title": "A fish no longer than a child's hand, found nowhere else on Earth, came home this November to a Tennessee spring it had been missing from for more than fifteen years. (opinion)",
    "host": "Isabella",
-   "start": 207
-  },
-  {
-   "title": "HISTORY LESSON: A quartz thread thinner than a hair learned to write down the heartbeat in 1903, and every heart tracing since then follows the road it opened. (opinion)",
-   "host": "Trevor",
-   "start": 252
-  },
-  {
-   "title": "Music \u2014 U or Me by Trevor Galactic",
-   "host": "Trevor Galactic",
-   "start": 302
+   "start": 222
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 492
+   "start": 271
   }
  ]
 }
