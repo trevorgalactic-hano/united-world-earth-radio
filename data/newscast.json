@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T02:52:00-06:00",
- "updated_label": "Thursday, December 17, 2026 \u2014 the 2 AM hour (Central)",
- "duration_label": "4 minutes 20 seconds",
+ "updated": "2026-12-17T03:52:00-06:00",
+ "updated_label": "Thursday, December 17, 2026 \u2014 the 3 AM hour (Central)",
+ "duration_label": "4 minutes 7 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 22
   },
   {
-   "title": "For the first time in more than twenty years, women with early-stage breast cancer have a new kind of hormone therapy, and in a trial of more than 4,100 patients it cut the risk of the cancer returning by thirty percent. (opinion)",
+   "title": "America now has enough clean power built to supply eighty-five million homes, and the newest hundred gigawatts arrived in just two years. (opinion)",
    "host": "Trevor",
-   "start": 70
+   "start": 67
   },
   {
-   "title": "A town of fewer than 1,700 people in Oregon is replacing the failing 1940s wastewater plant that has been putting its families' health at risk, with seven million dollars of federal help announced this week. (opinion)",
+   "title": "Farmers and conservation teams working the same fields together raised nearly one thousand young harriers this year, and lifted the birds' breeding success from thirteen percent to fifty-six. (opinion)",
    "host": "Isabella",
-   "start": 125
+   "start": 114
   },
   {
-   "title": "HISTORY LESSON: On this day in 1986, a thirty-five-year-old mother from Yorkshire became the first person in the world to receive a new heart, lungs and liver in a single operation, and she lived nearly twelve more years. (opinion)",
+   "title": "HISTORY LESSON: In December 1938, two chemists in Berlin found an element that should not have been there, and a physicist in exile in Sweden explained by letter that the atom itself had split in two. (opinion)",
    "host": "Trevor",
-   "start": 174
+   "start": 165
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 230
+   "start": 217
   }
  ]
 }
