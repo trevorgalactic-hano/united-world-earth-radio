@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T01:52:00-06:00",
- "updated_label": "Thursday, December 17, 2026 \u2014 the 1 AM hour (Central)",
- "duration_label": "3 minutes 58 seconds",
+ "updated": "2026-12-17T02:52:00-06:00",
+ "updated_label": "Thursday, December 17, 2026 \u2014 the 2 AM hour (Central)",
+ "duration_label": "4 minutes 20 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,27 +13,27 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "The world's fires released less carbon in 2026 than in any year in nearly a quarter of a century of satellite records, and the scientists who track every plume say the tools for watching smoke have never been better. (opinion)",
+   "title": "For the first time in more than twenty years, women with early-stage breast cancer have a new kind of hormone therapy, and in a trial of more than 4,100 patients it cut the risk of the cancer returning by thirty percent. (opinion)",
    "host": "Trevor",
-   "start": 66
+   "start": 70
   },
   {
-   "title": "In one December weekend, volunteers in 287 towns built and delivered a record 4,977 beds, so nearly five thousand children who had been sleeping on floors now have a bed of their own. (opinion)",
+   "title": "A town of fewer than 1,700 people in Oregon is replacing the failing 1940s wastewater plant that has been putting its families' health at risk, with seven million dollars of federal help announced this week. (opinion)",
    "host": "Isabella",
-   "start": 116
+   "start": 125
   },
   {
-   "title": "HISTORY LESSON: On this day in 2014, after eighteen months of quiet talks, the United States and Cuba announced they would restore the diplomatic relations severed in 1961. (opinion)",
+   "title": "HISTORY LESSON: On this day in 1986, a thirty-five-year-old mother from Yorkshire became the first person in the world to receive a new heart, lungs and liver in a single operation, and she lived nearly twelve more years. (opinion)",
    "host": "Trevor",
-   "start": 161
+   "start": 174
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 207
+   "start": 230
   }
  ]
 }
