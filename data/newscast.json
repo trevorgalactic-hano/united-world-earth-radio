@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T20:52:00-06:00",
- "updated_label": "Wednesday, December 16, 2026 \u2014 the 8 PM hour (Central)",
- "duration_label": "4 minutes 53 seconds",
+ "updated": "2026-12-16T21:52:00-06:00",
+ "updated_label": "Wednesday, December 16, 2026 \u2014 the 9 PM hour (Central)",
+ "duration_label": "4 minutes 12 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,32 +13,27 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "Tonight I am seeing a university drive thirty-eight miles to help tornado-torn neighbors, farm volunteers turn leftover crops into fresh food for families, guardsmen serve as delivery elves for 3,100 children, and a quiet supersonic jet complete its fiftieth flight. (opinion)",
-   "host": "Isabella",
-   "start": 65
-  },
-  {
-   "title": "Europe just opened a targeted prostate cancer treatment to men earlier in their illness, after a trial of 599 men cut the risk of the cancer progressing, or of death, by 52 percent. (opinion)",
+   "title": "California just put more than 806 million dollars behind 2,091 affordable homes near transit and the permanent protection of 25,308 acres of the farmland that feeds its families. (opinion)",
    "host": "Trevor",
-   "start": 112
+   "start": 70
   },
   {
-   "title": "China just approved the first therapy made specifically for liver scarring in chronic hepatitis B, and in its trial more than half of treated patients saw their fibrosis move a full step backward. (opinion)",
+   "title": "Seventy-three Indiana nonprofits just received more than 17.1 million dollars to feed, house, teach, and keep safe the more than 153,000 neighbors they serve. (opinion)",
    "host": "Isabella",
-   "start": 159
+   "start": 124
   },
   {
-   "title": "HISTORY LESSON: Tomorrow marks 91 years since an airliner first rose from a California field on the very anniversary of the Wright brothers' first flight, and went on to teach the whole world to travel by air. (opinion)",
+   "title": "HISTORY LESSON: Tomorrow marks 114 years since the flag that flew over Fort McHenry became the permanent gift of a commander's grandson, so that no generation after his would have to take its survival on faith. (opinion)",
    "host": "Trevor",
-   "start": 209
+   "start": 175
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 256
+   "start": 221
   }
  ]
 }
