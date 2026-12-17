@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T14:52:00-06:00",
- "updated_label": "Thursday, December 17, 2026 \u2014 the 2 PM hour (Central)",
- "duration_label": "7 minutes 32 seconds",
+ "updated": "2026-12-17T15:52:00-06:00",
+ "updated_label": "Thursday, December 17, 2026 \u2014 the 3 PM hour (Central)",
+ "duration_label": "4 minutes 10 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,39 +16,24 @@
    "start": 21
   },
   {
-   "title": "Twenty-seven thousand five hundred older Nigerians are each receiving two hundred thousand naira this December, in a support scheme that has grown from nine thousand five hundred people to the whole nation in two years.",
+   "title": "Changing the salt itself, rather than asking the whole world to eat food that tastes of less, could prevent nearly three million deaths from heart and kidney disease every year.",
    "host": "Trevor",
-   "start": 72
+   "start": 57
   },
   {
-   "title": "A mobile clinic in Tucson handed women living without a home the swab, a private room, and the dignity of testing themselves, and every single sample came back good enough for the laboratory.",
+   "title": "Forty-one years of carrying other people's children safely home have made a Maryland bus driver the first National School Bus Driver of the Year, beside the Virginia officer who put safety cameras on an entire fleet.",
    "host": "Isabella",
-   "start": 117
+   "start": 110
   },
   {
-   "title": "HISTORY LESSON: A Greek immigrant doctor was laughed out of the room in 1928 for saying shed cells could reveal a hidden cancer, and he kept working for fifteen years until a trial of three thousand women proved him right. (opinion)",
+   "title": "HISTORY LESSON: On December 17, 1992, the leaders of the United States, Canada, and Mexico signed one trade agreement in three capitals, choosing to settle the continent's business by correspondence and contract rather than by rivalry. (opinion)",
    "host": "Trevor",
-   "start": 164
-  },
-  {
-   "title": "Three years after one injection placed a working copy of a faulty gene beneath their retinas, people born with a blindness that starts in infancy could still detect light about one hundred times fainter than they could before treatment. (opinion)",
-   "host": "Isabella",
-   "start": 218
-  },
-  {
-   "title": "A Knoxville teacher led her fifth graders into the gym expecting to celebrate their test scores \u2014 and heard her own name called for a $25,000 national teaching award instead. (opinion)",
-   "host": "Trevor",
-   "start": 265
-  },
-  {
-   "title": "Music \u2014 Call Me Crazy by Trevor Galactic",
-   "host": "Trevor Galactic",
-   "start": 319
+   "start": 162
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 416
+   "start": 218
   }
  ]
 }
