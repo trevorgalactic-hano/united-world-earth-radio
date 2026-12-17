@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T22:52:00-06:00",
- "updated_label": "Wednesday, December 16, 2026 \u2014 the 10 PM hour (Central)",
- "duration_label": "4 minutes 32 seconds",
+ "updated": "2026-12-16T23:52:00-06:00",
+ "updated_label": "Wednesday, December 16, 2026 \u2014 the 11 PM hour (Central)",
+ "duration_label": "3 minutes 53 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,27 +13,27 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "The people who work the land hold a way to cut the planet's years above 1.5 degrees roughly in half, and most of the tools are already in their hands. (opinion)",
+   "title": "Boston just put more than 28 million dollars behind 512 homes, and 56 of them are reserved for neighbours climbing out of homelessness. (opinion)",
    "host": "Trevor",
-   "start": 67
+   "start": 64
   },
   {
-   "title": "Fifty million dollars is moving to finish 56 clean-water projects in Tribal communities and to test for lead in the water where Tribal children learn. (opinion)",
+   "title": "Ten small companies in South Carolina just got funded to bring better care closer to home for rural families, from safer childbirth to faster help in a cardiac arrest. (opinion)",
    "host": "Isabella",
-   "start": 125
+   "start": 110
   },
   {
-   "title": "HISTORY LESSON: Sixty-three years ago today, America signed its first real promise that the air above every town was worth protecting by law. (opinion)",
+   "title": "HISTORY LESSON: Tomorrow marks 161 years since America proclaimed in its Constitution that slavery shall not exist within the United States. (opinion)",
    "host": "Trevor",
-   "start": 175
+   "start": 155
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 235
+   "start": 201
   }
  ]
 }
