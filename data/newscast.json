@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T23:52:00-06:00",
- "updated_label": "Wednesday, December 16, 2026 \u2014 the 11 PM hour (Central)",
- "duration_label": "3 minutes 53 seconds",
+ "updated": "2026-12-17T00:52:00-06:00",
+ "updated_label": "Thursday, December 17, 2026 \u2014 the 12 AM hour (Central)",
+ "duration_label": "3 minutes 55 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 21
   },
   {
-   "title": "Boston just put more than 28 million dollars behind 512 homes, and 56 of them are reserved for neighbours climbing out of homelessness. (opinion)",
+   "title": "One insulin shot a week instead of seven is now a real choice for people with type 2 diabetes, and the doctors who treat them say it could quietly change daily life for millions. (opinion)",
    "host": "Trevor",
-   "start": 64
+   "start": 62
   },
   {
-   "title": "Ten small companies in South Carolina just got funded to bring better care closer to home for rural families, from safer childbirth to faster help in a cardiac arrest. (opinion)",
+   "title": "A three-inch shrew hiding in Colorado's high mountains is the first new land mammal found in the United States in more than eighty years. (opinion)",
    "host": "Isabella",
-   "start": 110
+   "start": 106
   },
   {
-   "title": "HISTORY LESSON: Tomorrow marks 161 years since America proclaimed in its Constitution that slavery shall not exist within the United States. (opinion)",
+   "title": "HISTORY LESSON: On this day in 1865, Vienna finally heard Schubert's Unfinished Symphony, forty-three years after he wrote it and thirty-seven years after he died. (opinion)",
    "host": "Trevor",
    "start": 155
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 201
+   "start": 200
   }
  ]
 }
