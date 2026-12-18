@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T21:52:00-06:00",
- "updated_label": "Thursday, December 17, 2026 \u2014 the 9 PM hour (Central)",
- "duration_label": "4 minutes 17 seconds",
+ "updated": "2026-12-17T22:52:00-06:00",
+ "updated_label": "Thursday, December 17, 2026 \u2014 the 10 PM hour (Central)",
+ "duration_label": "4 minutes 4 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,27 +13,27 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "Four signatures in Dhaka just set 795 million dollars to work for 21 million students, clean water for about 900,000 people, 190,000 farmers, and 200 new train carriages.",
+   "title": "Washington just proposed putting 1.1 billion dollars behind homes, enough to build nearly 7,500 new ones, preserve more than 3,700 more, and support an estimated 19,000 jobs a year.",
    "host": "Trevor",
    "start": 65
   },
   {
-   "title": "In a single year, children won free schooling in five countries, new marriage bans in Tonga and two American states, and a path out of poverty for about 450,000 children in Britain.",
+   "title": "Australia now protects a quarter of its entire continent, 196 million hectares of land, and Indigenous protected areas make up more than half of that estate.",
    "host": "Isabella",
-   "start": 117
+   "start": 108
   },
   {
-   "title": "On this day in 1944, a single proclamation gave Japanese American families back the right to go home. (opinion)",
+   "title": "HISTORY LESSON: The Christmas ballet that reviewers shrugged at in 1892 became the most performed ballet in the world, because audiences kept it alive for 134 years. (opinion)",
    "host": "Trevor",
-   "start": 163
+   "start": 154
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 209
+   "start": 197
   }
  ]
 }
