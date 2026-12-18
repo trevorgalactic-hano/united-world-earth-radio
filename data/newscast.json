@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T07:52:00-06:00",
- "updated_label": "Friday, December 18, 2026 \u2014 the 7 AM hour (Central)",
- "duration_label": "3 minutes 48 seconds",
+ "updated": "2026-12-18T08:52:00-06:00",
+ "updated_label": "Friday, December 18, 2026 \u2014 the 8 AM hour (Central)",
+ "duration_label": "5 minutes 10 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,27 +13,32 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "South Korea has drawn a dated road map to retire all sixty of its working coal power units by 2040, and to help the workers and towns that depend on them move too.",
-   "host": "Trevor",
-   "start": 61
-  },
-  {
-   "title": "A Highland landscape nearly the size of Edinburgh has just been handed to a wildlife charity, so its peat, rivers and woodland can recover as one connected place.",
+   "title": "This morning I am seeing a boy get a room of his own, farming towns get electricity for the first time, Christmas tables fill in Australia, and neighbours in Manila carry a whole household in their hands. (opinion)",
    "host": "Isabella",
-   "start": 106
+   "start": 67
   },
   {
-   "title": "HISTORY LESSON: Fifty-five years ago today, a Utah desert of white stone domes became Capitol Reef National Park, fifty years after local citizens first asked that it be protected. (opinion)",
+   "title": "The world has built a system meant to move money, medicine and clean water toward a cholera outbreak before that outbreak reaches its worst days.",
    "host": "Trevor",
-   "start": 149
+   "start": 119
+  },
+  {
+   "title": "Liverpool researchers have won 18.1 million dollars to teach artificial intelligence how to design tuberculosis medicines that keep working from a single injection.",
+   "host": "Isabella",
+   "start": 172
+  },
+  {
+   "title": "HISTORY LESSON: Sixty years ago today, an astronomer photographed a moon of Saturn that everyone mistook for another moon, and the correction took twelve years to arrive. (opinion)",
+   "host": "Trevor",
+   "start": 221
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 192
+   "start": 272
   }
  ]
 }
