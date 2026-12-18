@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T06:52:00-06:00",
- "updated_label": "Friday, December 18, 2026 \u2014 the 6 AM hour (Central)",
- "duration_label": "3 minutes 50 seconds",
+ "updated": "2026-12-18T07:52:00-06:00",
+ "updated_label": "Friday, December 18, 2026 \u2014 the 7 AM hour (Central)",
+ "duration_label": "3 minutes 48 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,27 +13,27 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Three years after one injection under the retina, people born with a blinding gene fault can still detect light a hundred times dimmer than before.",
+   "title": "South Korea has drawn a dated road map to retire all sixty of its working coal power units by 2040, and to help the workers and towns that depend on them move too.",
    "host": "Trevor",
-   "start": 60
+   "start": 61
   },
   {
-   "title": "A seaweed forest that vanished from seventy kilometres of Sydney coastline is growing again, and its children are spreading on their own.",
+   "title": "A Highland landscape nearly the size of Edinburgh has just been handed to a wildlife charity, so its peat, rivers and woodland can recover as one connected place.",
    "host": "Isabella",
-   "start": 103
+   "start": 106
   },
   {
-   "title": "HISTORY LESSON: Sixty-nine years ago today, a power station on the Ohio River sent the atom to work for households for the first time at full scale. (opinion)",
+   "title": "HISTORY LESSON: Fifty-five years ago today, a Utah desert of white stone domes became Capitol Reef National Park, fifty years after local citizens first asked that it be protected. (opinion)",
    "host": "Trevor",
-   "start": 152
+   "start": 149
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 198
+   "start": 192
   }
  ]
 }
