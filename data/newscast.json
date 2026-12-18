@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T13:52:00-06:00",
- "updated_label": "Friday, December 18, 2026 \u2014 the 1 PM hour (Central)",
- "duration_label": "3 minutes 17 seconds",
+ "updated": "2026-12-18T14:52:00-06:00",
+ "updated_label": "Friday, December 18, 2026 \u2014 the 2 PM hour (Central)",
+ "duration_label": "3 minutes 4 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "From today, a bereaved child in England and Wales gains an automatic shield in court, because Jade's Law has come into force to stop a convicted parent ruling their life from prison.",
+   "title": "Seven million more diapers are on their way to American babies, because one company and one charity refused to let a basic need stay a family crisis.",
    "host": "Trevor",
-   "start": 56
+   "start": 52
   },
   {
-   "title": "Oregon's kelp forests are coming back \u2014 and a $2.4 million award will carry the recovery to two more stretches of the south coast. (opinion)",
+   "title": "For more than 1,200 people whose lungs can turn against them between appointments, a watch kept at home \u2014 healers first, software second \u2014 cut hospital admissions in half. (opinion)",
    "host": "Isabella",
-   "start": 103
+   "start": 98
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 155
+   "start": 145
   }
  ]
 }
