@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T16:52:00-06:00",
- "updated_label": "Friday, December 18, 2026 \u2014 the 4 PM hour (Central)",
- "duration_label": "3 minutes 8 seconds",
+ "updated": "2026-12-18T17:52:00-06:00",
+ "updated_label": "Friday, December 18, 2026 \u2014 the 5 PM hour (Central)",
+ "duration_label": "4 minutes 28 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Ohio just named 66 more schools as reading champions \u2014 and its youngest readers arrived at kindergarten 16,900 stronger than the year before. (opinion)",
+   "title": "A Richmond care team is finding kidney patients years before dialysis, and connecting them to a living donor while there is still time to change the ending.",
    "host": "Trevor",
-   "start": 55
+   "start": 61
   },
   {
-   "title": "Ten European countries drilled nearly three kilometres into Antarctic ice and brought up 1.2 million years of Earth's memory, and Europe has now given the team one of its largest research prizes to keep going.",
+   "title": "Colorado is sending $1.06 million to Boulder County, and five local partners have already divided the work of helping more than 1,700 households find a safe home.",
    "host": "Isabella",
-   "start": 101
+   "start": 144
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 141
+   "start": 223
   }
  ]
 }
