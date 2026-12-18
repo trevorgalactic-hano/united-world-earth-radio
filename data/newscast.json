@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T02:52:00-06:00",
- "updated_label": "Friday, December 18, 2026 \u2014 the 2 AM hour (Central)",
- "duration_label": "3 minutes 58 seconds",
+ "updated": "2026-12-18T03:52:00-06:00",
+ "updated_label": "Friday, December 18, 2026 \u2014 the 3 AM hour (Central)",
+ "duration_label": "4 minutes 14 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,27 +13,27 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "Three hundred and twenty-four families in Sudbury are getting a co-operative home to call their own, backed by more than one hundred and fifty-four million dollars from their city and their country working together.",
+   "title": "A six-month-old girl in Madrid is breathing on her own with lungs no bigger than a plum, in what her doctors say is the youngest double lung transplant ever recorded.",
    "host": "Trevor",
-   "start": 61
+   "start": 66
   },
   {
-   "title": "In Camden County the helpers just got help of their own, as fifty-seven thousand five hundred dollars reached the people who shelter families, protect women, and teach teenagers to save lives.",
+   "title": "A Plymouth man named John has become the first person in the world to receive a new melanoma vaccine in a global trial that will reach five hundred and fifty patients.",
    "host": "Isabella",
-   "start": 102
+   "start": 113
   },
   {
-   "title": "HISTORY LESSON: On this day in 1787, New Jersey's delegates finished a week of careful reading and said yes to the Constitution without a single vote against it, becoming the third state in the Union. (opinion)",
+   "title": "HISTORY LESSON: On this day in 1620, after storms kept them waiting a week, the Mayflower finally reached Plymouth Harbor, and one hundred and two travellers began the settlement they had already promised to govern by common consent. (opinion)",
    "host": "Trevor",
-   "start": 147
+   "start": 162
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 191
+   "start": 206
   }
  ]
 }
