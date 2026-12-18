@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T10:52:00-06:00",
- "updated_label": "Friday, December 18, 2026 \u2014 the 10 AM hour (Central)",
- "duration_label": "8 minutes 34 seconds",
+ "updated": "2026-12-18T11:52:00-06:00",
+ "updated_label": "Friday, December 18, 2026 \u2014 the 11 AM hour (Central)",
+ "duration_label": "5 minutes 6 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,39 +16,29 @@
    "start": 21
   },
   {
-   "title": "Seventy countries are now cutting their emissions outright, and the climate solutions already at work are holding back a second China's worth of pollution every year.",
+   "title": "Forty years of patient fieldwork in one Costa Rican forest have nearly doubled a whole genus, adding 79 fly species that science had never named.",
    "host": "Trevor",
-   "start": 71
+   "start": 66
   },
   {
-   "title": "Children with a rare and dangerous lung condition fared far better when doctors combined medicines from the very start, a study of 445 children now shows.",
+   "title": "Nashville is putting 1.1 million dollars into free home repairs so older residents can stay in the houses they have paid for over a lifetime.",
    "host": "Isabella",
-   "start": 118
+   "start": 116
   },
   {
-   "title": "HISTORY LESSON: Two hundred and forty-nine years ago today, all thirteen American states kept the same day of thanksgiving for the first time, in the middle of a war they were not yet sure they would win. (opinion)",
+   "title": "HISTORY LESSON: On this day in 1849, a Boston photographer aimed Harvard's great telescope at the Moon and gave astronomy a picture it could keep. (opinion)",
    "host": "Trevor",
-   "start": 169
+   "start": 167
   },
   {
-   "title": "A small galaxy named for youth may be holding the oldest kind of stars of all \u2014 giants built only from hydrogen and helium, shining just 440 million years after the universe began. (opinion)",
+   "title": "Seven thousand five hundred endangered mussels are back at work in Michigan's rivers, placed there one by one by people who raised them for the job. (opinion)",
    "host": "Isabella",
-   "start": 213
-  },
-  {
-   "title": "A patch of needles that melt away can carry medicine through the bacterial fortresses guarding deep wounds, and change colour to flag the infection it finds. (opinion)",
-   "host": "Trevor",
-   "start": 260
-  },
-  {
-   "title": "Music \u2014 In the Rain by Trevor Galactic",
-   "host": "Trevor Galactic",
-   "start": 310
+   "start": 214
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 466
+   "start": 264
   }
  ]
 }
