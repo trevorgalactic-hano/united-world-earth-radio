@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T23:52:00-06:00",
- "updated_label": "Thursday, December 17, 2026 \u2014 the 11 PM hour (Central)",
- "duration_label": "4 minutes 6 seconds",
+ "updated": "2026-12-18T00:52:00-06:00",
+ "updated_label": "Friday, December 18, 2026 \u2014 the 12 AM hour (Central)",
+ "duration_label": "4 minutes 3 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,27 +13,27 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "After more than a year cut off from help, a Sudanese city just received 6.6 tonnes of medicine meant to carry more than 70,000 people through the next three months.",
+   "title": "A first-of-its-kind daily tablet lowered the chance of a second stroke by about a quarter in a trial of more than twelve thousand people, and regulators have now approved it.",
    "host": "Trevor",
-   "start": 67
+   "start": 61
   },
   {
-   "title": "Massachusetts is sending nearly 36 million dollars to 53 towns and small cities, and nearly 200 worn-out homes are first in line to be made sound again.",
+   "title": "Ohio is sending more than 21 million dollars to 25 communities so families on modest incomes can repair the homes they already love instead of losing them.",
    "host": "Isabella",
-   "start": 114
+   "start": 109
   },
   {
-   "title": "HISTORY LESSON: Sixty-eight years ago tomorrow, a rocket carried the first communications satellite into orbit, and its first message to the world was a wish for peace. (opinion)",
+   "title": "HISTORY LESSON: A bookseller's son born 170 years ago today found a particle smaller than the atom itself, and the supposedly finished science of physics had to begin again. (opinion)",
    "host": "Trevor",
-   "start": 157
+   "start": 155
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 200
+   "start": 198
   }
  ]
 }
