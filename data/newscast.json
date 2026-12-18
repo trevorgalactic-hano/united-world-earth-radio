@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T05:52:00-06:00",
- "updated_label": "Friday, December 18, 2026 \u2014 the 5 AM hour (Central)",
- "duration_label": "3 minutes 47 seconds",
+ "updated": "2026-12-18T06:52:00-06:00",
+ "updated_label": "Friday, December 18, 2026 \u2014 the 6 AM hour (Central)",
+ "duration_label": "3 minutes 50 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 21
   },
   {
-   "title": "Oxygen, tablets and antenatal cards have reached the frontline clinics of Anambra State, an investment aimed first at mothers, newborns and children.",
+   "title": "Three years after one injection under the retina, people born with a blinding gene fault can still detect light a hundred times dimmer than before.",
    "host": "Trevor",
-   "start": 58
+   "start": 60
   },
   {
-   "title": "Hong Kong has registered seven more new medicines in one announcement, opening fresh treatment options for schizophrenia, a serious heart condition and advanced lung cancer.",
+   "title": "A seaweed forest that vanished from seventy kilometres of Sydney coastline is growing again, and its children are spreading on their own.",
    "host": "Isabella",
-   "start": 104
+   "start": 103
   },
   {
-   "title": "HISTORY LESSON: Two hundred and fifty years ago today, North Carolina adopted its first constitution, and this morning the original document goes on display in Raleigh for four hours only. (opinion)",
+   "title": "HISTORY LESSON: Sixty-nine years ago today, a power station on the Ohio River sent the atom to work for households for the first time at full scale. (opinion)",
    "host": "Trevor",
-   "start": 149
+   "start": 152
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 192
+   "start": 198
   }
  ]
 }
