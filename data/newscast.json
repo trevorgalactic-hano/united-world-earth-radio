@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T18:52:00-06:00",
- "updated_label": "Thursday, December 17, 2026 \u2014 the 6 PM hour (Central)",
- "duration_label": "4 minutes 52 seconds",
+ "updated": "2026-12-17T19:52:00-06:00",
+ "updated_label": "Thursday, December 17, 2026 \u2014 the 7 PM hour (Central)",
+ "duration_label": "3 minutes 52 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,32 +13,27 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "A once-a-week injection that pairs two of the body's own appetite signals just won federal approval after helping adults in a large trial lose about a fifth of their weight.",
+   "title": "A closed Quebec mine is about to start pulling carbon out of the sky and locking it into stone for thousands of years.",
    "host": "Trevor",
-   "start": 63
+   "start": 57
   },
   {
-   "title": "Britain just sent one million pounds to Papua New Guinea before the drought bites, so that food, water, and care for small children arrive early instead of late.",
+   "title": "Michigan just put more than fourteen million dollars in federal housing credits behind over seven hundred affordable homes in ten communities.",
    "host": "Isabella",
-   "start": 113
+   "start": 100
   },
   {
-   "title": "HISTORY LESSON: On December 17, 1777, a messenger from the King of France told three Americans in Paris that France would acknowledge their independence and stand behind it. (opinion)",
+   "title": "HISTORY LESSON: On December 17, 2003, exactly one hundred years after Kitty Hawk, a privately built rocket plane lit its engine for fifteen seconds and broke the sound barrier. (opinion)",
    "host": "Trevor",
-   "start": 156
-  },
-  {
-   "title": "A museum opened in Santa Monica today where the waterfall is made of light, the garden never stops blooming, and a child's own drawing comes to life on the wall. (opinion)",
-   "host": "Isabella",
-   "start": 200
+   "start": 144
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 248
+   "start": 188
   }
  ]
 }
