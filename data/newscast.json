@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T09:52:00-06:00",
- "updated_label": "Friday, December 18, 2026 \u2014 the 9 AM hour (Central)",
- "duration_label": "3 minutes 53 seconds",
+ "updated": "2026-12-18T10:52:00-06:00",
+ "updated_label": "Friday, December 18, 2026 \u2014 the 10 AM hour (Central)",
+ "duration_label": "8 minutes 34 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,27 +13,42 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "One million Afghan children were treated for acute malnutrition in eleven months, the most ever reached in a single year, because tens of thousands of volunteer neighbours refused to stop showing up.",
+   "title": "Seventy countries are now cutting their emissions outright, and the climate solutions already at work are holding back a second China's worth of pollution every year.",
    "host": "Trevor",
-   "start": 64
+   "start": 71
   },
   {
-   "title": "Texas just grew a Gulf Coast wildlife refuge by 7,500 acres, reconnecting a stretch of rare coastal prairie along Matagorda Bay under one caring owner.",
+   "title": "Children with a rare and dangerous lung condition fared far better when doctors combined medicines from the very start, a study of 445 children now shows.",
    "host": "Isabella",
-   "start": 105
+   "start": 118
   },
   {
-   "title": "HISTORY LESSON: One hundred and thirty-two years ago today, South Australia became the first place on Earth where women won both the vote and the right to sit in parliament. (opinion)",
+   "title": "HISTORY LESSON: Two hundred and forty-nine years ago today, all thirteen American states kept the same day of thanksgiving for the first time, in the middle of a war they were not yet sure they would win. (opinion)",
    "host": "Trevor",
-   "start": 148
+   "start": 169
+  },
+  {
+   "title": "A small galaxy named for youth may be holding the oldest kind of stars of all \u2014 giants built only from hydrogen and helium, shining just 440 million years after the universe began. (opinion)",
+   "host": "Isabella",
+   "start": 213
+  },
+  {
+   "title": "A patch of needles that melt away can carry medicine through the bacterial fortresses guarding deep wounds, and change colour to flag the infection it finds. (opinion)",
+   "host": "Trevor",
+   "start": 260
+  },
+  {
+   "title": "Music \u2014 In the Rain by Trevor Galactic",
+   "host": "Trevor Galactic",
+   "start": 310
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 192
+   "start": 466
   }
  ]
 }
