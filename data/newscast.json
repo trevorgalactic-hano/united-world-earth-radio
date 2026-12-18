@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T22:52:00-06:00",
- "updated_label": "Thursday, December 17, 2026 \u2014 the 10 PM hour (Central)",
- "duration_label": "4 minutes 4 seconds",
+ "updated": "2026-12-17T23:52:00-06:00",
+ "updated_label": "Thursday, December 17, 2026 \u2014 the 11 PM hour (Central)",
+ "duration_label": "4 minutes 6 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 22
   },
   {
-   "title": "Washington just proposed putting 1.1 billion dollars behind homes, enough to build nearly 7,500 new ones, preserve more than 3,700 more, and support an estimated 19,000 jobs a year.",
+   "title": "After more than a year cut off from help, a Sudanese city just received 6.6 tonnes of medicine meant to carry more than 70,000 people through the next three months.",
    "host": "Trevor",
-   "start": 65
+   "start": 67
   },
   {
-   "title": "Australia now protects a quarter of its entire continent, 196 million hectares of land, and Indigenous protected areas make up more than half of that estate.",
+   "title": "Massachusetts is sending nearly 36 million dollars to 53 towns and small cities, and nearly 200 worn-out homes are first in line to be made sound again.",
    "host": "Isabella",
-   "start": 108
+   "start": 114
   },
   {
-   "title": "HISTORY LESSON: The Christmas ballet that reviewers shrugged at in 1892 became the most performed ballet in the world, because audiences kept it alive for 134 years. (opinion)",
+   "title": "HISTORY LESSON: Sixty-eight years ago tomorrow, a rocket carried the first communications satellite into orbit, and its first message to the world was a wish for peace. (opinion)",
    "host": "Trevor",
-   "start": 154
+   "start": 157
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 197
+   "start": 200
   }
  ]
 }
