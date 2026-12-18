@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T03:52:00-06:00",
- "updated_label": "Friday, December 18, 2026 \u2014 the 3 AM hour (Central)",
- "duration_label": "4 minutes 14 seconds",
+ "updated": "2026-12-18T04:52:00-06:00",
+ "updated_label": "Friday, December 18, 2026 \u2014 the 4 AM hour (Central)",
+ "duration_label": "3 minutes 50 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,24 @@
    "start": 22
   },
   {
-   "title": "A six-month-old girl in Madrid is breathing on her own with lungs no bigger than a plum, in what her doctors say is the youngest double lung transplant ever recorded.",
+   "title": "Sacramento has opened three hundred and one homes for seniors and for neighbours leaving homelessness, with the keys ready and the help already on site.",
    "host": "Trevor",
-   "start": 66
+   "start": 62
   },
   {
-   "title": "A Plymouth man named John has become the first person in the world to receive a new melanoma vaccine in a global trial that will reach five hundred and fifty patients.",
+   "title": "Japan has cleared the first biologic medicine for young children whose hives and relentless itch would not settle, opening a new option for families of children aged two to eleven.",
    "host": "Isabella",
-   "start": 113
+   "start": 109
   },
   {
-   "title": "HISTORY LESSON: On this day in 1620, after storms kept them waiting a week, the Mayflower finally reached Plymouth Harbor, and one hundred and two travellers began the settlement they had already promised to govern by common consent. (opinion)",
+   "title": "HISTORY LESSON: On this day in 1990, the nations of the world agreed in writing that a person who crosses a border to work does not leave his family's rights at home. (opinion)",
    "host": "Trevor",
-   "start": 162
+   "start": 154
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 206
+   "start": 198
   }
  ]
 }
