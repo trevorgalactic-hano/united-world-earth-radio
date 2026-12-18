@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T15:52:00-06:00",
- "updated_label": "Friday, December 18, 2026 \u2014 the 3 PM hour (Central)",
+ "updated": "2026-12-18T16:52:00-06:00",
+ "updated_label": "Friday, December 18, 2026 \u2014 the 4 PM hour (Central)",
  "duration_label": "3 minutes 8 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "A quantum signal has flown between an airplane and the ground for the first time in America, and the door it opens leads to safer skies and stronger networks.",
+   "title": "Ohio just named 66 more schools as reading champions \u2014 and its youngest readers arrived at kindergarten 16,900 stronger than the year before. (opinion)",
    "host": "Trevor",
-   "start": 51
+   "start": 55
   },
   {
-   "title": "Southwest Virginia is putting $5.25 million into nurses, engineers, and new businesses, because a coalfield region is training its own way forward.",
+   "title": "Ten European countries drilled nearly three kilometres into Antarctic ice and brought up 1.2 million years of Earth's memory, and Europe has now given the team one of its largest research prizes to keep going.",
    "host": "Isabella",
-   "start": 99
+   "start": 101
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 146
+   "start": 141
   }
  ]
 }
