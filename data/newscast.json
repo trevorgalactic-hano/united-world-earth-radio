@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T14:52:00-06:00",
- "updated_label": "Friday, December 18, 2026 \u2014 the 2 PM hour (Central)",
- "duration_label": "3 minutes 4 seconds",
+ "updated": "2026-12-18T15:52:00-06:00",
+ "updated_label": "Friday, December 18, 2026 \u2014 the 3 PM hour (Central)",
+ "duration_label": "3 minutes 8 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Seven million more diapers are on their way to American babies, because one company and one charity refused to let a basic need stay a family crisis.",
+   "title": "A quantum signal has flown between an airplane and the ground for the first time in America, and the door it opens leads to safer skies and stronger networks.",
    "host": "Trevor",
-   "start": 52
+   "start": 51
   },
   {
-   "title": "For more than 1,200 people whose lungs can turn against them between appointments, a watch kept at home \u2014 healers first, software second \u2014 cut hospital admissions in half. (opinion)",
+   "title": "Southwest Virginia is putting $5.25 million into nurses, engineers, and new businesses, because a coalfield region is training its own way forward.",
    "host": "Isabella",
-   "start": 98
+   "start": 99
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 145
+   "start": 146
   }
  ]
 }
