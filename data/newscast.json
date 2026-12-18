@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T20:52:00-06:00",
- "updated_label": "Thursday, December 17, 2026 \u2014 the 8 PM hour (Central)",
- "duration_label": "5 minutes 4 seconds",
+ "updated": "2026-12-17T21:52:00-06:00",
+ "updated_label": "Thursday, December 17, 2026 \u2014 the 9 PM hour (Central)",
+ "duration_label": "4 minutes 17 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,32 +13,27 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Tonight I am seeing Earth's oceans shine from ten million miles away, southern streams win new protectors, one injection give people with Parkinson's hours of steady movement, and a firefighter's old engine carry Christmas to ten families. (opinion)",
-   "host": "Isabella",
+   "title": "Four signatures in Dhaka just set 795 million dollars to work for 21 million students, clean water for about 900,000 people, 190,000 farmers, and 200 new train carriages.",
+   "host": "Trevor",
    "start": 65
   },
   {
-   "title": "One regional bank just put 140 million dollars of its own earnings behind thousands of affordable homes and more than eleven hundred small businesses.",
-   "host": "Trevor",
-   "start": 114
-  },
-  {
-   "title": "After a short course of immunotherapy, ninety-two percent of myeloma patients in one trial had no cancer a test could find, even at one cell in a million.",
+   "title": "In a single year, children won free schooling in five countries, new marriage bans in Tonga and two American states, and a path out of poverty for about 450,000 children in Britain.",
    "host": "Isabella",
-   "start": 162
+   "start": 117
   },
   {
-   "title": "HISTORY LESSON: In the darkest summer of the Great Depression, Congress built a cooperative bank system for home lending that is still putting roofs over families ninety-four years later. (opinion)",
+   "title": "On this day in 1944, a single proclamation gave Japanese American families back the right to go home. (opinion)",
    "host": "Trevor",
-   "start": 212
+   "start": 163
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 259
+   "start": 209
   }
  ]
 }
