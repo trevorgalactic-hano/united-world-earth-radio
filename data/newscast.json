@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T04:52:00-06:00",
- "updated_label": "Friday, December 18, 2026 \u2014 the 4 AM hour (Central)",
- "duration_label": "3 minutes 50 seconds",
+ "updated": "2026-12-18T05:52:00-06:00",
+ "updated_label": "Friday, December 18, 2026 \u2014 the 5 AM hour (Central)",
+ "duration_label": "3 minutes 47 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,27 +13,27 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Sacramento has opened three hundred and one homes for seniors and for neighbours leaving homelessness, with the keys ready and the help already on site.",
+   "title": "Oxygen, tablets and antenatal cards have reached the frontline clinics of Anambra State, an investment aimed first at mothers, newborns and children.",
    "host": "Trevor",
-   "start": 62
+   "start": 58
   },
   {
-   "title": "Japan has cleared the first biologic medicine for young children whose hives and relentless itch would not settle, opening a new option for families of children aged two to eleven.",
+   "title": "Hong Kong has registered seven more new medicines in one announcement, opening fresh treatment options for schizophrenia, a serious heart condition and advanced lung cancer.",
    "host": "Isabella",
-   "start": 109
+   "start": 104
   },
   {
-   "title": "HISTORY LESSON: On this day in 1990, the nations of the world agreed in writing that a person who crosses a border to work does not leave his family's rights at home. (opinion)",
+   "title": "HISTORY LESSON: Two hundred and fifty years ago today, North Carolina adopted its first constitution, and this morning the original document goes on display in Raleigh for four hours only. (opinion)",
    "host": "Trevor",
-   "start": 154
+   "start": 149
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 198
+   "start": 192
   }
  ]
 }
