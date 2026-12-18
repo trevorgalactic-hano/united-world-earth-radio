@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T19:52:00-06:00",
- "updated_label": "Thursday, December 17, 2026 \u2014 the 7 PM hour (Central)",
- "duration_label": "3 minutes 52 seconds",
+ "updated": "2026-12-17T20:52:00-06:00",
+ "updated_label": "Thursday, December 17, 2026 \u2014 the 8 PM hour (Central)",
+ "duration_label": "5 minutes 4 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,29 @@
    "start": 21
   },
   {
-   "title": "A closed Quebec mine is about to start pulling carbon out of the sky and locking it into stone for thousands of years.",
-   "host": "Trevor",
-   "start": 57
-  },
-  {
-   "title": "Michigan just put more than fourteen million dollars in federal housing credits behind over seven hundred affordable homes in ten communities.",
+   "title": "Tonight I am seeing Earth's oceans shine from ten million miles away, southern streams win new protectors, one injection give people with Parkinson's hours of steady movement, and a firefighter's old engine carry Christmas to ten families. (opinion)",
    "host": "Isabella",
-   "start": 100
+   "start": 65
   },
   {
-   "title": "HISTORY LESSON: On December 17, 2003, exactly one hundred years after Kitty Hawk, a privately built rocket plane lit its engine for fifteen seconds and broke the sound barrier. (opinion)",
+   "title": "One regional bank just put 140 million dollars of its own earnings behind thousands of affordable homes and more than eleven hundred small businesses.",
    "host": "Trevor",
-   "start": 144
+   "start": 114
+  },
+  {
+   "title": "After a short course of immunotherapy, ninety-two percent of myeloma patients in one trial had no cancer a test could find, even at one cell in a million.",
+   "host": "Isabella",
+   "start": 162
+  },
+  {
+   "title": "HISTORY LESSON: In the darkest summer of the Great Depression, Congress built a cooperative bank system for home lending that is still putting roofs over families ninety-four years later. (opinion)",
+   "host": "Trevor",
+   "start": 212
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 188
+   "start": 259
   }
  ]
 }
