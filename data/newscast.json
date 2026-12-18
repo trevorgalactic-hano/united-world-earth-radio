@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T17:52:00-06:00",
- "updated_label": "Thursday, December 17, 2026 \u2014 the 5 PM hour (Central)",
- "duration_label": "5 minutes 8 seconds",
+ "updated": "2026-12-17T18:52:00-06:00",
+ "updated_label": "Thursday, December 17, 2026 \u2014 the 6 PM hour (Central)",
+ "duration_label": "4 minutes 52 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,29 +16,29 @@
    "start": 22
   },
   {
-   "title": "New York just approved two hundred twenty-six million dollars so that the water in people's taps gets cleaner without the bill on the kitchen table getting heavier.",
+   "title": "A once-a-week injection that pairs two of the body's own appetite signals just won federal approval after helping adults in a large trial lose about a fifth of their weight.",
    "host": "Trevor",
-   "start": 64
+   "start": 63
   },
   {
-   "title": "Eight Native business incubators just received three million dollars to stand in the corner of entrepreneurs building companies in and near tribal communities.",
+   "title": "Britain just sent one million pounds to Papua New Guinea before the drought bites, so that food, water, and care for small children arrive early instead of late.",
    "host": "Isabella",
-   "start": 115
+   "start": 113
   },
   {
-   "title": "HISTORY LESSON: On December 17, 1953, regulators approved a color television standard designed so that not one of the twenty-eight million sets already in American homes would go dark. (opinion)",
+   "title": "HISTORY LESSON: On December 17, 1777, a messenger from the King of France told three Americans in Paris that France would acknowledge their independence and stand behind it. (opinion)",
    "host": "Trevor",
-   "start": 167
+   "start": 156
   },
   {
-   "title": "After two straight years ended by torn knee ligaments, a Notre Dame center started all twelve games this season and did not allow a single sack. (opinion)",
+   "title": "A museum opened in Santa Monica today where the waterfall is made of light, the garden never stops blooming, and a child's own drawing comes to life on the wall. (opinion)",
    "host": "Isabella",
-   "start": 215
+   "start": 200
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 264
+   "start": 248
   }
  ]
 }
