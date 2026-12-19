@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T06:52:00-06:00",
- "updated_label": "Saturday, December 19, 2026 \u2014 the 6 AM hour (Central)",
- "duration_label": "3 minutes 27 seconds",
+ "updated": "2026-12-19T07:52:00-06:00",
+ "updated_label": "Saturday, December 19, 2026 \u2014 the 7 AM hour (Central)",
+ "duration_label": "3 minutes 10 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "A cancer patient in Burkina Faso no longer has to cross a border to fight for her life, because her own country just built the hospital that can treat her at home.",
+   "title": "Guyana has lost fewer mothers this year than in any year in its recorded history, and the reason is a house near a hospital where a woman from a far village can wait safely for her baby.",
    "host": "Trevor",
-   "start": 59
+   "start": 58
   },
   {
-   "title": "The world's forests have quietly been breathing in a quarter more carbon than they did a century ago, and the tree rings kept the receipts.",
+   "title": "Wyoming is asking its own towns to design the projects that will help their neighbours eat better and move more, and the state health department has opened the door for their ideas.",
    "host": "Isabella",
-   "start": 108
+   "start": 100
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 158
+   "start": 144
   }
  ]
 }
