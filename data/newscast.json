@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T21:52:00-06:00",
- "updated_label": "Friday, December 18, 2026 \u2014 the 9 PM hour (Central)",
- "duration_label": "3 minutes 16 seconds",
+ "updated": "2026-12-18T22:52:00-06:00",
+ "updated_label": "Friday, December 18, 2026 \u2014 the 10 PM hour (Central)",
+ "duration_label": "3 minutes 14 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "After eight years of short extensions and stalled talks, America's farmers, families, and forests have a five-year farm bill again, and both parties passed it together.",
+   "title": "Minnesota just voted $170.8 million into 2,341 homes in every corner of the state, and the work will carry 3,800 jobs with it.",
    "host": "Trevor",
-   "start": 53
+   "start": 56
   },
   {
-   "title": "A quiet forest inside a headset is teaching frightened children to breathe through the needle, and a Finnish hospital already trusts it with its youngest patients.",
+   "title": "Twelve people with type 1 diabetes stopped needing insulin after transplanted islet cells took hold, and twenty million dollars is now behind proving that gift can reach many more.",
    "host": "Isabella",
-   "start": 102
+   "start": 105
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 154
+   "start": 150
   }
  ]
 }
