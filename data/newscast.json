@@ -1,34 +1,14 @@
 {
- "updated": "2026-12-19T03:52:00-06:00",
- "updated_label": "Saturday, December 19, 2026 \u2014 the 3 AM hour (Central)",
- "duration_label": "3 minutes 19 seconds",
+ "updated": "2026-12-19T04:52:00-06:00",
+ "updated_label": "Saturday, December 19, 2026 — the 4 AM hour (Central)",
+ "duration_label": "3 minutes 20 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
-  {
-   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
-   "host": "Trevor & Isabella",
-   "start": 0
-  },
-  {
-   "title": "Welcome \u2014 the hour's headlines",
-   "host": "Trevor & Isabella",
-   "start": 23
-  },
-  {
-   "title": "One million California families have now claimed a savings account that starts their child toward college or a trade, and millions more accounts are still waiting to be claimed.",
-   "host": "Trevor",
-   "start": 62
-  },
-  {
-   "title": "America's drug trial rulebook is getting its first major rewrite in nearly forty years, so promising treatments can reach patients sooner without lowering the bar for safety.",
-   "host": "Isabella",
-   "start": 108
-  },
-  {
-   "title": "The lesson of the hour, and farewell until the next",
-   "host": "Trevor & Isabella",
-   "start": 156
-  }
+  {"title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson", "host": "Trevor & Isabella", "start": 0},
+  {"title": "Welcome — the hour's headlines", "host": "Trevor & Isabella", "start": 22},
+  {"title": "Four years after the world promised it, the first real money to repair climate damage is finally on its way to five countries that did the least to cause it.", "host": "Trevor", "start": 61},
+  {"title": "More than sixty thousand wintering birds, among them the largest flock of endangered Oriental storks ever counted there, have filled a Shanghai estuary that spent a decade being healed.", "host": "Isabella", "start": 110},
+  {"title": "The lesson of the hour, and farewell until the next", "host": "Trevor & Isabella", "start": 154}
  ]
 }
