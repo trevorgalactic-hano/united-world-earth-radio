@@ -1,34 +1,39 @@
 {
- "duration_label": "3 minutes 45 seconds",
+ "updated": "2026-12-18T20:52:00-06:00",
+ "updated_label": "Friday, December 18, 2026 \u2014 the 8 PM hour (Central)",
+ "duration_label": "4 minutes 48 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
+   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
-   "start": 0,
-   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson"
+   "start": 0
   },
   {
+   "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22,
-   "title": "Welcome — the hour's headlines"
+   "start": 21
   },
   {
+   "title": "Tonight I am seeing monarch butterflies fill sixty-four percent more winter forest than last year, children in Thailand fill their cups at school, a North Carolina college gain the ground its training factory needed, and a first medicine arrive for people who waited years for one. (opinion)",
    "host": "Trevor",
-   "start": 55,
-   "title": "More than a billion dollars in carefully chosen grants is now moving toward nets, vaccines and cash for the world's poorest families, and the people behind it estimate it will save more than two hundred thousand lives."
+   "start": 58
   },
   {
+   "title": "South Dakota children who need serious mental-health care will soon be able to heal near home, because a $4 million grant just carried a Sioux Falls project to $20 million of its $25 million goal.",
    "host": "Isabella",
-   "start": 118,
-   "title": "San Francisco is putting cash directly into the hands of nine hundred new and expectant mothers, because a healthy start for a baby should not depend on whether the rent is due."
+   "start": 122
   },
   {
+   "title": "A $20 million gift just made a promise permanent in Buffalo: every city student who works toward a diploma will find the last dollars of tuition waiting.",
+   "host": "Trevor",
+   "start": 180
+  },
+  {
+   "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 181,
-   "title": "The lesson of the hour, and farewell until the next"
+   "start": 245
   }
- ],
- "updated": "2026-12-18T19:52:00-06:00",
- "updated_label": "Friday, December 18, 2026 — the 7 PM hour (Central)"
+ ]
 }
