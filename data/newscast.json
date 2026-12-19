@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T13:52:00-06:00",
- "updated_label": "Saturday, December 19, 2026 \u2014 the 1 PM hour (Central)",
- "duration_label": "3 minutes 9 seconds",
+ "updated": "2026-12-19T14:52:00-06:00",
+ "updated_label": "Saturday, December 19, 2026 \u2014 the 2 PM hour (Central)",
+ "duration_label": "3 minutes 12 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "More than eighty-three million Americans volunteered this past year, the largest number ever counted, and they gave five and a half billion hours away for free.",
+   "title": "The world's roads gained more than a billion extra vehicles, and the rate at which people die on them still fell by a fifth.",
    "host": "Trevor",
-   "start": 53
+   "start": 56
   },
   {
-   "title": "A once-a-day pill has done what decades of chemotherapy could not, nearly doubling survival for people with advanced pancreatic cancer.",
+   "title": "After bladder surgery, a blood test can now find the cancer too small for any scan to see \u2014 and in Japan, that finding can start a treatment that cut the risk of death by forty-one percent. (opinion)",
    "host": "Isabella",
-   "start": 99
+   "start": 101
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 141
+   "start": 146
   }
  ]
 }
