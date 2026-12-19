@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T02:52:00-06:00",
- "updated_label": "Saturday, December 19, 2026 \u2014 the 2 AM hour (Central)",
- "duration_label": "3 minutes 13 seconds",
+ "updated": "2026-12-19T03:52:00-06:00",
+ "updated_label": "Saturday, December 19, 2026 \u2014 the 3 AM hour (Central)",
+ "duration_label": "3 minutes 19 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Connecticut built a permanent fund for its youngest children, and its first full year added more than a thousand affordable child care places.",
+   "title": "One million California families have now claimed a savings account that starts their child toward college or a trade, and millions more accounts are still waiting to be claimed.",
    "host": "Trevor",
-   "start": 58
+   "start": 62
   },
   {
-   "title": "California just opened thirty-eight million dollars of grants so school lunches can come from nearby farms and children can learn where food grows.",
+   "title": "America's drug trial rulebook is getting its first major rewrite in nearly forty years, so promising treatments can reach patients sooner without lowering the bar for safety.",
    "host": "Isabella",
-   "start": 105
+   "start": 108
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 147
+   "start": 156
   }
  ]
 }
