@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T20:52:00-06:00",
- "updated_label": "Friday, December 18, 2026 \u2014 the 8 PM hour (Central)",
- "duration_label": "4 minutes 48 seconds",
+ "updated": "2026-12-18T21:52:00-06:00",
+ "updated_label": "Friday, December 18, 2026 \u2014 the 9 PM hour (Central)",
+ "duration_label": "3 minutes 16 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,19 @@
    "start": 21
   },
   {
-   "title": "Tonight I am seeing monarch butterflies fill sixty-four percent more winter forest than last year, children in Thailand fill their cups at school, a North Carolina college gain the ground its training factory needed, and a first medicine arrive for people who waited years for one. (opinion)",
+   "title": "After eight years of short extensions and stalled talks, America's farmers, families, and forests have a five-year farm bill again, and both parties passed it together.",
    "host": "Trevor",
-   "start": 58
+   "start": 53
   },
   {
-   "title": "South Dakota children who need serious mental-health care will soon be able to heal near home, because a $4 million grant just carried a Sioux Falls project to $20 million of its $25 million goal.",
+   "title": "A quiet forest inside a headset is teaching frightened children to breathe through the needle, and a Finnish hospital already trusts it with its youngest patients.",
    "host": "Isabella",
-   "start": 122
-  },
-  {
-   "title": "A $20 million gift just made a promise permanent in Buffalo: every city student who works toward a diploma will find the last dollars of tuition waiting.",
-   "host": "Trevor",
-   "start": 180
+   "start": 102
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 245
+   "start": 154
   }
  ]
 }
