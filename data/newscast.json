@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T09:52:00-06:00",
- "updated_label": "Saturday, December 19, 2026 \u2014 the 9 AM hour (Central)",
- "duration_label": "3 minutes 0 seconds",
+ "updated": "2026-12-19T10:52:00-06:00",
+ "updated_label": "Saturday, December 19, 2026 \u2014 the 10 AM hour (Central)",
+ "duration_label": "3 minutes 27 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "A house that stood abandoned in Milwaukee is lit for the holidays, and it is the first of ninety-four affordable homes for its neighborhood.",
+   "title": "Eight people born deaf heard better after one tiny injection, and most of them were small children.",
    "host": "Trevor",
-   "start": 57
+   "start": 58
   },
   {
-   "title": "Wind turning far out in the North Sea is now reaching British homes, from a farm of turbines big enough to power a city.",
+   "title": "A walking aid with no battery at all runs on the walker's own steps, and in outdoor trials it helped stroke survivors walk two-thirds farther in six minutes. (opinion)",
    "host": "Isabella",
-   "start": 98
+   "start": 111
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 139
+   "start": 163
   }
  ]
 }
