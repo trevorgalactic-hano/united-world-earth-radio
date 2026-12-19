@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T08:52:00-06:00",
- "updated_label": "Saturday, December 19, 2026 \u2014 the 8 AM hour (Central)",
- "duration_label": "4 minutes 14 seconds",
+ "updated": "2026-12-19T09:52:00-06:00",
+ "updated_label": "Saturday, December 19, 2026 \u2014 the 9 AM hour (Central)",
+ "duration_label": "3 minutes 0 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,27 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "This morning I am seeing hopping robots funded to explore an ocean moon, a century-old lodge packing three hundred twelve grocery boxes in Iowa, and thousands of volunteers in Florida turning a large gift into food on family tables. (opinion)",
-   "host": "Isabella",
-   "start": 66
-  },
-  {
-   "title": "For the first time, a medicine for chronic hepatitis B can finish its course in six months and leave the virus under control with no drugs at all.",
+   "title": "A house that stood abandoned in Milwaukee is lit for the holidays, and it is the first of ninety-four affordable homes for its neighborhood.",
    "host": "Trevor",
-   "start": 116
+   "start": 57
   },
   {
-   "title": "Air squeezed into a salt cave a kilometre underground can now light two hundred thousand homes when the evening peak arrives.",
+   "title": "Wind turning far out in the North Sea is now reaching British homes, from a farm of turbines big enough to power a city.",
    "host": "Isabella",
-   "start": 161
+   "start": 98
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 210
+   "start": 139
   }
  ]
 }
