@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T14:52:00-06:00",
- "updated_label": "Saturday, December 19, 2026 \u2014 the 2 PM hour (Central)",
- "duration_label": "3 minutes 12 seconds",
+ "updated": "2026-12-19T15:52:00-06:00",
+ "updated_label": "Saturday, December 19, 2026 \u2014 the 3 PM hour (Central)",
+ "duration_label": "3 minutes 11 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "The world's roads gained more than a billion extra vehicles, and the rate at which people die on them still fell by a fifth.",
+   "title": "Britain's newborns can now expect longer lives than any generation before them, and the gain was won mostly after the age of sixty.",
    "host": "Trevor",
-   "start": 56
+   "start": 55
   },
   {
-   "title": "After bladder surgery, a blood test can now find the cancer too small for any scan to see \u2014 and in Japan, that finding can start a treatment that cut the risk of death by forty-one percent. (opinion)",
+   "title": "In a North Dakota school of about seventy children, reading proficiency climbed from thirty-eight of every hundred to sixty-seven \u2014 because teachers started checking what each child actually learned. (opinion)",
    "host": "Isabella",
-   "start": 101
+   "start": 104
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 146
+   "start": 147
   }
  ]
 }
