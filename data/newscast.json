@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T05:52:00-06:00",
- "updated_label": "Saturday, December 19, 2026 \u2014 the 5 AM hour (Central)",
- "duration_label": "3 minutes 25 seconds",
+ "updated": "2026-12-19T06:52:00-06:00",
+ "updated_label": "Saturday, December 19, 2026 \u2014 the 6 AM hour (Central)",
+ "duration_label": "3 minutes 27 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Arkansas just put ten million dollars behind the people who protect children, shelter families, and feed neighbours, and the largest cheques went to the child protectors first.",
+   "title": "A cancer patient in Burkina Faso no longer has to cross a border to fight for her life, because her own country just built the hospital that can treat her at home.",
    "host": "Trevor",
-   "start": 60
+   "start": 59
   },
   {
-   "title": "Six hundred ninety-three restaurants took a threatened animal off the menu, an island nation protected its ocean for the first time, and the pattern in both is people choosing differently.",
+   "title": "The world's forests have quietly been breathing in a quarter more carbon than they did a century ago, and the tree rings kept the receipts.",
    "host": "Isabella",
    "start": 108
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 156
+   "start": 158
   }
  ]
 }
