@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T15:52:00-06:00",
- "updated_label": "Saturday, December 19, 2026 \u2014 the 3 PM hour (Central)",
- "duration_label": "3 minutes 11 seconds",
+ "updated": "2026-12-19T16:52:00-06:00",
+ "updated_label": "Saturday, December 19, 2026 \u2014 the 4 PM hour (Central)",
+ "duration_label": "3 minutes 9 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Britain's newborns can now expect longer lives than any generation before them, and the gain was won mostly after the age of sixty.",
+   "title": "More than a billion people just crossed a line together: India has entered the world's high human development group for the first time.",
    "host": "Trevor",
    "start": 55
   },
   {
-   "title": "In a North Dakota school of about seventy children, reading proficiency climbed from thirty-eight of every hundred to sixty-seven \u2014 because teachers started checking what each child actually learned. (opinion)",
+   "title": "California just voted three quarters of a billion dollars into 2,091 affordable homes built near the buses and trains families actually ride.",
    "host": "Isabella",
-   "start": 104
+   "start": 102
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 147
+   "start": 153
   }
  ]
 }
