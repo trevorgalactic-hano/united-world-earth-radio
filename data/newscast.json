@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T01:52:00-06:00",
- "updated_label": "Saturday, December 19, 2026 \u2014 the 1 AM hour (Central)",
- "duration_label": "3 minutes 18 seconds",
+ "updated": "2026-12-19T02:52:00-06:00",
+ "updated_label": "Saturday, December 19, 2026 \u2014 the 2 AM hour (Central)",
+ "duration_label": "3 minutes 13 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "Seventy-four thousand children in flood-battered districts of Nepal are getting their measles protection back, carried in on solar-powered cold boxes.",
+   "title": "Connecticut built a permanent fund for its youngest children, and its first full year added more than a thousand affordable child care places.",
    "host": "Trevor",
-   "start": 57
+   "start": 58
   },
   {
-   "title": "A limestone forest in Vietnam that shelters perhaps a third of the world's last Delacour's langurs now holds the full protection of the law.",
+   "title": "California just opened thirty-eight million dollars of grants so school lunches can come from nearby farms and children can learn where food grows.",
    "host": "Isabella",
-   "start": 104
+   "start": 105
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 152
+   "start": 147
   }
  ]
 }
