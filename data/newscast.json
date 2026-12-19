@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T22:52:00-06:00",
- "updated_label": "Friday, December 18, 2026 \u2014 the 10 PM hour (Central)",
- "duration_label": "3 minutes 14 seconds",
+ "updated": "2026-12-18T23:52:00-06:00",
+ "updated_label": "Friday, December 18, 2026 \u2014 the 11 PM hour (Central)",
+ "duration_label": "3 minutes 35 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "Minnesota just voted $170.8 million into 2,341 homes in every corner of the state, and the work will carry 3,800 jobs with it.",
+   "title": "Five of the first eight children treated with a new immune therapy aimed at a single protein on their leukemia cells had no detectable cancer left in their bone marrow within twenty-eight days.",
    "host": "Trevor",
-   "start": 56
+   "start": 62
   },
   {
-   "title": "Twelve people with type 1 diabetes stopped needing insulin after transplanted islet cells took hold, and twenty million dollars is now behind proving that gift can reach many more.",
+   "title": "In Colombia's La Guajira, 1,914 rescued and raised wild animals went home this year, and two toucans with clipped wings flew again.",
    "host": "Isabella",
-   "start": 105
+   "start": 114
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 150
+   "start": 166
   }
  ]
 }
