@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T16:52:00-06:00",
- "updated_label": "Saturday, December 19, 2026 \u2014 the 4 PM hour (Central)",
- "duration_label": "3 minutes 9 seconds",
+ "updated": "2026-12-19T17:52:00-06:00",
+ "updated_label": "Saturday, December 19, 2026 \u2014 the 5 PM hour (Central)",
+ "duration_label": "3 minutes 7 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "More than a billion people just crossed a line together: India has entered the world's high human development group for the first time.",
+   "title": "A record $110.6 million is now headed for nearly two thousand homes, and more than half of them will stand in rural America.",
    "host": "Trevor",
-   "start": 55
+   "start": 60
   },
   {
-   "title": "California just voted three quarters of a billion dollars into 2,091 affordable homes built near the buses and trains families actually ride.",
+   "title": "South Korea's emissions now stand nearly a fifth below their 2018 level, and the country is sending the audited count to the United Nations.",
    "host": "Isabella",
-   "start": 102
+   "start": 108
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 153
+   "start": 152
   }
  ]
 }
