@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T17:52:00-06:00",
- "updated_label": "Friday, December 18, 2026 \u2014 the 5 PM hour (Central)",
- "duration_label": "4 minutes 28 seconds",
+ "updated": "2026-12-18T18:52:00-06:00",
+ "updated_label": "Friday, December 18, 2026 \u2014 the 6 PM hour (Central)",
+ "duration_label": "5 minutes 18 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "A Richmond care team is finding kidney patients years before dialysis, and connecting them to a living donor while there is still time to change the ending.",
+   "title": "Washington just honoured the local teams who give foster youth a first home, seniors 108 homes in a restored hotel, and families a path to standing on their own.",
    "host": "Trevor",
-   "start": 61
+   "start": 58
   },
   {
-   "title": "Colorado is sending $1.06 million to Boulder County, and five local partners have already divided the work of helping more than 1,700 households find a safe home.",
+   "title": "A woman who grew up with a violin in her own hands just gave $1 million so thousands of Cincinnati children can put one in theirs. (opinion)",
    "host": "Isabella",
-   "start": 144
+   "start": 161
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 223
+   "start": 270
   }
  ]
 }
