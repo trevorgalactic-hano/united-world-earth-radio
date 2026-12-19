@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T10:52:00-06:00",
- "updated_label": "Saturday, December 19, 2026 \u2014 the 10 AM hour (Central)",
- "duration_label": "3 minutes 27 seconds",
+ "updated": "2026-12-19T11:52:00-06:00",
+ "updated_label": "Saturday, December 19, 2026 \u2014 the 11 AM hour (Central)",
+ "duration_label": "3 minutes 35 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Eight people born deaf heard better after one tiny injection, and most of them were small children.",
+   "title": "Clean water, safe toilets, and soap have quietly saved 3.8 million lives this century, and the world now holds the count that proves it.",
    "host": "Trevor",
-   "start": 58
+   "start": 59
   },
   {
-   "title": "A walking aid with no battery at all runs on the walker's own steps, and in outdoor trials it helped stroke survivors walk two-thirds farther in six minutes. (opinion)",
+   "title": "Seventeen years after losing his hand, a Florida man can feel his wife's hand again, through a robotic arm he now wears at home.",
    "host": "Isabella",
-   "start": 111
+   "start": 113
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 163
+   "start": 166
   }
  ]
 }
