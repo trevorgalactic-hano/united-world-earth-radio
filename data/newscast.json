@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T07:52:00-06:00",
- "updated_label": "Saturday, December 19, 2026 \u2014 the 7 AM hour (Central)",
- "duration_label": "3 minutes 10 seconds",
+ "updated": "2026-12-19T08:52:00-06:00",
+ "updated_label": "Saturday, December 19, 2026 \u2014 the 8 AM hour (Central)",
+ "duration_label": "4 minutes 14 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,27 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Guyana has lost fewer mothers this year than in any year in its recorded history, and the reason is a house near a hospital where a woman from a far village can wait safely for her baby.",
-   "host": "Trevor",
-   "start": 58
-  },
-  {
-   "title": "Wyoming is asking its own towns to design the projects that will help their neighbours eat better and move more, and the state health department has opened the door for their ideas.",
+   "title": "This morning I am seeing hopping robots funded to explore an ocean moon, a century-old lodge packing three hundred twelve grocery boxes in Iowa, and thousands of volunteers in Florida turning a large gift into food on family tables. (opinion)",
    "host": "Isabella",
-   "start": 100
+   "start": 66
+  },
+  {
+   "title": "For the first time, a medicine for chronic hepatitis B can finish its course in six months and leave the virus under control with no drugs at all.",
+   "host": "Trevor",
+   "start": 116
+  },
+  {
+   "title": "Air squeezed into a salt cave a kilometre underground can now light two hundred thousand homes when the evening peak arrives.",
+   "host": "Isabella",
+   "start": 161
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 144
+   "start": 210
   }
  ]
 }
