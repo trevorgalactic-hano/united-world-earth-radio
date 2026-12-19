@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T23:52:00-06:00",
- "updated_label": "Friday, December 18, 2026 \u2014 the 11 PM hour (Central)",
- "duration_label": "3 minutes 35 seconds",
+ "updated": "2026-12-19T00:52:00-06:00",
+ "updated_label": "Saturday, December 19, 2026 \u2014 the 12 AM hour (Central)",
+ "duration_label": "3 minutes 32 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "Five of the first eight children treated with a new immune therapy aimed at a single protein on their leukemia cells had no detectable cancer left in their bone marrow within twenty-eight days.",
+   "title": "A condition that can drop blood sugar without warning after weight-loss surgery, and that has no approved treatment at all, now has a medicine formally before the United States regulator.",
    "host": "Trevor",
-   "start": 62
+   "start": 67
   },
   {
-   "title": "In Colombia's La Guajira, 1,914 rescued and raised wild animals went home this year, and two toucans with clipped wings flew again.",
+   "title": "NASA has sent individual particles of light from an aeroplane in flight down to a telescope on a rooftop in Ohio, holding a quantum link between sky and ground.",
    "host": "Isabella",
-   "start": 114
+   "start": 116
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 166
+   "start": 161
   }
  ]
 }
