@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T09:52:00-06:00",
- "updated_label": "Sunday, December 20, 2026 \u2014 the 9 AM hour (Central)",
- "duration_label": "3 minutes 10 seconds",
+ "updated": "2026-12-20T10:52:00-06:00",
+ "updated_label": "Sunday, December 20, 2026 \u2014 the 10 AM hour (Central)",
+ "duration_label": "3 minutes 9 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "A new project in Tanzania will stand beside 47,000 children so fewer of them ever have to leave the family that loves them.",
+   "title": "In Cagayan, police, teachers and the province have signed one promise together: every learner will have somewhere safe to turn.",
    "host": "Trevor",
-   "start": 56
+   "start": 55
   },
   {
-   "title": "New York has written into law that a woman giving birth in custody will not be chained while she does it.",
+   "title": "A donated liver that might once have been set aside can now be given time, tested on a machine, and trusted to save a life.",
    "host": "Isabella",
-   "start": 105
+   "start": 102
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 152
+   "start": 148
   }
  ]
 }
