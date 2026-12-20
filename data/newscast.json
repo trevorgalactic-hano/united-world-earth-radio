@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T20:52:00-06:00",
- "updated_label": "Saturday, December 19, 2026 \u2014 the 8 PM hour (Central)",
- "duration_label": "4 minutes 18 seconds",
+ "updated": "2026-12-19T21:52:00-06:00",
+ "updated_label": "Saturday, December 19, 2026 \u2014 the 9 PM hour (Central)",
+ "duration_label": "3 minutes 51 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,27 +13,27 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Tonight I am seeing four hundred three knapsacks carried to neighbors without homes in Cincinnati, school buses filled with holiday dinners in New York, a great Argentine wetland placed under protection, and three hundred fifty-seven works of art telling Puerto Rico its own story. (opinion)",
-   "host": "Isabella",
-   "start": 65
-  },
-  {
-   "title": "Stronger roofs are going over 1,588 affordable homes across five Southern states, because $11.5 million in grants is being spent before the next storm, not after it.",
+   "title": "More than eighty thousand Arizona mailboxes are receiving the best news a mailbox can carry this week: a medical bill that no longer has to be paid.",
    "host": "Trevor",
-   "start": 112
+   "start": 58
   },
   {
-   "title": "A sea half the size of Nova Scotia is now protected under the leadership of the people who have cared for it since time beyond memory.",
+   "title": "In one English town this week, a hundred volunteers quietly made sure that 2,923 children will have a present waiting on Christmas morning.",
    "host": "Isabella",
-   "start": 163
+   "start": 100
+  },
+  {
+   "title": "Seventy-six years ago today, twelve nations asked one trusted general to hold their shared shield, and keeping the peace became a team effort. (opinion)",
+   "host": "Trevor",
+   "start": 144
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 216
+   "start": 188
   }
  ]
 }
