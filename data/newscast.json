@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T14:52:00-06:00",
- "updated_label": "Sunday, December 20, 2026 \u2014 the 2 PM hour (Central)",
- "duration_label": "3 minutes 18 seconds",
+ "updated": "2026-12-20T15:52:00-06:00",
+ "updated_label": "Sunday, December 20, 2026 \u2014 the 3 PM hour (Central)",
+ "duration_label": "2 minutes 54 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "Four of every ten units of electricity in the world's largest power system now come from green sources, and coal has slipped below half for the first time.",
+   "title": "Nine years after a hurricane took their houses, twenty Puerto Rican families have walked into new storm-built homes of their own, deeds in hand, days before Christmas.",
    "host": "Trevor",
-   "start": 60
+   "start": 59
   },
   {
-   "title": "A border district in India just won a national honour for bringing children back to school \u2014 and for putting telescopes in their hands. (opinion)",
+   "title": "When the umpire penalised his opponent for a delay that was his own fault, tennis's brightest young champion walked to the chair and said so. (opinion)",
    "host": "Isabella",
-   "start": 106
+   "start": 101
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 151
+   "start": 139
   }
  ]
 }
