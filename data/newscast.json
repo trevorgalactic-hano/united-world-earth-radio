@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T13:52:00-06:00",
- "updated_label": "Sunday, December 20, 2026 \u2014 the 1 PM hour (Central)",
- "duration_label": "3 minutes 15 seconds",
+ "updated": "2026-12-20T14:52:00-06:00",
+ "updated_label": "Sunday, December 20, 2026 \u2014 the 2 PM hour (Central)",
+ "duration_label": "3 minutes 18 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Brazil is closing the year with fewer malaria cases than at any time in forty-eight years, and the Amazon villages hardest hit are leading the fall.",
+   "title": "Four of every ten units of electricity in the world's largest power system now come from green sources, and coal has slipped below half for the first time.",
    "host": "Trevor",
-   "start": 53
+   "start": 60
   },
   {
-   "title": "Three out of four American eighth graders have never used alcohol, cannabis or nicotine at all, and that clean start is holding year after year.",
+   "title": "A border district in India just won a national honour for bringing children back to school \u2014 and for putting telescopes in their hands. (opinion)",
    "host": "Isabella",
-   "start": 101
+   "start": 106
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 147
+   "start": 151
   }
  ]
 }
