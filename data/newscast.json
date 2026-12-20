@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T08:52:00-06:00",
- "updated_label": "Sunday, December 20, 2026 \u2014 the 8 AM hour (Central)",
- "duration_label": "3 minutes 40 seconds",
+ "updated": "2026-12-20T09:52:00-06:00",
+ "updated_label": "Sunday, December 20, 2026 \u2014 the 9 AM hour (Central)",
+ "duration_label": "3 minutes 10 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,27 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "This morning I am seeing food carried to three thousand Portland doorsteps, five hundred ninety dream bikes rolling to Boise children, and four hundred Las Vegas volunteers wrapping proof that young people without homes are not forgotten. (opinion)",
-   "host": "Isabella",
-   "start": 55
-  },
-  {
-   "title": "Parents and schools are gaining a switch that lets them turn artificial intelligence off in search for children under thirteen.",
+   "title": "A new project in Tanzania will stand beside 47,000 children so fewer of them ever have to leave the family that loves them.",
    "host": "Trevor",
-   "start": 99
+   "start": 56
   },
   {
-   "title": "The pharmacist on your own street may soon test you for flu and treat you under Medicare, close to home.",
+   "title": "New York has written into law that a woman giving birth in custody will not be chained while she does it.",
    "host": "Isabella",
-   "start": 142
+   "start": 105
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 182
+   "start": 152
   }
  ]
 }
