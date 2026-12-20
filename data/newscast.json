@@ -1,34 +1,39 @@
 {
- "updated": "2026-12-19T19:52:00-06:00",
- "updated_label": "Saturday, December 19, 2026 — the 7 PM hour (Central)",
- "duration_label": "3 minutes 2 seconds",
+ "updated": "2026-12-19T20:52:00-06:00",
+ "updated_label": "Saturday, December 19, 2026 \u2014 the 8 PM hour (Central)",
+ "duration_label": "4 minutes 18 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome — the hour's headlines",
+   "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
    "start": 22
   },
   {
-   "title": "Nearly twenty million dollars is on its way to twelve hundred young Americans leaving foster care, so that adulthood begins with a front door instead of a shelter door.",
-   "host": "Trevor",
-   "start": 60
+   "title": "Tonight I am seeing four hundred three knapsacks carried to neighbors without homes in Cincinnati, school buses filled with holiday dinners in New York, a great Argentine wetland placed under protection, and three hundred fifty-seven works of art telling Puerto Rico its own story. (opinion)",
+   "host": "Isabella",
+   "start": 65
   },
   {
-   "title": "A tiny endangered fish is back in six of every ten restored Iowa ponds, and the ponds are cleaning the water for everyone else too.",
+   "title": "Stronger roofs are going over 1,588 affordable homes across five Southern states, because $11.5 million in grants is being spent before the next storm, not after it.",
+   "host": "Trevor",
+   "start": 112
+  },
+  {
+   "title": "A sea half the size of Nova Scotia is now protected under the leadership of the people who have cared for it since time beyond memory.",
    "host": "Isabella",
-   "start": 101
+   "start": 163
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 143
+   "start": 216
   }
  ]
 }
