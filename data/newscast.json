@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T03:52:00-06:00",
- "updated_label": "Sunday, December 20, 2026 \u2014 the 3 AM hour (Central)",
- "duration_label": "3 minutes 13 seconds",
+ "updated": "2026-12-20T04:52:00-06:00",
+ "updated_label": "Sunday, December 20, 2026 \u2014 the 4 AM hour (Central)",
+ "duration_label": "3 minutes 14 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "In one year, vaccination teams reached more than 195 million children across 21 African countries, and the finish line against polio is closer than it has ever been.",
+   "title": "More than five thousand neighbours walked into one Dallas hall on Saturday, and every one of them was met with a coat, a meal, and a reason to feel remembered.",
    "host": "Trevor",
-   "start": 59
+   "start": 60
   },
   {
-   "title": "Bangladesh is ready to send school stipends to nearly ten million students, and every girl from sixth class through her degree is covered by right, not by selection.",
+   "title": "The flying laboratory bound for Saturn's great moon just received the instrument that will read the ground beneath it at every landing.",
    "host": "Isabella",
-   "start": 107
+   "start": 103
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 148
+   "start": 147
   }
  ]
 }
