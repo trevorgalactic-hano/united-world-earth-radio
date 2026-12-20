@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T10:52:00-06:00",
- "updated_label": "Sunday, December 20, 2026 \u2014 the 10 AM hour (Central)",
- "duration_label": "3 minutes 9 seconds",
+ "updated": "2026-12-20T11:52:00-06:00",
+ "updated_label": "Sunday, December 20, 2026 \u2014 the 11 AM hour (Central)",
+ "duration_label": "3 minutes 4 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "In Cagayan, police, teachers and the province have signed one promise together: every learner will have somewhere safe to turn.",
+   "title": "A unanimous Congress has sent the President a promise in a teenager's name: a child threatened online in America will now have federal law standing behind them.",
    "host": "Trevor",
    "start": 55
   },
   {
-   "title": "A donated liver that might once have been set aside can now be given time, tested on a machine, and trusted to save a life.",
+   "title": "Two nests became sixteen hundred on a tiny Atlantic island, and twenty-five thousand turtle nests a year now prove that patience can bring an island back to life. (opinion)",
    "host": "Isabella",
-   "start": 102
+   "start": 100
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 148
+   "start": 147
   }
  ]
 }
