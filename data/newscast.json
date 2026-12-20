@@ -1,14 +1,34 @@
 {
- "updated": "2026-12-20T16:52:00-06:00",
- "updated_label": "Sunday, December 20, 2026 — the 4 PM hour (Central)",
+ "updated": "2026-12-20T17:52:00-06:00",
+ "updated_label": "Sunday, December 20, 2026 \u2014 the 5 PM hour (Central)",
  "duration_label": "3 minutes 3 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
-  {"title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson", "host": "Trevor & Isabella", "start": 0},
-  {"title": "Welcome — the hour's headlines", "host": "Trevor & Isabella", "start": 22},
-  {"title": "A decade after parents were urged to offer babies peanut and egg early instead of late, food allergy among six-year-olds in one great children's study has fallen by nearly a third.", "host": "Trevor", "start": 62},
-  {"title": "HISTORY LESSON: On this day in 1888, two ranchers looking for lost cattle looked across a Colorado canyon and saw a stone city that had waited six hundred years to be seen again. (opinion)", "host": "Isabella", "start": 108},
-  {"title": "The lesson of the hour, and farewell until the next", "host": "Trevor & Isabella", "start": 149}
+  {
+   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "host": "Trevor & Isabella",
+   "start": 0
+  },
+  {
+   "title": "Welcome \u2014 the hour's headlines",
+   "host": "Trevor & Isabella",
+   "start": 21
+  },
+  {
+   "title": "After nearly twenty years beside the harbor, a whole community has carried itself home, and the last families of Puuhonua o Waianae now sleep in permanent houses in the valley.",
+   "host": "Trevor",
+   "start": 59
+  },
+  {
+   "title": "Chandler is replacing a fifty-year-old public housing site with 250 family-sized homes, a park, and a community center built for every age of life.",
+   "host": "Isabella",
+   "start": 102
+  },
+  {
+   "title": "The lesson of the hour, and farewell until the next",
+   "host": "Trevor & Isabella",
+   "start": 142
+  }
  ]
 }
