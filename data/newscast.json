@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T04:52:00-06:00",
- "updated_label": "Sunday, December 20, 2026 \u2014 the 4 AM hour (Central)",
+ "updated": "2026-12-20T05:52:00-06:00",
+ "updated_label": "Sunday, December 20, 2026 \u2014 the 5 AM hour (Central)",
  "duration_label": "3 minutes 14 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "More than five thousand neighbours walked into one Dallas hall on Saturday, and every one of them was met with a coat, a meal, and a reason to feel remembered.",
+   "title": "A vacant store on Campbellton Road is a grocery again, and southwest Atlanta families can finally buy fresh food close to home.",
    "host": "Trevor",
-   "start": 60
+   "start": 61
   },
   {
-   "title": "The flying laboratory bound for Saturn's great moon just received the instrument that will read the ground beneath it at every landing.",
+   "title": "One hundred and twenty-four veterans in San Francisco now hold leases to homes of their own, in a building that stood empty less than eighteen months ago.",
    "host": "Isabella",
-   "start": 103
+   "start": 108
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 147
+   "start": 154
   }
  ]
 }
