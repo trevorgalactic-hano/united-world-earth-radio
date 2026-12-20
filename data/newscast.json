@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T07:52:00-06:00",
- "updated_label": "Sunday, December 20, 2026 \u2014 the 7 AM hour (Central)",
- "duration_label": "3 minutes 8 seconds",
+ "updated": "2026-12-20T08:52:00-06:00",
+ "updated_label": "Sunday, December 20, 2026 \u2014 the 8 AM hour (Central)",
+ "duration_label": "3 minutes 40 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,24 @@
    "start": 21
   },
   {
-   "title": "One million dollars in San Diego is now aimed at the two things a child cannot learn past: untreated trauma and an empty stomach.",
-   "host": "Trevor",
-   "start": 58
+   "title": "This morning I am seeing food carried to three thousand Portland doorsteps, five hundred ninety dream bikes rolling to Boise children, and four hundred Las Vegas volunteers wrapping proof that young people without homes are not forgotten. (opinion)",
+   "host": "Isabella",
+   "start": 55
   },
   {
-   "title": "In Denton, Texas, eighty-four people who have known homelessness, disability and danger at home are getting a building built for them first.",
+   "title": "Parents and schools are gaining a switch that lets them turn artificial intelligence off in search for children under thirteen.",
+   "host": "Trevor",
+   "start": 99
+  },
+  {
+   "title": "The pharmacist on your own street may soon test you for flu and treat you under Medicare, close to home.",
    "host": "Isabella",
-   "start": 105
+   "start": 142
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 149
+   "start": 182
   }
  ]
 }
