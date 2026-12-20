@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T21:52:00-06:00",
- "updated_label": "Saturday, December 19, 2026 \u2014 the 9 PM hour (Central)",
- "duration_label": "3 minutes 51 seconds",
+ "updated": "2026-12-19T22:52:00-06:00",
+ "updated_label": "Saturday, December 19, 2026 \u2014 the 10 PM hour (Central)",
+ "duration_label": "3 minutes 5 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,19 @@
    "start": 21
   },
   {
-   "title": "More than eighty thousand Arizona mailboxes are receiving the best news a mailbox can carry this week: a medical bill that no longer has to be paid.",
+   "title": "Today, millions of Americans knelt in winter cemeteries and said 3.25 million names out loud, so that no one who served is remembered by a stone alone.",
    "host": "Trevor",
-   "start": 58
+   "start": 57
   },
   {
-   "title": "In one English town this week, a hundred volunteers quietly made sure that 2,923 children will have a present waiting on Christmas morning.",
+   "title": "The poison that once rained acid on two continents has fallen by ninety-four percent, and the world now owns the playbook that did it.",
    "host": "Isabella",
-   "start": 100
-  },
-  {
-   "title": "Seventy-six years ago today, twelve nations asked one trusted general to hold their shared shield, and keeping the peace became a team effort. (opinion)",
-   "host": "Trevor",
-   "start": 144
+   "start": 99
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 188
+   "start": 144
   }
  ]
 }
