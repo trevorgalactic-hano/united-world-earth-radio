@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T00:52:00-06:00",
- "updated_label": "Sunday, December 20, 2026 \u2014 the 12 AM hour (Central)",
- "duration_label": "3 minutes 10 seconds",
+ "updated": "2026-12-20T01:52:00-06:00",
+ "updated_label": "Sunday, December 20, 2026 \u2014 the 1 AM hour (Central)",
+ "duration_label": "3 minutes 12 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "Congress has passed, 372 votes to 51, the bipartisan act that lets combat-injured veterans keep both the retirement pay and the disability pay they earned.",
+   "title": "Before dawn on a snowy Saturday, three hundred neighbours loaded their cars in Edmonton and carried Christmas dinner to two thousand doorsteps they had never visited before.",
    "host": "Trevor",
-   "start": 60
+   "start": 55
   },
   {
-   "title": "Bangladesh has cut malaria cases and deaths by at least 75 percent in ten years, meeting the world's target on schedule, and the last hill districts are now the whole battle.",
+   "title": "A fisherman's son hurt his hamstring in the heats, then ran faster in the final \u2014 and a cricketer's foundation had been quietly paying his training bills for a year. (opinion)",
    "host": "Isabella",
-   "start": 103
+   "start": 99
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 145
+   "start": 146
   }
  ]
 }
