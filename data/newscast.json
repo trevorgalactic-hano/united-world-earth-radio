@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T17:52:00-06:00",
- "updated_label": "Saturday, December 19, 2026 \u2014 the 5 PM hour (Central)",
- "duration_label": "3 minutes 7 seconds",
+ "updated": "2026-12-19T18:52:00-06:00",
+ "updated_label": "Saturday, December 19, 2026 \u2014 the 6 PM hour (Central)",
+ "duration_label": "3 minutes 9 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "A record $110.6 million is now headed for nearly two thousand homes, and more than half of them will stand in rural America.",
+   "title": "Half a million dollars just landed where Delaware County families turn on their hardest days, and the child protectors stand first in line.",
    "host": "Trevor",
-   "start": 60
+   "start": 61
   },
   {
-   "title": "South Korea's emissions now stand nearly a fifth below their 2018 level, and the country is sending the audited count to the United Nations.",
+   "title": "Two thousand star-shelled tortoises walked back into Madagascar's spiny forest this December, and eleven thousand of their kind are now living wild on protected land again. (opinion)",
    "host": "Isabella",
-   "start": 108
+   "start": 106
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 152
+   "start": 153
   }
  ]
 }
