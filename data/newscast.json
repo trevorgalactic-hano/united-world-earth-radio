@@ -1,34 +1,14 @@
 {
- "updated": "2026-12-20T15:52:00-06:00",
- "updated_label": "Sunday, December 20, 2026 \u2014 the 3 PM hour (Central)",
- "duration_label": "2 minutes 54 seconds",
+ "updated": "2026-12-20T16:52:00-06:00",
+ "updated_label": "Sunday, December 20, 2026 — the 4 PM hour (Central)",
+ "duration_label": "3 minutes 3 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
-  {
-   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
-   "host": "Trevor & Isabella",
-   "start": 0
-  },
-  {
-   "title": "Welcome \u2014 the hour's headlines",
-   "host": "Trevor & Isabella",
-   "start": 22
-  },
-  {
-   "title": "Nine years after a hurricane took their houses, twenty Puerto Rican families have walked into new storm-built homes of their own, deeds in hand, days before Christmas.",
-   "host": "Trevor",
-   "start": 59
-  },
-  {
-   "title": "When the umpire penalised his opponent for a delay that was his own fault, tennis's brightest young champion walked to the chair and said so. (opinion)",
-   "host": "Isabella",
-   "start": 101
-  },
-  {
-   "title": "The lesson of the hour, and farewell until the next",
-   "host": "Trevor & Isabella",
-   "start": 139
-  }
+  {"title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson", "host": "Trevor & Isabella", "start": 0},
+  {"title": "Welcome — the hour's headlines", "host": "Trevor & Isabella", "start": 22},
+  {"title": "A decade after parents were urged to offer babies peanut and egg early instead of late, food allergy among six-year-olds in one great children's study has fallen by nearly a third.", "host": "Trevor", "start": 62},
+  {"title": "HISTORY LESSON: On this day in 1888, two ranchers looking for lost cattle looked across a Colorado canyon and saw a stone city that had waited six hundred years to be seen again. (opinion)", "host": "Isabella", "start": 108},
+  {"title": "The lesson of the hour, and farewell until the next", "host": "Trevor & Isabella", "start": 149}
  ]
 }
