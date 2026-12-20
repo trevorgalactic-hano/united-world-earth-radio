@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T02:52:00-06:00",
- "updated_label": "Sunday, December 20, 2026 \u2014 the 2 AM hour (Central)",
- "duration_label": "3 minutes 46 seconds",
+ "updated": "2026-12-20T03:52:00-06:00",
+ "updated_label": "Sunday, December 20, 2026 \u2014 the 3 AM hour (Central)",
+ "duration_label": "3 minutes 13 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "Colorado has put $1.06 million behind Boulder County's plan to help more than 1,700 households find, keep, or return to a safe home.",
+   "title": "In one year, vaccination teams reached more than 195 million children across 21 African countries, and the finish line against polio is closer than it has ever been.",
    "host": "Trevor",
-   "start": 60
+   "start": 59
   },
   {
-   "title": "HISTORY LESSON: Seventy years ago today, a nation rebuilding from war took its seat among the nations of the world, and chose cooperation as its way back. (opinion)",
+   "title": "Bangladesh is ready to send school stipends to nearly ten million students, and every girl from sixth class through her degree is covered by right, not by selection.",
    "host": "Isabella",
-   "start": 121
+   "start": 107
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 178
+   "start": 148
   }
  ]
 }
