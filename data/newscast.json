@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T01:52:00-06:00",
- "updated_label": "Sunday, December 20, 2026 \u2014 the 1 AM hour (Central)",
- "duration_label": "3 minutes 12 seconds",
+ "updated": "2026-12-20T02:52:00-06:00",
+ "updated_label": "Sunday, December 20, 2026 \u2014 the 2 AM hour (Central)",
+ "duration_label": "3 minutes 46 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Before dawn on a snowy Saturday, three hundred neighbours loaded their cars in Edmonton and carried Christmas dinner to two thousand doorsteps they had never visited before.",
+   "title": "Colorado has put $1.06 million behind Boulder County's plan to help more than 1,700 households find, keep, or return to a safe home.",
    "host": "Trevor",
-   "start": 55
+   "start": 60
   },
   {
-   "title": "A fisherman's son hurt his hamstring in the heats, then ran faster in the final \u2014 and a cricketer's foundation had been quietly paying his training bills for a year. (opinion)",
+   "title": "HISTORY LESSON: Seventy years ago today, a nation rebuilding from war took its seat among the nations of the world, and chose cooperation as its way back. (opinion)",
    "host": "Isabella",
-   "start": 99
+   "start": 121
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 146
+   "start": 178
   }
  ]
 }
