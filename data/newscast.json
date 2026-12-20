@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-19T22:52:00-06:00",
- "updated_label": "Saturday, December 19, 2026 \u2014 the 10 PM hour (Central)",
- "duration_label": "3 minutes 5 seconds",
+ "updated": "2026-12-19T23:52:00-06:00",
+ "updated_label": "Saturday, December 19, 2026 — the 11 PM hour (Central)",
+ "duration_label": "3 minutes 11 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome \u2014 the hour's headlines",
+   "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Today, millions of Americans knelt in winter cemeteries and said 3.25 million names out loud, so that no one who served is remembered by a stone alone.",
+   "title": "A record 1.17 billion dollars is now flowing to 680 local organisations whose whole job is to make sure no veteran sleeps without a roof.",
    "host": "Trevor",
-   "start": 57
+   "start": 59
   },
   {
-   "title": "The poison that once rained acid on two continents has fallen by ninety-four percent, and the world now owns the playbook that did it.",
+   "title": "A star that may have been shining for more than 13 billion years carries almost no iron at all, yet it is rich in elements far heavier than iron, and that impossible mixture is a message from the universe's first stars.",
    "host": "Isabella",
-   "start": 99
+   "start": 104
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 144
+   "start": 148
   }
  ]
 }
