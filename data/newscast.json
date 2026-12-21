@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T03:52:00-06:00",
- "updated_label": "Monday, December 21, 2026 \u2014 the 3 AM hour (Central)",
- "duration_label": "3 minutes 24 seconds",
+ "updated": "2026-12-21T04:52:00-06:00",
+ "updated_label": "Monday, December 21, 2026 \u2014 the 4 AM hour (Central)",
+ "duration_label": "3 minutes 8 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "Nearly ninety-nine of every hundred Californians can now trust the water from their taps, after seven years of patient public work carried safe drinking water to 1.1 million people who did not have it.",
+   "title": "Ninety-four Indigenous students and their families in Quebec City now have homes of their own on the university campus where they study, with childcare, culture, and community under the same roof.",
    "host": "Trevor",
-   "start": 64
+   "start": 66
   },
   {
-   "title": "West Virginia is putting nearly $83 million into the roofs, heating systems, kitchens, and classrooms of schools in 23 counties, so thousands of children can learn in buildings that are safe, warm, and worthy of them.",
+   "title": "Virginia's governor wants breakfast and lunch to be free for every public school student in the Commonwealth, a plan worth more than $860 a year to the average family.",
    "host": "Isabella",
    "start": 106
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 154
+   "start": 145
   }
  ]
 }
