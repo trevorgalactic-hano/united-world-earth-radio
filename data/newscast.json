@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T21:52:00-06:00",
- "updated_label": "Sunday, December 20, 2026 \u2014 the 9 PM hour (Central)",
- "duration_label": "3 minutes 8 seconds",
+ "updated": "2026-12-20T22:52:00-06:00",
+ "updated_label": "Sunday, December 20, 2026 \u2014 the 10 PM hour (Central)",
+ "duration_label": "3 minutes 36 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Nearly six hundred new homes are on their way in Salt Lake City, and the first doors in line belong to single parents, first responders, seniors, and neighbours starting over.",
+   "title": "In two Yemeni governorates this week, 3,085 food baskets changed hands, and 21,595 people ate because neighbours across a border refused to look away.",
    "host": "Trevor",
    "start": 60
   },
   {
-   "title": "Twelve hundred food baskets reached families in Sudan's Sennar State this week, and 9,061 people sat down to meals that someone across a border made sure of.",
+   "title": "In one small Washington town this week, police officers pushed shopping carts for children at Christmas, and the food bank answered all 173 families who asked for a holiday meal.",
    "host": "Isabella",
-   "start": 105
+   "start": 117
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 146
+   "start": 173
   }
  ]
 }
