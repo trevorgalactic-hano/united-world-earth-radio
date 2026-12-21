@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T01:52:00-06:00",
- "updated_label": "Monday, December 21, 2026 \u2014 the 1 AM hour (Central)",
- "duration_label": "3 minutes 1 seconds",
+ "updated": "2026-12-21T02:52:00-06:00",
+ "updated_label": "Monday, December 21, 2026 \u2014 the 2 AM hour (Central)",
+ "duration_label": "3 minutes 30 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "A small spacecraft built to keep the coldest fuel in space from boiling away is ready on a New Zealand pad, and its nine-month test could one day let ships refuel on their way to the Moon and Mars.",
+   "title": "Europe has approved the first ready-to-use liquid form of a brain tumour medicine, so children as young as one who cannot swallow capsules no longer need their parents to open chemotherapy capsules at the kitchen table.",
    "host": "Trevor",
-   "start": 61
+   "start": 68
   },
   {
-   "title": "Six Maui credit unions have joined hands to send $700,000 to Habitat for Humanity Maui, closing the last costly gap between Lahaina families and a finished home.",
+   "title": "He had just climbed from twenty-ninth place to the first podium of his life \u2014 and a week later he asked for that podium to be taken away. (opinion)",
    "host": "Isabella",
-   "start": 99
+   "start": 114
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 140
+   "start": 161
   }
  ]
 }
