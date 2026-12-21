@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T17:52:00-06:00",
- "updated_label": "Sunday, December 20, 2026 \u2014 the 5 PM hour (Central)",
- "duration_label": "3 minutes 3 seconds",
+ "updated": "2026-12-20T18:52:00-06:00",
+ "updated_label": "Sunday, December 20, 2026 \u2014 the 6 PM hour (Central)",
+ "duration_label": "3 minutes 17 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "After nearly twenty years beside the harbor, a whole community has carried itself home, and the last families of Puuhonua o Waianae now sleep in permanent houses in the valley.",
+   "title": "A stranger's marrow can now go first, and children whose own marrow has shut down are beating a forty-year-old standard because of it.",
    "host": "Trevor",
-   "start": 59
+   "start": 62
   },
   {
-   "title": "Chandler is replacing a fifty-year-old public housing site with 250 family-sized homes, a park, and a community center built for every age of life.",
+   "title": "A bronze griffin that New York handed back to Greece last year is on view in New York again today \u2014 this time as Greece's own loan, inside an exhibition proving that great art grows by meeting its neighbours. (opinion)",
    "host": "Isabella",
-   "start": 102
+   "start": 114
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 142
+   "start": 158
   }
  ]
 }
