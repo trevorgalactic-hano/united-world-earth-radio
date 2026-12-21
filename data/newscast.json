@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T13:52:00-06:00",
- "updated_label": "Monday, December 21, 2026 \u2014 the 1 PM hour (Central)",
- "duration_label": "3 minutes 18 seconds",
+ "updated": "2026-12-21T14:52:00-06:00",
+ "updated_label": "Monday, December 21, 2026 \u2014 the 2 PM hour (Central)",
+ "duration_label": "3 minutes 9 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "A $240 million promise is on its way to Sudanese mothers, farmers, and young workers who are rebuilding their lives one harvest and one small business at a time.",
+   "title": "In Worcester, $1.67 million of settlement money is now at work funding treatment, recovery, and a stable place to live.",
    "host": "Trevor",
    "start": 59
   },
   {
-   "title": "Arkansas is sending $10 million to the people who protect its children, feed its families, and stand beside its crime victims.",
+   "title": "Nearly every senior in Jacksonville's traditional public high schools graduated this year \u2014 and even with its charter schools counted, Duval County set a district record. (opinion)",
    "host": "Isabella",
-   "start": 107
+   "start": 104
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 155
+   "start": 149
   }
  ]
 }
