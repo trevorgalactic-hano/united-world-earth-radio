@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T04:52:00-06:00",
- "updated_label": "Monday, December 21, 2026 \u2014 the 4 AM hour (Central)",
- "duration_label": "3 minutes 8 seconds",
+ "updated": "2026-12-21T05:52:00-06:00",
+ "updated_label": "Monday, December 21, 2026 \u2014 the 5 AM hour (Central)",
+ "duration_label": "3 minutes 31 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Ninety-four Indigenous students and their families in Quebec City now have homes of their own on the university campus where they study, with childcare, culture, and community under the same roof.",
+   "title": "One donated liver, divided in two in a Turin operating theatre, has saved a small boy and a 67-year-old man.",
    "host": "Trevor",
-   "start": 66
+   "start": 63
   },
   {
-   "title": "Virginia's governor wants breakfast and lunch to be free for every public school student in the Commonwealth, a plan worth more than $860 a year to the average family.",
+   "title": "Fewer than a hundred Iberian lynx remained in 2002; the newest count across Spain and Portugal found 2,663, the most since careful counting began.",
    "host": "Isabella",
-   "start": 106
+   "start": 112
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 145
+   "start": 162
   }
  ]
 }
