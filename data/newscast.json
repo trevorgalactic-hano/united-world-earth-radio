@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T22:52:00-06:00",
- "updated_label": "Sunday, December 20, 2026 \u2014 the 10 PM hour (Central)",
- "duration_label": "3 minutes 36 seconds",
+ "updated": "2026-12-20T23:52:00-06:00",
+ "updated_label": "Sunday, December 20, 2026 \u2014 the 11 PM hour (Central)",
+ "duration_label": "3 minutes 30 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "In two Yemeni governorates this week, 3,085 food baskets changed hands, and 21,595 people ate because neighbours across a border refused to look away.",
+   "title": "On Sunday in Riyadh, one relief centre switched on a Ramadan promise sized to feed 1,332,052 people across 26 countries, months before the first basket has to move.",
    "host": "Trevor",
-   "start": 60
+   "start": 65
   },
   {
-   "title": "In one small Washington town this week, police officers pushed shopping carts for children at Christmas, and the food bank answered all 173 families who asked for a holiday meal.",
+   "title": "In Sudbury, forty front doors and a round-the-clock care team have cut emergency room visits by seventy-eight percent, and six neighbours now hold keys to homes of their own.",
    "host": "Isabella",
-   "start": 117
+   "start": 113
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 173
+   "start": 161
   }
  ]
 }
