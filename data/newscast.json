@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T09:52:00-06:00",
- "updated_label": "Monday, December 21, 2026 \u2014 the 9 AM hour (Central)",
- "duration_label": "3 minutes 38 seconds",
+ "updated": "2026-12-21T10:52:00-06:00",
+ "updated_label": "Monday, December 21, 2026 \u2014 the 10 AM hour (Central)",
+ "duration_label": "4 minutes 6 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Thirty new beds in North Hollywood now stand ready for women beginning recovery, in a center built by people who once needed the same door opened for them.",
+   "title": "A new once-a-day pill has won approval for the blood pressure that other medicines could not bring down, and it reaches American pharmacies early in the new year.",
    "host": "Trevor",
-   "start": 64
+   "start": 65
   },
   {
-   "title": "After nearly six years of bottled water, a Wisconsin island community now has its own water utility, authorized to build the pipes that will bring safe water straight to its taps.",
+   "title": "Ohio is putting another $21.8 million behind tearing down the buildings that hold its towns back, so that 104 empty sites can become work, homes, and groceries again.",
    "host": "Isabella",
-   "start": 115
+   "start": 137
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 167
+   "start": 198
   }
  ]
 }
