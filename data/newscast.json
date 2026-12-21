@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T16:52:00-06:00",
- "updated_label": "Monday, December 21, 2026 \u2014 the 4 PM hour (Central)",
- "duration_label": "3 minutes 17 seconds",
+ "updated": "2026-12-21T17:52:00-06:00",
+ "updated_label": "Monday, December 21, 2026 \u2014 the 5 PM hour (Central)",
+ "duration_label": "3 minutes 14 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "New York just put more than $350 million behind its own hometowns, and Buffalo's empty offices are becoming homes.",
+   "title": "Four million federal dollars are on their way to Northeast Louisiana, so that help for a troubled mind sits closer to home.",
    "host": "Trevor",
-   "start": 60
+   "start": 57
   },
   {
-   "title": "Africa's own scientists just received $83 million to lead the research, and the work runs from climate to the clinic door.",
+   "title": "New York is training more nurses by letting them practise on patients who can forgive every mistake.",
    "host": "Isabella",
-   "start": 106
+   "start": 109
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 153
+   "start": 157
   }
  ]
 }
