@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T15:52:00-06:00",
- "updated_label": "Monday, December 21, 2026 \u2014 the 3 PM hour (Central)",
- "duration_label": "3 minutes 32 seconds",
+ "updated": "2026-12-21T16:52:00-06:00",
+ "updated_label": "Monday, December 21, 2026 \u2014 the 4 PM hour (Central)",
+ "duration_label": "3 minutes 17 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "In Pasco County, $591,150 is now flowing to fifty local agencies, and every dollar stays home.",
+   "title": "New York just put more than $350 million behind its own hometowns, and Buffalo's empty offices are becoming homes.",
    "host": "Trevor",
-   "start": 64
+   "start": 60
   },
   {
-   "title": "America's smallest lenders just got a $3.47 million hand, aimed squarely at the neighbourhoods big banks pass by.",
+   "title": "Africa's own scientists just received $83 million to lead the research, and the work runs from climate to the clinic door.",
    "host": "Isabella",
-   "start": 117
+   "start": 106
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 165
+   "start": 153
   }
  ]
 }
