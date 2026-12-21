@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T10:52:00-06:00",
- "updated_label": "Monday, December 21, 2026 \u2014 the 10 AM hour (Central)",
- "duration_label": "4 minutes 6 seconds",
+ "updated": "2026-12-21T11:52:00-06:00",
+ "updated_label": "Monday, December 21, 2026 \u2014 the 11 AM hour (Central)",
+ "duration_label": "3 minutes 22 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "A new once-a-day pill has won approval for the blood pressure that other medicines could not bring down, and it reaches American pharmacies early in the new year.",
+   "title": "A $2.5 million promise is on its way to the kitchen tables of rural Arkansas, where trained visitors will sit with new mothers before small warnings become emergencies.",
    "host": "Trevor",
-   "start": 65
+   "start": 63
   },
   {
-   "title": "Ohio is putting another $21.8 million behind tearing down the buildings that hold its towns back, so that 104 empty sites can become work, homes, and groceries again.",
+   "title": "Light alone, at room temperature, has undone two of the chemicals the world calls forever, and it needed no furnace to do it.",
    "host": "Isabella",
-   "start": 137
+   "start": 109
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 198
+   "start": 159
   }
  ]
 }
