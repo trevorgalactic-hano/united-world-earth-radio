@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T23:52:00-06:00",
- "updated_label": "Sunday, December 20, 2026 \u2014 the 11 PM hour (Central)",
- "duration_label": "3 minutes 30 seconds",
+ "updated": "2026-12-21T00:52:00-06:00",
+ "updated_label": "Monday, December 21, 2026 \u2014 the 12 AM hour (Central)",
+ "duration_label": "3 minutes 12 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "On Sunday in Riyadh, one relief centre switched on a Ramadan promise sized to feed 1,332,052 people across 26 countries, months before the first basket has to move.",
+   "title": "Norway has sent $8.2 million to feed more than 200,000 people in South Sudan, arriving months before the lean season when hunger bites hardest.",
    "host": "Trevor",
-   "start": 65
+   "start": 60
   },
   {
-   "title": "In Sudbury, forty front doors and a round-the-clock care team have cut emergency room visits by seventy-eight percent, and six neighbours now hold keys to homes of their own.",
+   "title": "Seven hundred tonnes of nutrition for 80,000 Sudanese children are now at sea from Le Havre, carried free by a shipping foundation and bound for the World Food Programme.",
    "host": "Isabella",
-   "start": 113
+   "start": 104
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 161
+   "start": 149
   }
  ]
 }
