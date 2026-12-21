@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T19:52:00-06:00",
- "updated_label": "Sunday, December 20, 2026 \u2014 the 7 PM hour (Central)",
- "duration_label": "3 minutes 47 seconds",
+ "updated": "2026-12-20T20:52:00-06:00",
+ "updated_label": "Sunday, December 20, 2026 \u2014 the 8 PM hour (Central)",
+ "duration_label": "4 minutes 52 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,27 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "A simpler transplant, built from medicines a local pharmacy can stock, just gave 176 children with thalassaemia a survival rate of 96.2 percent.",
+   "title": "Tonight I am seeing a pantry box that grew into one hundred thousand dollars of help, eight airplanes carrying Christmas to children who are not forgotten, women with scissors saving an ancient sea creature, and a computer that predicted a superconductor and was right. (opinion)",
    "host": "Trevor",
-   "start": 63
+   "start": 69
   },
   {
-   "title": "Chicago just voted 27.5 million dollars toward turning a lot empty since 2008 into 70 affordable homes, and the first shovels go in on January 14.",
+   "title": "One three-year-old, two outpatient infusions of his own re-engineered immune cells, and a liver cancer that had spread to his lungs was gone, and still gone a year later.",
    "host": "Isabella",
-   "start": 124
+   "start": 125
+  },
+  {
+   "title": "Oklahoma City just put 10.7 million dollars behind homes for families with children, and one million of it starts the city's first permanent supportive housing built for families.",
+   "host": "Trevor",
+   "start": 189
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 186
+   "start": 251
   }
  ]
 }
