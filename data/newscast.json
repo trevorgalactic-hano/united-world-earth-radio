@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T14:52:00-06:00",
- "updated_label": "Monday, December 21, 2026 \u2014 the 2 PM hour (Central)",
- "duration_label": "3 minutes 9 seconds",
+ "updated": "2026-12-21T15:52:00-06:00",
+ "updated_label": "Monday, December 21, 2026 \u2014 the 3 PM hour (Central)",
+ "duration_label": "3 minutes 32 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "In Worcester, $1.67 million of settlement money is now at work funding treatment, recovery, and a stable place to live.",
+   "title": "In Pasco County, $591,150 is now flowing to fifty local agencies, and every dollar stays home.",
    "host": "Trevor",
-   "start": 59
+   "start": 64
   },
   {
-   "title": "Nearly every senior in Jacksonville's traditional public high schools graduated this year \u2014 and even with its charter schools counted, Duval County set a district record. (opinion)",
+   "title": "America's smallest lenders just got a $3.47 million hand, aimed squarely at the neighbourhoods big banks pass by.",
    "host": "Isabella",
-   "start": 104
+   "start": 117
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 149
+   "start": 165
   }
  ]
 }
