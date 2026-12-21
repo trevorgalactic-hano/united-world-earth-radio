@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T20:52:00-06:00",
- "updated_label": "Sunday, December 20, 2026 \u2014 the 8 PM hour (Central)",
- "duration_label": "4 minutes 52 seconds",
+ "updated": "2026-12-20T21:52:00-06:00",
+ "updated_label": "Sunday, December 20, 2026 \u2014 the 9 PM hour (Central)",
+ "duration_label": "3 minutes 8 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,19 @@
    "start": 22
   },
   {
-   "title": "Tonight I am seeing a pantry box that grew into one hundred thousand dollars of help, eight airplanes carrying Christmas to children who are not forgotten, women with scissors saving an ancient sea creature, and a computer that predicted a superconductor and was right. (opinion)",
+   "title": "Nearly six hundred new homes are on their way in Salt Lake City, and the first doors in line belong to single parents, first responders, seniors, and neighbours starting over.",
    "host": "Trevor",
-   "start": 69
+   "start": 60
   },
   {
-   "title": "One three-year-old, two outpatient infusions of his own re-engineered immune cells, and a liver cancer that had spread to his lungs was gone, and still gone a year later.",
+   "title": "Twelve hundred food baskets reached families in Sudan's Sennar State this week, and 9,061 people sat down to meals that someone across a border made sure of.",
    "host": "Isabella",
-   "start": 125
-  },
-  {
-   "title": "Oklahoma City just put 10.7 million dollars behind homes for families with children, and one million of it starts the city's first permanent supportive housing built for families.",
-   "host": "Trevor",
-   "start": 189
+   "start": 105
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 251
+   "start": 146
   }
  ]
 }
