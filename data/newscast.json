@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T08:52:00-06:00",
- "updated_label": "Monday, December 21, 2026 \u2014 the 8 AM hour (Central)",
- "duration_label": "4 minutes 0 seconds",
+ "updated": "2026-12-21T09:52:00-06:00",
+ "updated_label": "Monday, December 21, 2026 \u2014 the 9 AM hour (Central)",
+ "duration_label": "3 minutes 38 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,19 @@
    "start": 21
   },
   {
-   "title": "This morning I am seeing a forecast that kept people out of emergency rooms, a Houston hall filling with one hundred thousand toys, three hundred fifty tiny fish given room to grow, and a glass cup that may have crossed a continent two thousand years ago. (opinion)",
-   "host": "Isabella",
-   "start": 69
-  },
-  {
-   "title": "Two governments have matched each other dollar for dollar so that people sleeping outside in Halifax can move toward a warm home of their own.",
+   "title": "Thirty new beds in North Hollywood now stand ready for women beginning recovery, in a center built by people who once needed the same door opened for them.",
    "host": "Trevor",
-   "start": 115
+   "start": 64
   },
   {
-   "title": "On the shortest morning of the year, Scotland has put new money behind a simple promise: help should still be awake when the night is coldest.",
+   "title": "After nearly six years of bottled water, a Wisconsin island community now has its own water utility, authorized to build the pipes that will bring safe water straight to its taps.",
    "host": "Isabella",
-   "start": 156
+   "start": 115
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 198
+   "start": 167
   }
  ]
 }
