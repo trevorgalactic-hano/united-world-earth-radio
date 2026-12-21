@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T00:52:00-06:00",
- "updated_label": "Monday, December 21, 2026 \u2014 the 12 AM hour (Central)",
- "duration_label": "3 minutes 12 seconds",
+ "updated": "2026-12-21T01:52:00-06:00",
+ "updated_label": "Monday, December 21, 2026 \u2014 the 1 AM hour (Central)",
+ "duration_label": "3 minutes 1 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "Norway has sent $8.2 million to feed more than 200,000 people in South Sudan, arriving months before the lean season when hunger bites hardest.",
+   "title": "A small spacecraft built to keep the coldest fuel in space from boiling away is ready on a New Zealand pad, and its nine-month test could one day let ships refuel on their way to the Moon and Mars.",
    "host": "Trevor",
-   "start": 60
+   "start": 61
   },
   {
-   "title": "Seven hundred tonnes of nutrition for 80,000 Sudanese children are now at sea from Le Havre, carried free by a shipping foundation and bound for the World Food Programme.",
+   "title": "Six Maui credit unions have joined hands to send $700,000 to Habitat for Humanity Maui, closing the last costly gap between Lahaina families and a finished home.",
    "host": "Isabella",
-   "start": 104
+   "start": 99
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 149
+   "start": 140
   }
  ]
 }
