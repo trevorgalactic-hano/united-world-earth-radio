@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T18:52:00-06:00",
- "updated_label": "Sunday, December 20, 2026 \u2014 the 6 PM hour (Central)",
- "duration_label": "3 minutes 17 seconds",
+ "updated": "2026-12-20T19:52:00-06:00",
+ "updated_label": "Sunday, December 20, 2026 \u2014 the 7 PM hour (Central)",
+ "duration_label": "3 minutes 47 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "A stranger's marrow can now go first, and children whose own marrow has shut down are beating a forty-year-old standard because of it.",
+   "title": "A simpler transplant, built from medicines a local pharmacy can stock, just gave 176 children with thalassaemia a survival rate of 96.2 percent.",
    "host": "Trevor",
-   "start": 62
+   "start": 63
   },
   {
-   "title": "A bronze griffin that New York handed back to Greece last year is on view in New York again today \u2014 this time as Greece's own loan, inside an exhibition proving that great art grows by meeting its neighbours. (opinion)",
+   "title": "Chicago just voted 27.5 million dollars toward turning a lot empty since 2008 into 70 affordable homes, and the first shovels go in on January 14.",
    "host": "Isabella",
-   "start": 114
+   "start": 124
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 158
+   "start": 186
   }
  ]
 }
