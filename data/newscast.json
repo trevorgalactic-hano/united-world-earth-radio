@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T07:52:00-06:00",
- "updated_label": "Tuesday, December 22, 2026 \u2014 the 7 AM hour (Central)",
- "duration_label": "3 minutes 15 seconds",
+ "updated": "2026-12-22T08:52:00-06:00",
+ "updated_label": "Tuesday, December 22, 2026 \u2014 the 8 AM hour (Central)",
+ "duration_label": "3 minutes 52 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,24 @@
    "start": 22
   },
   {
-   "title": "Twelve Florida food groups just received $310,000 to keep holiday tables full, and to keep fresh meals reaching families all year long.",
+   "title": "Microbes placed on a piece of Mars rock spent nine months outside the space station, and they appear to have survived the ordeal.",
    "host": "Trevor",
-   "start": 60
+   "start": 62
   },
   {
-   "title": "Webb has caught baby planets in Orion flashing like little stars, and three of them may already have moons of their own.",
+   "title": "This morning I am seeing four thousand Liverpool hampers feed sixteen thousand people, Florida volunteers reach one thousand fifty-one homes, one hundred Texas children with serious illness simply enjoy Christmas, and two Labradors guard twenty-five thousand museum treasures with their noses. (opinion)",
    "host": "Isabella",
-   "start": 104
+   "start": 103
+  },
+  {
+   "title": "An extra robotic thumb that cannot feel anything at all was still sensed by the brain almost at once, and after one week of use the brain had drawn it into its own map of the hand. (opinion)",
+   "host": "Trevor",
+   "start": 145
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 146
+   "start": 186
   }
  ]
 }
