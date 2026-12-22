@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T15:52:00-06:00",
- "updated_label": "Tuesday, December 22, 2026 \u2014 the 3 PM hour (Central)",
- "duration_label": "3 minutes 27 seconds",
+ "updated": "2026-12-22T16:52:00-06:00",
+ "updated_label": "Tuesday, December 22, 2026 \u2014 the 4 PM hour (Central)",
+ "duration_label": "3 minutes 28 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Community clinics that must treat anyone who walks in, day or night, just won more than ninety million dollars to do that work better.",
+   "title": "When the temperature falls this Christmas week, Asheville's emergency shelters will be open, because neighbours closed the funding gap in time.",
    "host": "Trevor",
-   "start": 63
+   "start": 74
   },
   {
-   "title": "A cancer treatment designed for one patient at a time just earned a faster road through federal review.",
+   "title": "Every seventh grader in Detroit's public schools received an automotive engineering kit this fall \u2014 and the classrooms that dug in deepest have just won the city's first STEAM championship. (opinion)",
    "host": "Isabella",
-   "start": 112
+   "start": 120
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 170
+   "start": 167
   }
  ]
 }
