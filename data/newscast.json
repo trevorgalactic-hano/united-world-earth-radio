@@ -1,34 +1,39 @@
 {
- "updated": "2026-12-21T19:52:00-06:00",
- "updated_label": "Monday, December 21, 2026 — the 7 PM hour (Central)",
- "duration_label": "3 minutes 32 seconds",
+ "updated": "2026-12-21T20:52:00-06:00",
+ "updated_label": "Monday, December 21, 2026 \u2014 the 8 PM hour (Central)",
+ "duration_label": "4 minutes 14 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome — the hour's headlines",
+   "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Children as young as two with colitis or Crohn's disease now have a gut-focused treatment of their own, approved today.",
+   "title": "A $72 million federal investment will carry San Francisco research out of the laboratory and into thirty-seven neighbourhood clinics serving more than 600,000 Californians.",
    "host": "Trevor",
-   "start": 59
+   "start": 68
   },
   {
-   "title": "Wisconsin just put $2 million into the roofs over its most vulnerable neighbours, and 1,511 beds will be safer for it.",
+   "title": "More than $16 million in new Pacific Northwest grants is backing cancer science and homes where neighbours with disabilities truly belong.",
    "host": "Isabella",
-   "start": 108
+   "start": 113
+  },
+  {
+   "title": "Tonight I am seeing fourteen volunteers feed one hundred sixteen Oklahoma City families, more than seventy neighbours turn a Norwalk school library into Santa's workshop, a beaver mother and her three kits come home to a Yorkshire wetland, and satellites weigh the great northern forest at seventy-three billion tons. (opinion)",
+   "host": "Trevor",
+   "start": 160
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 162
+   "start": 209
   }
  ]
 }
