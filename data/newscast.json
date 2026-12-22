@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T22:52:00-06:00",
- "updated_label": "Monday, December 21, 2026 \u2014 the 10 PM hour (Central)",
- "duration_label": "3 minutes 16 seconds",
+ "updated": "2026-12-21T23:52:00-06:00",
+ "updated_label": "Monday, December 21, 2026 \u2014 the 11 PM hour (Central)",
+ "duration_label": "3 minutes 3 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Nearly seven thousand volunteers just handed more than four thousand parents the finest job of the Christmas season: choosing the gifts that will wait under their own tree.",
+   "title": "A thousand volunteers spent Monday making sure nearly ten thousand neighbours in Syracuse will open Christmas with full tables and gifts under the tree.",
    "host": "Trevor",
-   "start": 59
+   "start": 55
   },
   {
-   "title": "A depression treatment reserved for people other medicines could not help now has its first generic version, and a second maker through the door is how access widens.",
+   "title": "A Rochester couple who built their fortune from a coal miner's and a factory worker's work ethic has given $50 million to build a cancer research centre for their home region.",
    "host": "Isabella",
-   "start": 108
+   "start": 99
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 160
+   "start": 144
   }
  ]
 }
