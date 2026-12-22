@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T05:52:00-06:00",
- "updated_label": "Tuesday, December 22, 2026 \u2014 the 5 AM hour (Central)",
- "duration_label": "3 minutes 34 seconds",
+ "updated": "2026-12-22T06:52:00-06:00",
+ "updated_label": "Tuesday, December 22, 2026 \u2014 the 6 AM hour (Central)",
+ "duration_label": "3 minutes 23 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Delaware is fixing storm-broken roofs, furnaces and pipes for the families least able to pay, with approvals promised in under five days.",
+   "title": "A $1.56 million federal grant is keeping Idaho's rural nutrition teachers on the road for another year, and widening their work to cancer screening and heart health.",
    "host": "Trevor",
-   "start": 63
+   "start": 64
   },
   {
-   "title": "Charlotte has put $2.15 million behind fourteen neighbourhood organisations, paying for two full years of the unglamorous operating work that holds a community together.",
+   "title": "South St. Petersburg has $500,000 of new help arriving as rides to the doctor, free dental care, home repairs and a grocery store its neighbours will own themselves.",
    "host": "Isabella",
-   "start": 113
+   "start": 108
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 162
+   "start": 154
   }
  ]
 }
