@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T06:52:00-06:00",
- "updated_label": "Tuesday, December 22, 2026 \u2014 the 6 AM hour (Central)",
- "duration_label": "3 minutes 23 seconds",
+ "updated": "2026-12-22T07:52:00-06:00",
+ "updated_label": "Tuesday, December 22, 2026 \u2014 the 7 AM hour (Central)",
+ "duration_label": "3 minutes 15 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "A $1.56 million federal grant is keeping Idaho's rural nutrition teachers on the road for another year, and widening their work to cancer screening and heart health.",
+   "title": "Twelve Florida food groups just received $310,000 to keep holiday tables full, and to keep fresh meals reaching families all year long.",
    "host": "Trevor",
-   "start": 64
+   "start": 60
   },
   {
-   "title": "South St. Petersburg has $500,000 of new help arriving as rides to the doctor, free dental care, home repairs and a grocery store its neighbours will own themselves.",
+   "title": "Webb has caught baby planets in Orion flashing like little stars, and three of them may already have moons of their own.",
    "host": "Isabella",
-   "start": 108
+   "start": 104
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 154
+   "start": 146
   }
  ]
 }
