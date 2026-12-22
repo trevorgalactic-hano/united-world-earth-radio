@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T00:52:00-06:00",
- "updated_label": "Tuesday, December 22, 2026 \u2014 the 12 AM hour (Central)",
- "duration_label": "3 minutes 9 seconds",
+ "updated": "2026-12-22T01:52:00-06:00",
+ "updated_label": "Tuesday, December 22, 2026 \u2014 the 1 AM hour (Central)",
+ "duration_label": "3 minutes 16 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "A family that once needed healing at a Pennsylvania rehab hospital just returned the favour with a quarter of a million dollars aimed squarely at the student loans of the people who cared for them.",
+   "title": "A California clinic just opened a gentler door for people whose depression has resisted every other treatment, and local donors are the reason it exists.",
    "host": "Trevor",
-   "start": 60
+   "start": 59
   },
   {
-   "title": "Four suitcase-sized satellites just called the arrival of a solar storm to within half an hour, eight hours early, and that kind of warning protects every power grid and satellite beneath the sky.",
+   "title": "New Mexico just bought a ranch bigger than 37 national parks \u2014 and gave it to everyone. (opinion)",
    "host": "Isabella",
-   "start": 104
+   "start": 105
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 149
+   "start": 152
   }
  ]
 }
