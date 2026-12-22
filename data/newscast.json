@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T23:52:00-06:00",
- "updated_label": "Monday, December 21, 2026 \u2014 the 11 PM hour (Central)",
- "duration_label": "3 minutes 3 seconds",
+ "updated": "2026-12-22T00:52:00-06:00",
+ "updated_label": "Tuesday, December 22, 2026 \u2014 the 12 AM hour (Central)",
+ "duration_label": "3 minutes 9 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "A thousand volunteers spent Monday making sure nearly ten thousand neighbours in Syracuse will open Christmas with full tables and gifts under the tree.",
+   "title": "A family that once needed healing at a Pennsylvania rehab hospital just returned the favour with a quarter of a million dollars aimed squarely at the student loans of the people who cared for them.",
    "host": "Trevor",
-   "start": 55
+   "start": 60
   },
   {
-   "title": "A Rochester couple who built their fortune from a coal miner's and a factory worker's work ethic has given $50 million to build a cancer research centre for their home region.",
+   "title": "Four suitcase-sized satellites just called the arrival of a solar storm to within half an hour, eight hours early, and that kind of warning protects every power grid and satellite beneath the sky.",
    "host": "Isabella",
-   "start": 99
+   "start": 104
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 144
+   "start": 149
   }
  ]
 }
