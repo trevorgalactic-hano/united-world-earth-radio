@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T21:52:00-06:00",
- "updated_label": "Monday, December 21, 2026 \u2014 the 9 PM hour (Central)",
- "duration_label": "3 minutes 36 seconds",
+ "updated": "2026-12-21T22:52:00-06:00",
+ "updated_label": "Monday, December 21, 2026 \u2014 the 10 PM hour (Central)",
+ "duration_label": "3 minutes 16 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "The world's restoration crews have passed the halfway mark of their decade, and a new report gathers eighteen of their proven repairs across sixty-three countries into one shared book of knowledge.",
+   "title": "Nearly seven thousand volunteers just handed more than four thousand parents the finest job of the Christmas season: choosing the gifts that will wait under their own tree.",
    "host": "Trevor",
-   "start": 65
+   "start": 59
   },
   {
-   "title": "Northeast Wisconsin just invested $3.8 million in the root causes of poverty, and the money is patient: three-year grants for twenty-one organisations doing the slow work properly.",
+   "title": "A depression treatment reserved for people other medicines could not help now has its first generic version, and a second maker through the door is how access widens.",
    "host": "Isabella",
-   "start": 120
+   "start": 108
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 174
+   "start": 160
   }
  ]
 }
