@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T03:52:00-06:00",
- "updated_label": "Tuesday, December 22, 2026 \u2014 the 3 AM hour (Central)",
- "duration_label": "3 minutes 39 seconds",
+ "updated": "2026-12-22T04:52:00-06:00",
+ "updated_label": "Tuesday, December 22, 2026 \u2014 the 4 AM hour (Central)",
+ "duration_label": "3 minutes 32 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "More than a million dollars is moving this month to forty Alaska food pantries, from Kotzebue to Ketchikan, so winter tables do not go empty.",
+   "title": "Indiana is putting a licensed counsellor within a video call of 25,000 rural students, so a child in a small town no longer waits months for help.",
    "host": "Trevor",
-   "start": 66
+   "start": 67
   },
   {
-   "title": "The antibiotics had nearly run out for a seventeen-year-old whose lung would not heal, so his doctors predicted the germ's outer coat, assembled a virus treatment the same day, and watched the wound close within twenty-one days. (opinion)",
+   "title": "Salmon swam past the ground where four dams once stood to reclaim 214 miles of river, and thirty thousand endangered coho filled Mendocino streams that once saw only a few thousand. (opinion)",
    "host": "Isabella",
-   "start": 115
+   "start": 118
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 169
+   "start": 167
   }
  ]
 }
