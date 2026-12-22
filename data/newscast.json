@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T17:52:00-06:00",
- "updated_label": "Monday, December 21, 2026 \u2014 the 5 PM hour (Central)",
- "duration_label": "3 minutes 14 seconds",
+ "updated": "2026-12-21T18:52:00-06:00",
+ "updated_label": "Monday, December 21, 2026 \u2014 the 6 PM hour (Central)",
+ "duration_label": "3 minutes 2 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Four million federal dollars are on their way to Northeast Louisiana, so that help for a troubled mind sits closer to home.",
+   "title": "A cure already exists for hepatitis C, and $36 million is now paying five more regions to make sure it actually reaches people.",
    "host": "Trevor",
-   "start": 57
+   "start": 58
   },
   {
-   "title": "New York is training more nurses by letting them practise on patients who can forgive every mistake.",
+   "title": "Manhattan turned $50 million of public money into $102.1 million for the arts \u2014 by asking every museum, theatre and music school that took a grant to go and raise the rest. (opinion)",
    "host": "Isabella",
-   "start": 109
+   "start": 98
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 157
+   "start": 142
   }
  ]
 }
