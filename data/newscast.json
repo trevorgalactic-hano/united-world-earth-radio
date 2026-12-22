@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T14:52:00-06:00",
- "updated_label": "Tuesday, December 22, 2026 \u2014 the 2 PM hour (Central)",
- "duration_label": "3 minutes 45 seconds",
+ "updated": "2026-12-22T15:52:00-06:00",
+ "updated_label": "Tuesday, December 22, 2026 \u2014 the 3 PM hour (Central)",
+ "duration_label": "3 minutes 27 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "After three or more treatments had stopped working, a single infusion of a patient's own re-engineered immune cells answered in ninety-five of every hundred people \u2014 and today that therapy stands approved in America. (opinion)",
+   "title": "Community clinics that must treat anyone who walks in, day or night, just won more than ninety million dollars to do that work better.",
    "host": "Trevor",
-   "start": 75
+   "start": 63
   },
   {
-   "title": "Scientists have built a molecule that coaxes a silenced gene back to work, and it taught them a new rule for designing medicines.",
+   "title": "A cancer treatment designed for one patient at a time just earned a faster road through federal review.",
    "host": "Isabella",
-   "start": 133
+   "start": 112
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 183
+   "start": 170
   }
  ]
 }
