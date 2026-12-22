@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T12:52:00-06:00",
- "updated_label": "Tuesday, December 22, 2026 \u2014 the 12 PM hour (Central)",
- "duration_label": "3 minutes 25 seconds",
+ "updated": "2026-12-22T13:52:00-06:00",
+ "updated_label": "Tuesday, December 22, 2026 \u2014 the 1 PM hour (Central)",
+ "duration_label": "3 minutes 50 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "A $500,000 investment just erased $52.5 million of medical debt for 33,000 Delaware neighbours. (opinion)",
+   "title": "America just opened its first big trial aimed at giving tired young Long COVID patients their school days back.",
    "host": "Trevor",
-   "start": 68
+   "start": 76
   },
   {
-   "title": "A small patch worn on the arm for two weeks may help doctors learn whether blood sugar swings are quietly shaping memory.",
+   "title": "Five more kingfishers are flying free on a Pacific atoll, and a bird missing from the wild since 1988 now counts fourteen wild lives again. (opinion)",
    "host": "Isabella",
-   "start": 115
+   "start": 133
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 163
+   "start": 184
   }
  ]
 }
