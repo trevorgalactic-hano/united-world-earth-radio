@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T02:52:00-06:00",
- "updated_label": "Tuesday, December 22, 2026 \u2014 the 2 AM hour (Central)",
- "duration_label": "3 minutes 20 seconds",
+ "updated": "2026-12-22T03:52:00-06:00",
+ "updated_label": "Tuesday, December 22, 2026 \u2014 the 3 AM hour (Central)",
+ "duration_label": "3 minutes 39 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "In the Quad Cities, $1.15 million is going to the quiet work that keeps mothers, children, and neighbours healthy before a crisis ever starts.",
+   "title": "More than a million dollars is moving this month to forty Alaska food pantries, from Kotzebue to Ketchikan, so winter tables do not go empty.",
    "host": "Trevor",
-   "start": 61
+   "start": 66
   },
   {
-   "title": "In Ecuador, a rainforest left to regrow is quietly reassembling itself, species by species, on land that once was farmed.",
+   "title": "The antibiotics had nearly run out for a seventeen-year-old whose lung would not heal, so his doctors predicted the germ's outer coat, assembled a virus treatment the same day, and watched the wound close within twenty-one days. (opinion)",
    "host": "Isabella",
-   "start": 107
+   "start": 115
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 154
+   "start": 169
   }
  ]
 }
