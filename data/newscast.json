@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T20:52:00-06:00",
- "updated_label": "Monday, December 21, 2026 \u2014 the 8 PM hour (Central)",
- "duration_label": "4 minutes 14 seconds",
+ "updated": "2026-12-21T21:52:00-06:00",
+ "updated_label": "Monday, December 21, 2026 \u2014 the 9 PM hour (Central)",
+ "duration_label": "3 minutes 36 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,27 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "A $72 million federal investment will carry San Francisco research out of the laboratory and into thirty-seven neighbourhood clinics serving more than 600,000 Californians.",
+   "title": "The world's restoration crews have passed the halfway mark of their decade, and a new report gathers eighteen of their proven repairs across sixty-three countries into one shared book of knowledge.",
    "host": "Trevor",
-   "start": 68
+   "start": 65
   },
   {
-   "title": "More than $16 million in new Pacific Northwest grants is backing cancer science and homes where neighbours with disabilities truly belong.",
+   "title": "Northeast Wisconsin just invested $3.8 million in the root causes of poverty, and the money is patient: three-year grants for twenty-one organisations doing the slow work properly.",
    "host": "Isabella",
-   "start": 113
-  },
-  {
-   "title": "Tonight I am seeing fourteen volunteers feed one hundred sixteen Oklahoma City families, more than seventy neighbours turn a Norwalk school library into Santa's workshop, a beaver mother and her three kits come home to a Yorkshire wetland, and satellites weigh the great northern forest at seventy-three billion tons. (opinion)",
-   "host": "Trevor",
-   "start": 160
+   "start": 120
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 209
+   "start": 174
   }
  ]
 }
