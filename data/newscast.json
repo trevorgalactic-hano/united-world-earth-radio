@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-23T00:52:00-06:00",
- "updated_label": "Wednesday, December 23, 2026 — the 12 AM hour (Central)",
- "duration_label": "3 minutes 27 seconds",
+ "updated": "2026-12-23T01:52:00-06:00",
+ "updated_label": "Wednesday, December 23, 2026 \u2014 the 1 AM hour (Central)",
+ "duration_label": "3 minutes 13 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome — the hour's headlines",
+   "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
    "start": 21
   },
   {
-   "title": "After roughly a century without a new health care building, southeast Greensboro is getting one, with homes for older adults rising beside it.",
+   "title": "In eastern Montana, a governor's salary is buying new shoes, beds and backpacks for children entering foster care. (opinion)",
    "host": "Trevor",
-   "start": 60
+   "start": 61
   },
   {
-   "title": "In the Galapagos Islands, two hundred forty-nine students spent 2026 learning to guard their own home, one native seedling at a time.",
+   "title": "South Dakota just put $50 million behind the students who will staff its hospitals and clinics. (opinion)",
    "host": "Isabella",
-   "start": 110
+   "start": 106
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 161
+   "start": 151
   }
  ]
 }
