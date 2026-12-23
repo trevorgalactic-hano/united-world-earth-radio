@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-23T10:52:00-06:00",
- "updated_label": "Wednesday, December 23, 2026 — the 10 AM hour (Central)",
- "duration_label": "3 minutes 12 seconds",
+ "updated": "2026-12-23T11:52:00-06:00",
+ "updated_label": "Wednesday, December 23, 2026 \u2014 the 11 AM hour (Central)",
+ "duration_label": "3 minutes 11 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome — the hour's headlines",
+   "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
    "start": 21
   },
   {
-   "title": "Mozambique has handed its coastal families the legal keys to their own fishing grounds, and women are leading the guard.",
+   "title": "South Australia's wind and sun produced far more power than the state needed this morning, a record worth studying.",
    "host": "Trevor",
-   "start": 56
+   "start": 58
   },
   {
-   "title": "A robot fingertip at Michigan now reads its own touch in wavy striped patterns, gentle enough for a strawberry and firm enough for a filling glass.",
+   "title": "Two tigers are wild in Kazakhstan again after more than seventy years, and a whole delta was healed first to welcome them home. (opinion)",
    "host": "Isabella",
-   "start": 104
+   "start": 102
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
