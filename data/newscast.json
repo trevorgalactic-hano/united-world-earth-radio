@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T18:52:00-06:00",
- "updated_label": "Tuesday, December 22, 2026 \u2014 the 6 PM hour (Central)",
- "duration_label": "3 minutes 21 seconds",
+ "updated": "2026-12-22T19:52:00-06:00",
+ "updated_label": "Tuesday, December 22, 2026 \u2014 the 7 PM hour (Central)",
+ "duration_label": "3 minutes 15 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Delaware has put $1.23 million behind twenty-eight housing projects, so more families can keep a home or find one again.",
+   "title": "A $3.8 million federal grant will bring asthma care by video into rural Arkansas homes, so three hundred children can breathe easier without hours on the road.",
    "host": "Trevor",
    "start": 63
   },
   {
-   "title": "One million free books have now passed through Brooklyn children's hands \u2014 because a teacher believed a home library should never depend on what a family can pay. (opinion)",
+   "title": "In Fayetteville, a shelter door, a violence-survivor programme, and a rent payment that arrives in time will all be funded for 2027.",
    "host": "Isabella",
-   "start": 111
+   "start": 110
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 158
+   "start": 155
   }
  ]
 }
