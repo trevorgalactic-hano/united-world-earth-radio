@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T14:52:00-06:00",
- "updated_label": "Wednesday, December 23, 2026 — the 2 PM hour (Central)",
- "duration_label": "3 minutes 12 seconds",
+ "updated": "2026-12-23T15:52:00-06:00",
+ "updated_label": "Wednesday, December 23, 2026 — the 3 PM hour (Central)",
+ "duration_label": "3 minutes 6 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Ten people with Huntington's disease received a medicine through a vein, their own livers built the treatment, and within three weeks some of them were moving better.",
+   "title": "One careful gene edit may help lab-grown heart cells heal without being rejected.",
    "host": "Trevor",
-   "start": 60
+   "start": 55
   },
   {
-   "title": "On 642 Kenyan farms, companion plants more than doubled the maize harvest across twelve years.",
+   "title": "One hundred Nevada schools have been honoured for building support around every child before trouble starts.",
    "host": "Isabella",
-   "start": 111
+   "start": 103
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 160
+   "start": 151
   }
  ]
 }
