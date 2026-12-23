@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T13:52:00-06:00",
- "updated_label": "Wednesday, December 23, 2026 — the 1 PM hour (Central)",
- "duration_label": "2 minutes 44 seconds",
+ "updated": "2026-12-23T14:52:00-06:00",
+ "updated_label": "Wednesday, December 23, 2026 — the 2 PM hour (Central)",
+ "duration_label": "3 minutes 12 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "A harmless mite on the skin may hold a signal that helps cancer medicine work.",
+   "title": "Ten people with Huntington's disease received a medicine through a vein, their own livers built the treatment, and within three weeks some of them were moving better.",
    "host": "Trevor",
-   "start": 52
+   "start": 60
   },
   {
-   "title": "Fairfax County is putting federal dollars to work repairing affordable homes, including homes for veterans.",
+   "title": "On 642 Kenyan farms, companion plants more than doubled the maize harvest across twelve years.",
    "host": "Isabella",
-   "start": 92
+   "start": 111
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 131
+   "start": 160
   }
  ]
 }
