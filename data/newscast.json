@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T19:52:00-06:00",
- "updated_label": "Tuesday, December 22, 2026 \u2014 the 7 PM hour (Central)",
- "duration_label": "3 minutes 15 seconds",
+ "updated": "2026-12-22T20:52:00-06:00",
+ "updated_label": "Tuesday, December 22, 2026 \u2014 the 8 PM hour (Central)",
+ "duration_label": "4 minutes 12 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,24 @@
    "start": 21
   },
   {
-   "title": "A $3.8 million federal grant will bring asthma care by video into rural Arkansas homes, so three hundred children can breathe easier without hours on the road.",
+   "title": "Tonight I am seeing every Christmas Day visit filled in Virginia, a thousand shelters finished in Cameroon, an airport full of gifts in Manchester, and a rescued gorilla raising her baby in the wild. (opinion)",
    "host": "Trevor",
-   "start": 63
+   "start": 69
   },
   {
-   "title": "In Fayetteville, a shelter door, a violence-survivor programme, and a rent payment that arrives in time will all be funded for 2027.",
+   "title": "Every one of Wyoming's 400 children in foster care will open brand-new books this Christmas, because one county refused to leave a single child off the list.",
    "host": "Isabella",
-   "start": 110
+   "start": 114
+  },
+  {
+   "title": "Providence first responders are getting two new boats, paid for by a million-dollar federal investment in the safety of their port.",
+   "host": "Trevor",
+   "start": 159
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 155
+   "start": 210
   }
  ]
 }
