@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T11:52:00-06:00",
- "updated_label": "Wednesday, December 23, 2026 \u2014 the 11 AM hour (Central)",
- "duration_label": "3 minutes 11 seconds",
+ "updated": "2026-12-23T12:52:00-06:00",
+ "updated_label": "Wednesday, December 23, 2026 \u2014 the 12 PM hour (Central)",
+ "duration_label": "3 minutes 13 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "South Australia's wind and sun produced far more power than the state needed this morning, a record worth studying.",
+   "title": "Four nations have kept measles and rubella beaten for another year, and two more are close behind.",
    "host": "Trevor",
-   "start": 58
+   "start": 57
   },
   {
-   "title": "Two tigers are wild in Kazakhstan again after more than seventy years, and a whole delta was healed first to welcome them home. (opinion)",
+   "title": "Scientists found the missing nourishment in bee food, and colonies raised far more young.",
    "host": "Isabella",
-   "start": 102
+   "start": 108
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 150
+   "start": 152
   }
  ]
 }
