@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T15:52:00-06:00",
- "updated_label": "Wednesday, December 23, 2026 — the 3 PM hour (Central)",
- "duration_label": "3 minutes 6 seconds",
+ "updated": "2026-12-23T16:52:00-06:00",
+ "updated_label": "Wednesday, December 23, 2026 — the 4 PM hour (Central)",
+ "duration_label": "3 minutes 8 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "One careful gene edit may help lab-grown heart cells heal without being rejected.",
+   "title": "Scientists have found a way to turn a pancreatic cancer cell's escape route into a doorway for medicine.",
    "host": "Trevor",
-   "start": 55
+   "start": 56
   },
   {
-   "title": "One hundred Nevada schools have been honoured for building support around every child before trouble starts.",
+   "title": "A satellite the size of a shoebox just felt dust on its way out of the solar system, pushed by sunlight itself.",
    "host": "Isabella",
-   "start": 103
+   "start": 106
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 151
+   "start": 153
   }
  ]
 }
