@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-22T22:52:00-06:00",
- "updated_label": "Tuesday, December 22, 2026 \u2014 the 10 PM hour (Central)",
- "duration_label": "3 minutes 38 seconds",
+ "updated": "2026-12-22T23:52:00-06:00",
+ "updated_label": "Tuesday, December 22, 2026 — the 11 PM hour (Central)",
+ "duration_label": "3 minutes 37 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome \u2014 the hour's headlines",
+   "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
    "start": 22
   },
   {
-   "title": "North Carolina is putting more than $5.6 million into its creeks and rivers, so the water families drink, fish, and play in stays cleaner after the next hard rain.",
+   "title": "New York is putting nearly $24 million into twenty-one buildings, from affordable homes to a two-hundred-year-old church, so they use less energy and serve their towns better.",
    "host": "Trevor",
-   "start": 66
+   "start": 63
   },
   {
-   "title": "NASA's Roman telescope has learned to dim a star ten million times over, and the faint planets hiding in that glare are one step closer to being seen directly.",
+   "title": "Every patient who could be measured in a new trial regained a nutrient their feeding tubes had been missing, and their livers showed early signs of relief.",
    "host": "Isabella",
-   "start": 116
+   "start": 114
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 169
+   "start": 167
   }
  ]
 }
