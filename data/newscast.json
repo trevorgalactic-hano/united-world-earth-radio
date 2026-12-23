@@ -1,39 +1,34 @@
 {
- "updated": "2026-12-22T20:52:00-06:00",
- "updated_label": "Tuesday, December 22, 2026 \u2014 the 8 PM hour (Central)",
- "duration_label": "4 minutes 12 seconds",
+ "updated": "2026-12-22T21:52:00-06:00",
+ "updated_label": "Tuesday, December 22, 2026 — the 9 PM hour (Central)",
+ "duration_label": "3 minutes 12 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome \u2014 the hour's headlines",
+   "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Tonight I am seeing every Christmas Day visit filled in Virginia, a thousand shelters finished in Cameroon, an airport full of gifts in Manchester, and a rescued gorilla raising her baby in the wild. (opinion)",
+   "title": "New York City closes 2026 with overdose deaths down by more than half, lead in children's blood at a record low, and a city government determined to keep both numbers falling.",
    "host": "Trevor",
-   "start": 69
+   "start": 56
   },
   {
-   "title": "Every one of Wyoming's 400 children in foster care will open brand-new books this Christmas, because one county refused to leave a single child off the list.",
+   "title": "Maryland has now planted more than two million native trees on its way to five million, and every one of them is working for cleaner water and cooler streets.",
    "host": "Isabella",
-   "start": 114
-  },
-  {
-   "title": "Providence first responders are getting two new boats, paid for by a million-dollar federal investment in the safety of their port.",
-   "host": "Trevor",
-   "start": 159
+   "start": 101
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 210
+   "start": 152
   }
  ]
 }
