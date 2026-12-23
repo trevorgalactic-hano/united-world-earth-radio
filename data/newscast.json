@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T23:52:00-06:00",
- "updated_label": "Tuesday, December 22, 2026 — the 11 PM hour (Central)",
- "duration_label": "3 minutes 37 seconds",
+ "updated": "2026-12-23T00:52:00-06:00",
+ "updated_label": "Wednesday, December 23, 2026 — the 12 AM hour (Central)",
+ "duration_label": "3 minutes 27 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "New York is putting nearly $24 million into twenty-one buildings, from affordable homes to a two-hundred-year-old church, so they use less energy and serve their towns better.",
+   "title": "After roughly a century without a new health care building, southeast Greensboro is getting one, with homes for older adults rising beside it.",
    "host": "Trevor",
-   "start": 63
+   "start": 60
   },
   {
-   "title": "Every patient who could be measured in a new trial regained a nutrient their feeding tubes had been missing, and their livers showed early signs of relief.",
+   "title": "In the Galapagos Islands, two hundred forty-nine students spent 2026 learning to guard their own home, one native seedling at a time.",
    "host": "Isabella",
-   "start": 114
+   "start": 110
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 167
+   "start": 161
   }
  ]
 }
