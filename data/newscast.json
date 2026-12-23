@@ -1,34 +1,39 @@
 {
- "updated": "2026-12-23T07:52:00-06:00",
- "updated_label": "Wednesday, December 23, 2026 \u2014 the 7 AM hour (Central)",
- "duration_label": "3 minutes 16 seconds",
+ "updated": "2026-12-23T08:52:00-06:00",
+ "updated_label": "Wednesday, December 23, 2026 — the 8 AM hour (Central)",
+ "duration_label": "4 minutes 2 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome \u2014 the hour's headlines",
+   "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "The Amazon breathed easier, blue whales kept returning, and clean energy powered more American homes than ever, in a year the planet's healers can honestly call progress.",
+   "title": "Children born unable to hear are hearing soft speech with their own ears, and medicine has named the work among the year's finest advances.",
    "host": "Trevor",
-   "start": 58
+   "start": 63
   },
   {
-   "title": "Eight Virginia families moved closer to owning homes this week, and the builders who will raise those walls were remembered too.",
+   "title": "This morning I am seeing three thousand Scranton families fed, five thousand gifts wrapped for sick children in California, seventy years of Christmas flights over rural Alaska, and eighteen hundred acres of South Carolina habitat restored for birds.",
    "host": "Isabella",
-   "start": 105
+   "start": 110
+  },
+  {
+   "title": "Five Florida deputies searched the dark brush, found a missing young person, and carried him out on their own shoulders.",
+   "host": "Trevor",
+   "start": 160
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 148
+   "start": 201
   }
  ]
 }
