@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T02:52:00-06:00",
- "updated_label": "Wednesday, December 23, 2026 — the 2 AM hour (Central)",
- "duration_label": "3 minutes 25 seconds",
+ "updated": "2026-12-23T03:52:00-06:00",
+ "updated_label": "Wednesday, December 23, 2026 — the 3 AM hour (Central)",
+ "duration_label": "3 minutes 19 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "Forty-seven Alabama towns, one shared toolbox: $18.4 million for water, streets, parks and fire trucks. (opinion)",
+   "title": "Thirty-two Nebraska towns just won the money to fix their streets, water and main streets. (opinion)",
    "host": "Trevor",
-   "start": 64
+   "start": 67
   },
   {
-   "title": "A targeted medicine beat the only approved therapy for multifocal motor neuropathy on grip strength and daily function. (opinion)",
+   "title": "The basket was wide open and the game was tied — and the eight-year-old holding the ball gave it back to the boy who could not see. (opinion)",
    "host": "Isabella",
-   "start": 110
+   "start": 111
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 158
+   "start": 151
   }
  ]
 }
