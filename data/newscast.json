@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T06:52:00-06:00",
- "updated_label": "Wednesday, December 23, 2026 \u2014 the 6 AM hour (Central)",
- "duration_label": "3 minutes 5 seconds",
+ "updated": "2026-12-23T07:52:00-06:00",
+ "updated_label": "Wednesday, December 23, 2026 \u2014 the 7 AM hour (Central)",
+ "duration_label": "3 minutes 16 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Adults facing serious pain after surgery just gained a new non-opioid option, and in trials more of them needed no opioid rescue medicine at all.",
+   "title": "The Amazon breathed easier, blue whales kept returning, and clean energy powered more American homes than ever, in a year the planet's healers can honestly call progress.",
    "host": "Trevor",
-   "start": 61
+   "start": 58
   },
   {
-   "title": "More babies are surviving, fewer children are missing vaccines, and millions more are in classrooms, as the world's ledger for its youngest citizens closes 2026 in better shape than it began.",
+   "title": "Eight Virginia families moved closer to owning homes this week, and the builders who will raise those walls were remembered too.",
    "host": "Isabella",
-   "start": 103
+   "start": 105
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 143
+   "start": 148
   }
  ]
 }
