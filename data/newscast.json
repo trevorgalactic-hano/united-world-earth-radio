@@ -1,34 +1,44 @@
 {
- "updated": "2026-12-23T22:52:00-06:00",
- "updated_label": "Wednesday, December 23, 2026 — the 10 PM hour (Central)",
- "duration_label": "3 minutes 3 seconds",
+ "updated": "2026-12-24T07:52:00-06:00",
+ "updated_label": "Thursday, December 24, 2026 \u2014 the 7 AM hour (Central)",
+ "duration_label": "4 minutes 52 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome — the hour's headlines",
+   "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "When the rain failed, insurance arrived for 116,000 farming neighbours before hunger could.",
+   "title": "Cambodia returned sixty young Siamese crocodiles to a protected mountain river.",
    "host": "Trevor",
-   "start": 58
+   "start": 69
   },
   {
-   "title": "Twenty years after Brazil protected its Atlantic Forest by law, the clearing has fallen to a record low.",
+   "title": "A new non-opioid pain pill helped more surgery patients get through recovery without opioid rescue medicine.",
    "host": "Isabella",
-   "start": 101
+   "start": 113
+  },
+  {
+   "title": "After three failed treatments, two doses cleared one woman's brain lymphoma, and the answer lasted.",
+   "host": "Trevor",
+   "start": 158
+  },
+  {
+   "title": "A man who came home with almost nothing gave his whole neighborhood a free Christmas.",
+   "host": "Isabella",
+   "start": 205
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 142
+   "start": 246
   }
  ]
 }
