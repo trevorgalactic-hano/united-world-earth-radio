@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T21:52:00-06:00",
- "updated_label": "Wednesday, December 23, 2026 — the 9 PM hour (Central)",
- "duration_label": "3 minutes 58 seconds",
+ "updated": "2026-12-23T22:52:00-06:00",
+ "updated_label": "Wednesday, December 23, 2026 — the 10 PM hour (Central)",
+ "duration_label": "3 minutes 3 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,27 +13,22 @@
   {
    "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "In Sudan, two repaired machines have brought cancer treatment home to as many as ten thousand patients a year.",
+   "title": "When the rain failed, insurance arrived for 116,000 farming neighbours before hunger could.",
    "host": "Trevor",
-   "start": 61
+   "start": 58
   },
   {
-   "title": "A forgotten antibiotic from the 1950s may hold a brand-new way to stop dangerous bacteria.",
+   "title": "Twenty years after Brazil protected its Atlantic Forest by law, the clearing has fallen to a record low.",
    "host": "Isabella",
-   "start": 104
-  },
-  {
-   "title": "What Isabella Is Seeing, Evening Edition — care made practical (opinion column)",
-   "host": "Trevor",
-   "start": 153
+   "start": 101
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 201
+   "start": 142
   }
  ]
 }
