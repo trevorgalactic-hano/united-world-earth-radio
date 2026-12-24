@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T07:52:00-06:00",
- "updated_label": "Thursday, December 24, 2026 \u2014 the 7 AM hour (Central)",
- "duration_label": "4 minutes 52 seconds",
+ "updated": "2026-12-24T08:52:00-06:00",
+ "updated_label": "Thursday, December 24, 2026 \u2014 the 8 AM hour (Central)",
+ "duration_label": "4 minutes 10 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,29 +16,24 @@
    "start": 22
   },
   {
-   "title": "Cambodia returned sixty young Siamese crocodiles to a protected mountain river.",
+   "title": "This Christmas Eve morning I am seeing five hundred fifty-one Durham volunteers serve a rainy street full of neighbours, a Georgia linebacker take two hundred hometown children shopping, and more than four hundred firefly counters light up the map of a continent. (opinion)",
    "host": "Trevor",
    "start": 69
   },
   {
-   "title": "A new non-opioid pain pill helped more surgery patients get through recovery without opioid rescue medicine.",
+   "title": "Fifty million people in Africa now have electric light who did not have it before, and the work is speeding up.",
    "host": "Isabella",
-   "start": 113
+   "start": 116
   },
   {
-   "title": "After three failed treatments, two doses cleared one woman's brain lymphoma, and the answer lasted.",
+   "title": "Three countries in Asia have beaten diseases that blind, kill, and sicken children, and the world health record now says so.",
    "host": "Trevor",
-   "start": 158
-  },
-  {
-   "title": "A man who came home with almost nothing gave his whole neighborhood a free Christmas.",
-   "host": "Isabella",
-   "start": 205
+   "start": 161
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 246
+   "start": 206
   }
  ]
 }
