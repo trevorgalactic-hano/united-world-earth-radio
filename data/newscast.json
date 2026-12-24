@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T14:52:00-06:00",
- "updated_label": "Thursday, December 24, 2026 \u2014 the 2 PM hour (Central)",
- "duration_label": "4 minutes 12 seconds",
+ "updated": "2026-12-24T15:52:00-06:00",
+ "updated_label": "Thursday, December 24, 2026 \u2014 the 3 PM hour (Central)",
+ "duration_label": "3 minutes 28 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "A kidney medicine that held patients' kidney function almost steady for two years has won a priority review on the road to full approval.",
+   "title": "A short course of an immune-resetting medicine has left some lupus and arthritis patients in remission for months, free of the immune-suppressing drugs they once depended on.",
    "host": "Trevor",
-   "start": 63
+   "start": 60
   },
   {
-   "title": "For people whose lung cancer is driven by one rare gene fusion, a once-a-day capsule developed in China shrank tumours in more than four of every five patients \u2014 and today it stands approved in that country. (opinion)",
+   "title": "Four fourth graders just won a national podcast contest by asking their hardest questions out loud \u2014 about reading, family, history, and a playground phrase nobody could stop saying. (opinion)",
    "host": "Isabella",
-   "start": 126
+   "start": 114
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 202
+   "start": 164
   }
  ]
 }
