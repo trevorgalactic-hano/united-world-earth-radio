@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T10:52:00-06:00",
- "updated_label": "Thursday, December 24, 2026 \u2014 the 10 AM hour (Central)",
- "duration_label": "3 minutes 12 seconds",
+ "updated": "2026-12-24T11:52:00-06:00",
+ "updated_label": "Thursday, December 24, 2026 \u2014 the 11 AM hour (Central)",
+ "duration_label": "3 minutes 25 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "A volunteer-run thrift store in San Jose has turned secondhand treasures into a record $1.1 million for children in hospital care.",
+   "title": "Children born with a rare metabolic illness that sends them into crisis again and again may finally have a treatment aimed at the cause itself.",
    "host": "Trevor",
-   "start": 60
+   "start": 63
   },
   {
-   "title": "A proud man does not fail when he accepts a neighbor's basket; he honors the giver, holds his head up, and settles the debt forward in a stronger season. (opinion)",
+   "title": "Adults facing a rare and dangerous blood-clotting emergency can now reach remission on medicine alone, without first undergoing plasma exchange.",
    "host": "Isabella",
-   "start": 104
+   "start": 110
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 151
+   "start": 159
   }
  ]
 }
