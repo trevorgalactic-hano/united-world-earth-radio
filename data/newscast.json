@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T08:52:00-06:00",
- "updated_label": "Thursday, December 24, 2026 \u2014 the 8 AM hour (Central)",
- "duration_label": "4 minutes 10 seconds",
+ "updated": "2026-12-24T09:52:00-06:00",
+ "updated_label": "Thursday, December 24, 2026 \u2014 the 9 AM hour (Central)",
+ "duration_label": "4 minutes 55 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,27 +13,27 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
+  },
+  {
+   "title": "America is keeping tens of thousands more of its people alive through the overdose crisis, and the national count has fallen to its lowest point in a decade.",
+   "host": "Trevor",
+   "start": 61
   },
   {
    "title": "This Christmas Eve morning I am seeing five hundred fifty-one Durham volunteers serve a rainy street full of neighbours, a Georgia linebacker take two hundred hometown children shopping, and more than four hundred firefly counters light up the map of a continent. (opinion)",
-   "host": "Trevor",
-   "start": 69
+   "host": "Isabella",
+   "start": 135
   },
   {
    "title": "Fifty million people in Africa now have electric light who did not have it before, and the work is speeding up.",
-   "host": "Isabella",
-   "start": 116
-  },
-  {
-   "title": "Three countries in Asia have beaten diseases that blind, kill, and sicken children, and the world health record now says so.",
    "host": "Trevor",
-   "start": 161
+   "start": 195
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 206
+   "start": 249
   }
  ]
 }
