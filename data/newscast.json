@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T16:52:00-06:00",
- "updated_label": "Thursday, December 24, 2026 — the 4 PM hour (Central)",
- "duration_label": "3 minutes 19 seconds",
+ "updated": "2026-12-24T17:52:00-06:00",
+ "updated_label": "Thursday, December 24, 2026 — the 5 PM hour (Central)",
+ "duration_label": "3 minutes 14 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "More than a thousand Christmas dinners travelled Kansas City today, cooked in part by men in a prison kitchen programme and carried to seniors who could not come out.",
+   "title": "In San Antonio, seven thousand volunteers spent this Christmas season making sure more than sixteen thousand children woke up to a gift with their name on it.",
    "host": "Trevor",
-   "start": 59
+   "start": 62
   },
   {
-   "title": "The paramedics who answer emergency calls all year have closed their twenty-fourth Christmas drive with more than seven thousand toys for local children.",
+   "title": "A San Francisco dining room that calls itself the city's family table is serving a record thirty-eight hundred free Christmas meals this year.",
    "host": "Isabella",
-   "start": 101
+   "start": 107
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 152
+   "start": 150
   }
  ]
 }
