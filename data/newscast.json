@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T17:52:00-06:00",
- "updated_label": "Wednesday, December 23, 2026 — the 5 PM hour (Central)",
- "duration_label": "3 minutes 8 seconds",
+ "updated": "2026-12-23T18:52:00-06:00",
+ "updated_label": "Wednesday, December 23, 2026 — the 6 PM hour (Central)",
+ "duration_label": "2 minutes 57 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "Seven and a half million Indian households now draw power from their own rooftops.",
+   "title": "In Kenya, young men proved their courage by jumping, running, and letting the lions live.",
    "host": "Trevor",
-   "start": 56
+   "start": 55
   },
   {
-   "title": "In Alexandria, deputies made sure 179 children would open gifts bearing a parent's name.",
+   "title": "Two cities waited generations for a championship, and this year the honour went not to one hero but to two whole teams.",
    "host": "Isabella",
-   "start": 106
+   "start": 99
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 152
+   "start": 142
   }
  ]
 }
