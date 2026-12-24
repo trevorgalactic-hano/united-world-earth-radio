@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T09:52:00-06:00",
- "updated_label": "Thursday, December 24, 2026 \u2014 the 9 AM hour (Central)",
- "duration_label": "4 minutes 55 seconds",
+ "updated": "2026-12-24T10:52:00-06:00",
+ "updated_label": "Thursday, December 24, 2026 \u2014 the 10 AM hour (Central)",
+ "duration_label": "3 minutes 12 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,19 @@
    "start": 21
   },
   {
-   "title": "America is keeping tens of thousands more of its people alive through the overdose crisis, and the national count has fallen to its lowest point in a decade.",
+   "title": "A volunteer-run thrift store in San Jose has turned secondhand treasures into a record $1.1 million for children in hospital care.",
    "host": "Trevor",
-   "start": 61
+   "start": 60
   },
   {
-   "title": "This Christmas Eve morning I am seeing five hundred fifty-one Durham volunteers serve a rainy street full of neighbours, a Georgia linebacker take two hundred hometown children shopping, and more than four hundred firefly counters light up the map of a continent. (opinion)",
+   "title": "A proud man does not fail when he accepts a neighbor's basket; he honors the giver, holds his head up, and settles the debt forward in a stronger season. (opinion)",
    "host": "Isabella",
-   "start": 135
-  },
-  {
-   "title": "Fifty million people in Africa now have electric light who did not have it before, and the work is speeding up.",
-   "host": "Trevor",
-   "start": 195
+   "start": 104
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 249
+   "start": 151
   }
  ]
 }
