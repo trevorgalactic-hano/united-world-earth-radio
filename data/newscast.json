@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T20:52:00-06:00",
- "updated_label": "Wednesday, December 23, 2026 — the 8 PM hour (Central)",
- "duration_label": "3 minutes 5 seconds",
+ "updated": "2026-12-23T21:52:00-06:00",
+ "updated_label": "Wednesday, December 23, 2026 — the 9 PM hour (Central)",
+ "duration_label": "3 minutes 58 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,24 @@
    "start": 21
   },
   {
-   "title": "London scientists found a hidden switch that narrows lung arteries, and an old medicine may turn it back.",
+   "title": "In Sudan, two repaired machines have brought cancer treatment home to as many as ten thousand patients a year.",
    "host": "Trevor",
-   "start": 53
+   "start": 61
   },
   {
-   "title": "In Yakima, 73 new homes now stand where families can begin again.",
+   "title": "A forgotten antibiotic from the 1950s may hold a brand-new way to stop dangerous bacteria.",
    "host": "Isabella",
    "start": 104
   },
   {
+   "title": "What Isabella Is Seeing, Evening Edition — care made practical (opinion column)",
+   "host": "Trevor",
+   "start": 153
+  },
+  {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 152
+   "start": 201
   }
  ]
 }
