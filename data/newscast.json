@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T13:52:00-06:00",
- "updated_label": "Thursday, December 24, 2026 \u2014 the 1 PM hour (Central)",
- "duration_label": "3 minutes 18 seconds",
+ "updated": "2026-12-24T14:52:00-06:00",
+ "updated_label": "Thursday, December 24, 2026 \u2014 the 2 PM hour (Central)",
+ "duration_label": "4 minutes 12 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "A free phone app taught teenagers skills for pain, stress, and sleep after spine surgery, and in a national trial their recovery at home went measurably better.",
+   "title": "A kidney medicine that held patients' kidney function almost steady for two years has won a priority review on the road to full approval.",
    "host": "Trevor",
-   "start": 61
+   "start": 63
   },
   {
-   "title": "Idaho's trust lands just paid a record $72.4 million to the state's public schools. (opinion)",
+   "title": "For people whose lung cancer is driven by one rare gene fusion, a once-a-day capsule developed in China shrank tumours in more than four of every five patients \u2014 and today it stands approved in that country. (opinion)",
    "host": "Isabella",
-   "start": 108
+   "start": 126
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 153
+   "start": 202
   }
  ]
 }
