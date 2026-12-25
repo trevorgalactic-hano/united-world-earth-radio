@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T16:52:00-06:00",
- "updated_label": "Friday, December 25, 2026 \u2014 the 4 PM hour (Central)",
+ "updated": "2026-12-25T17:52:00-06:00",
+ "updated_label": "Friday, December 25, 2026 \u2014 the 5 PM hour (Central)",
  "duration_label": "3 minutes 24 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "In its seventy-fifth year, Operation Christmas Drop has set its own record: three hundred bundles of food, supplies and gifts parachuted to more than forty thousand people on sixty-three Pacific islands.",
+   "title": "This Christmas, American families, churches and neighbours are packing more than twelve million shoebox gifts for children overseas, and a brand-new Georgia workshop alone will send out over two million of them.",
    "host": "Trevor",
-   "start": 65
+   "start": 64
   },
   {
-   "title": "Final results from the first CRISPR sickle cell trial show every treated patient went at least a full year with no severe pain crisis, and most have stayed free of them for years.",
+   "title": "In Milwaukee on Christmas Day, five hundred volunteers gave up their own holiday dinners so that thousands of neighbours could sit down together to a feast where no one was a stranger.",
    "host": "Isabella",
-   "start": 109
+   "start": 111
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 156
+   "start": 154
   }
  ]
 }
