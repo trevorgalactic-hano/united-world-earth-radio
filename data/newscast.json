@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T07:52:00-06:00",
- "updated_label": "Friday, December 25, 2026 \u2014 the 7 AM hour (Central)",
- "duration_label": "3 minutes 2 seconds",
+ "updated": "2026-12-25T08:52:00-06:00",
+ "updated_label": "Friday, December 25, 2026 \u2014 the 8 AM hour (Central)",
+ "duration_label": "4 minutes 45 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,27 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "In Palm Beach County this Christmas, an eight-year-old girl's wish to thank the firefighters and deputies working the holiday grew until a whole county was stuffing stockings beside her.",
+   "title": "This Christmas morning I am seeing eight hundred Dallas volunteers carry a festive meal to more than four thousand five hundred homebound seniors, Chicago teenagers hand toys and groceries to three hundred fifty families, a rare-disease medicine cut crises by more than half, and one of Scotland's rarest moths enjoy its best year on record. (opinion)",
    "host": "Trevor",
-   "start": 63
+   "start": 74
   },
   {
-   "title": "On Australia's South Coast this Christmas Day, thirty volunteers set a church-hall table for the neighbours most likely to spend the day alone.",
+   "title": "At NASA's Jet Propulsion Laboratory this Christmas week, a team of about 140 engineers is cutting metal on three rocket-powered drones that will hop across the Moon's south pole ahead of the first lunar outpost.",
    "host": "Isabella",
-   "start": 107
+   "start": 136
+  },
+  {
+   "title": "In Nashville this Christmas morning, every person sleeping at the Rescue Mission, in a house that shelters as many as eight hundred people a night, woke to a wrapped gift with their name on the season.",
+   "host": "Trevor",
+   "start": 189
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 145
+   "start": 237
   }
  ]
 }
