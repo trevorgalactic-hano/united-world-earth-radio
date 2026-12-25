@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T10:52:00-06:00",
- "updated_label": "Friday, December 25, 2026 \u2014 the 10 AM hour (Central)",
- "duration_label": "3 minutes 18 seconds",
+ "updated": "2026-12-25T11:52:00-06:00",
+ "updated_label": "Friday, December 25, 2026 \u2014 the 11 AM hour (Central)",
+ "duration_label": "3 minutes 28 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "A tiny sphere with two faces, one built to catch and one built to glow, can read the signs of four grave diseases in a drop of blood within the hour. (opinion)",
+   "title": "In DeKalb County, Tennessee, the people who answer emergency calls spent Christmas Eve delivering nine hundred and eighty dinners to their neighbours' front doors.",
    "host": "Trevor",
-   "start": 61
+   "start": 60
   },
   {
-   "title": "In Hong Kong this Christmas, two children's hospitals turned their wards into places of parades, concerts and surprise guests, so that about three hundred young patients could celebrate inside the walls where they are healing.",
+   "title": "In La Crosse, Wisconsin, nurses brought the Christmas concert to a five-year-old patient whose heart condition kept her out of her first school show.",
    "host": "Isabella",
-   "start": 106
+   "start": 109
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 149
+   "start": 158
   }
  ]
 }
