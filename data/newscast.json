@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T22:52:00-06:00",
- "updated_label": "Thursday, December 24, 2026 \u2014 the 10 PM hour (Central)",
- "duration_label": "3 minutes 20 seconds",
+ "updated": "2026-12-24T23:52:00-06:00",
+ "updated_label": "Thursday, December 24, 2026 \u2014 the 11 PM hour (Central)",
+ "duration_label": "3 minutes 21 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "In rural Kogi East, sunlight now pumps the drinking water, and the long walk to the stream is ending for the women and children who carried it.",
+   "title": "In Lima, Ohio, forty volunteers stood in the snow on Christmas Eve morning and put three thousand warm Christmas meals into the hands of their neighbours.",
    "host": "Trevor",
-   "start": 60
+   "start": 58
   },
   {
-   "title": "On Christmas Eve in Calgary, eighteen hundred volunteers turned city buses into reindeer buses and carried Christmas to more than nine hundred families.",
+   "title": "A half hour of walking changed what a mother's milk carries, filling it with tiny messenger packages tuned to a baby's energy.",
    "host": "Isabella",
-   "start": 110
+   "start": 101
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 158
+   "start": 150
   }
  ]
 }
