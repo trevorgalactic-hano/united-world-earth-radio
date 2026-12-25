@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T14:52:00-06:00",
- "updated_label": "Friday, December 25, 2026 \u2014 the 2 PM hour (Central)",
- "duration_label": "3 minutes 29 seconds",
+ "updated": "2026-12-25T15:52:00-06:00",
+ "updated_label": "Friday, December 25, 2026 \u2014 the 3 PM hour (Central)",
+ "duration_label": "3 minutes 22 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "In Milwaukee this Christmas, a church is carrying gifts from parents behind prison walls to their children, so that no boy or girl wakes up believing they were forgotten.",
+   "title": "In southwest Detroit this Christmas morning, a charity whose founder died last year delivered more gifts than ever, carried door to door by neighbours of six faiths who refused to let his work die with him.",
    "host": "Trevor",
    "start": 59
   },
   {
-   "title": "Some bacteria learned to cut our last-resort antibiotics to pieces before they could work \u2014 and Japan has now approved a shield that keeps two trusted antibiotics standing long enough to finish the job. (opinion)",
+   "title": "At one small Philadelphia school, reading proficiency climbed from fewer than forty children in every hundred to nearly sixty \u2014 because fifty pupils got a tutor several days a week. (opinion)",
    "host": "Isabella",
-   "start": 105
+   "start": 104
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 158
+   "start": 153
   }
  ]
 }
