@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T08:52:00-06:00",
- "updated_label": "Friday, December 25, 2026 \u2014 the 8 AM hour (Central)",
- "duration_label": "4 minutes 45 seconds",
+ "updated": "2026-12-25T09:52:00-06:00",
+ "updated_label": "Friday, December 25, 2026 \u2014 the 9 AM hour (Central)",
+ "duration_label": "3 minutes 33 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,19 @@
    "start": 22
   },
   {
-   "title": "This Christmas morning I am seeing eight hundred Dallas volunteers carry a festive meal to more than four thousand five hundred homebound seniors, Chicago teenagers hand toys and groceries to three hundred fifty families, a rare-disease medicine cut crises by more than half, and one of Scotland's rarest moths enjoy its best year on record. (opinion)",
+   "title": "In North Carolina this Christmas week, the state put more than five million dollars behind twenty-two creeks, shorelines and storm drains, from the high mountains all the way to the sea.",
    "host": "Trevor",
-   "start": 74
+   "start": 66
   },
   {
-   "title": "At NASA's Jet Propulsion Laboratory this Christmas week, a team of about 140 engineers is cutting metal on three rocket-powered drones that will hop across the Moon's south pole ahead of the first lunar outpost.",
+   "title": "In Dallas on Christmas morning, eight hundred volunteers rose before daylight so that more than four thousand five hundred neighbours who cannot leave home would not spend the day unvisited.",
    "host": "Isabella",
-   "start": 136
-  },
-  {
-   "title": "In Nashville this Christmas morning, every person sleeping at the Rescue Mission, in a house that shelters as many as eight hundred people a night, woke to a wrapped gift with their name on the season.",
-   "host": "Trevor",
-   "start": 189
+   "start": 117
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 237
+   "start": 165
   }
  ]
 }
