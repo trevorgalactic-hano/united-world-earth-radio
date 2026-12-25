@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T01:52:00-06:00",
- "updated_label": "Friday, December 25, 2026 \u2014 the 1 AM hour (Central)",
- "duration_label": "3 minutes 3 seconds",
+ "updated": "2026-12-25T02:52:00-06:00",
+ "updated_label": "Friday, December 25, 2026 \u2014 the 2 AM hour (Central)",
+ "duration_label": "3 minutes 1 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,17 +13,17 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "In Hennessey, Oklahoma, the loudest convoy on Main Street this Christmas Eve was not answering an emergency: police cars, fire trucks and a highway patrol were delivering presents, for the twenty-first year running.",
+   "title": "In Regina this week, the people at the top of the chart picked up the ladles themselves: Treaty 4 chiefs and the city's mayor spent Wednesday handing hot turkey meals, winter boots and clothing to unhoused neighbours.",
    "host": "Trevor",
-   "start": 58
+   "start": 59
   },
   {
-   "title": "On the Isle of Man today, an island has organised itself around one sentence: nobody on it will sit down to Christmas lunch alone.",
+   "title": "After five hundred years away, the River Wharfe has its engineers back: a family of beavers has been released in Wharfedale to slow the water, raise wetlands and bring a valley's wildlife home.",
    "host": "Isabella",
-   "start": 101
+   "start": 98
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
