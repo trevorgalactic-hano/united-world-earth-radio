@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T06:52:00-06:00",
- "updated_label": "Friday, December 25, 2026 \u2014 the 6 AM hour (Central)",
- "duration_label": "3 minutes 20 seconds",
+ "updated": "2026-12-25T07:52:00-06:00",
+ "updated_label": "Friday, December 25, 2026 \u2014 the 7 AM hour (Central)",
+ "duration_label": "3 minutes 2 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "In Honolulu this Christmas, about sixty medical students, relatives and volunteers spent the holiday carrying hot lunches and care packages to neighbours who sleep outside.",
+   "title": "In Palm Beach County this Christmas, an eight-year-old girl's wish to thank the firefighters and deputies working the holiday grew until a whole county was stuffing stockings beside her.",
    "host": "Trevor",
-   "start": 62
+   "start": 63
   },
   {
-   "title": "HISTORY LESSON: She was born on Christmas Day, 1821, and she spent her life walking toward other people's worst days: Clara Barton, the Angel of the Battlefield, who founded the American Red Cross at nearly sixty years old. (opinion)",
+   "title": "On Australia's South Coast this Christmas Day, thirty volunteers set a church-hall table for the neighbours most likely to spend the day alone.",
    "host": "Isabella",
-   "start": 112
+   "start": 107
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 161
+   "start": 145
   }
  ]
 }
