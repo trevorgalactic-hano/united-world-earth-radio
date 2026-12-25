@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T15:52:00-06:00",
- "updated_label": "Friday, December 25, 2026 \u2014 the 3 PM hour (Central)",
- "duration_label": "3 minutes 22 seconds",
+ "updated": "2026-12-25T16:52:00-06:00",
+ "updated_label": "Friday, December 25, 2026 \u2014 the 4 PM hour (Central)",
+ "duration_label": "3 minutes 24 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "In southwest Detroit this Christmas morning, a charity whose founder died last year delivered more gifts than ever, carried door to door by neighbours of six faiths who refused to let his work die with him.",
+   "title": "In its seventy-fifth year, Operation Christmas Drop has set its own record: three hundred bundles of food, supplies and gifts parachuted to more than forty thousand people on sixty-three Pacific islands.",
    "host": "Trevor",
-   "start": 59
+   "start": 65
   },
   {
-   "title": "At one small Philadelphia school, reading proficiency climbed from fewer than forty children in every hundred to nearly sixty \u2014 because fifty pupils got a tutor several days a week. (opinion)",
+   "title": "Final results from the first CRISPR sickle cell trial show every treated patient went at least a full year with no severe pain crisis, and most have stayed free of them for years.",
    "host": "Isabella",
-   "start": 104
+   "start": 109
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 153
+   "start": 156
   }
  ]
 }
