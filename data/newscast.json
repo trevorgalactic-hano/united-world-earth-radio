@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-25T05:52:00-06:00",
- "updated_label": "Friday, December 25, 2026 — the 5 AM hour (Central)",
- "duration_label": "3 minutes 27 seconds",
+ "updated": "2026-12-25T06:52:00-06:00",
+ "updated_label": "Friday, December 25, 2026 \u2014 the 6 AM hour (Central)",
+ "duration_label": "3 minutes 20 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome — the hour's headlines",
+   "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
    "start": 21
   },
   {
-   "title": "In Fleetwood, England, a town that decided to meet its children early has watched emergency mental-health visits by under-16s fall by 59 percent, from 430 to 177 in two years.",
+   "title": "In Honolulu this Christmas, about sixty medical students, relatives and volunteers spent the holiday carrying hot lunches and care packages to neighbours who sleep outside.",
    "host": "Trevor",
    "start": 62
   },
   {
-   "title": "In Wake County, North Carolina, Christmas reached the doors that cannot come to the table: volunteers delivered about 1,700 holiday meals to older and homebound neighbours this week.",
+   "title": "HISTORY LESSON: She was born on Christmas Day, 1821, and she spent her life walking toward other people's worst days: Clara Barton, the Angel of the Battlefield, who founded the American Red Cross at nearly sixty years old. (opinion)",
    "host": "Isabella",
-   "start": 122
+   "start": 112
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 170
+   "start": 161
   }
  ]
 }
