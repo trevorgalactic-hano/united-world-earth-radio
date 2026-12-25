@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T23:52:00-06:00",
- "updated_label": "Thursday, December 24, 2026 \u2014 the 11 PM hour (Central)",
- "duration_label": "3 minutes 21 seconds",
+ "updated": "2026-12-25T00:52:00-06:00",
+ "updated_label": "Friday, December 25, 2026 \u2014 the 12 AM hour (Central)",
+ "duration_label": "3 minutes 6 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "In Lima, Ohio, forty volunteers stood in the snow on Christmas Eve morning and put three thousand warm Christmas meals into the hands of their neighbours.",
+   "title": "In Scranton, the founder is gone but his dinner is not: tomorrow, volunteers will welcome up to four thousand neighbours to a free Christmas table, and send every guest home carrying two more dinners.",
    "host": "Trevor",
-   "start": 58
+   "start": 57
   },
   {
-   "title": "A half hour of walking changed what a mother's milk carries, filling it with tiny messenger packages tuned to a baby's energy.",
+   "title": "A printer now lays down robot muscle the way a cook lays down noodles, soft silicone on the outside and a liquid electrode sealed inside, and the finished strands can feel their own bending. (opinion)",
    "host": "Isabella",
-   "start": 101
+   "start": 94
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 150
+   "start": 141
   }
  ]
 }
