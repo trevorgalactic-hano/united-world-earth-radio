@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T03:52:00-06:00",
- "updated_label": "Friday, December 25, 2026 — the 3 AM hour (Central)",
- "duration_label": "3 minutes 10 seconds",
+ "updated": "2026-12-25T04:52:00-06:00",
+ "updated_label": "Friday, December 25, 2026 — the 4 AM hour (Central)",
+ "duration_label": "3 minutes 14 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "In Superior, Wisconsin, a grandmother's old Christmas table grew into a whole town: in two weeks, neighbours built a project that carried trees, dinners and hand-picked gifts to 73 households and 358 people.",
+   "title": "Across Scotland this Christmas, football clubs are doing the season's most important work off the pitch: the Festive Friends programme is passing its 35,000th meal for older people who might otherwise spend the holiday alone.",
    "host": "Trevor",
    "start": 61
   },
   {
-   "title": "In Jefferson County, Tennessee, Christmas dinner went to the people who cannot leave their posts to eat it: one woman's new Christmas on Call is carrying hot meals to officers, firefighters and medics on duty.",
+   "title": "In Rockport, Massachusetts, Christmas morning has arrived the same way for 128 years: this week a record 124 volunteers packed more than 800 baskets for neighbours over 80, and today they are carrying them door to door.",
    "host": "Isabella",
-   "start": 103
+   "start": 105
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 144
+   "start": 151
   }
  ]
 }
