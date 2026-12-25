@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T09:52:00-06:00",
- "updated_label": "Friday, December 25, 2026 \u2014 the 9 AM hour (Central)",
- "duration_label": "3 minutes 33 seconds",
+ "updated": "2026-12-25T10:52:00-06:00",
+ "updated_label": "Friday, December 25, 2026 \u2014 the 10 AM hour (Central)",
+ "duration_label": "3 minutes 18 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "In North Carolina this Christmas week, the state put more than five million dollars behind twenty-two creeks, shorelines and storm drains, from the high mountains all the way to the sea.",
+   "title": "A tiny sphere with two faces, one built to catch and one built to glow, can read the signs of four grave diseases in a drop of blood within the hour. (opinion)",
    "host": "Trevor",
-   "start": 66
+   "start": 61
   },
   {
-   "title": "In Dallas on Christmas morning, eight hundred volunteers rose before daylight so that more than four thousand five hundred neighbours who cannot leave home would not spend the day unvisited.",
+   "title": "In Hong Kong this Christmas, two children's hospitals turned their wards into places of parades, concerts and surprise guests, so that about three hundred young patients could celebrate inside the walls where they are healing.",
    "host": "Isabella",
-   "start": 117
+   "start": 106
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 165
+   "start": 149
   }
  ]
 }
