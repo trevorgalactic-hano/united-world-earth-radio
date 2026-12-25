@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T18:52:00-06:00",
- "updated_label": "Thursday, December 24, 2026 \u2014 the 6 PM hour (Central)",
- "duration_label": "3 minutes 15 seconds",
+ "updated": "2026-12-24T19:52:00-06:00",
+ "updated_label": "Thursday, December 24, 2026 \u2014 the 7 PM hour (Central)",
+ "duration_label": "3 minutes 47 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "A soft cuff around one nerve has learned to hear a full bladder and answer it, in animals whose spinal cords no longer carry that message.",
+   "title": "A cell therapy built inside the patient's own body just won a rare-disease boost for one of medicine's hardest hardening illnesses.",
    "host": "Trevor",
    "start": 64
   },
   {
-   "title": "For the seventy-ninth Christmas in a row, Oklahoma City set a table where nobody needed a reason, a reservation, or a dollar to sit down.",
+   "title": "A family that lost a daughter to fire now spends every Christmas Eve feeding the firefighters and officers who work while Atlanta sleeps.",
    "host": "Isabella",
-   "start": 108
+   "start": 125
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 148
+   "start": 179
   }
  ]
 }
