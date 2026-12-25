@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T20:52:00-06:00",
- "updated_label": "Thursday, December 24, 2026 \u2014 the 8 PM hour (Central)",
- "duration_label": "4 minutes 1 seconds",
+ "updated": "2026-12-24T21:52:00-06:00",
+ "updated_label": "Thursday, December 24, 2026 \u2014 the 9 PM hour (Central)",
+ "duration_label": "3 minutes 6 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,27 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Tonight I am seeing one hundred forty-one Detroit bicycles ready for new riders, twenty Lexington volunteers carry Christmas to a motel door, seven of the rarest ducklings on Earth take their first swim, and an otter come home to a New York river after a hundred years. (opinion)",
-   "host": "Isabella",
-   "start": 63
-  },
-  {
-   "title": "For the thirty-second Christmas in a row, a Berlin singer opened a grand hotel to twenty-five hundred neighbours who have no home of their own, and the city's leaders put on aprons and carried their dinner to the table.",
+   "title": "After waiting one thousand and forty-four days for a donor heart, a seven-year-old Indiana boy is spending this Christmas at home, and his first request on the road was a stop for tacos.",
    "host": "Trevor",
-   "start": 110
+   "start": 58
   },
   {
-   "title": "Sixty Georgia households raised the same giant glowing reindeer this Christmas so that one nine-year-old boy in cancer treatment cannot step outside without seeing how loved he is.",
+   "title": "A Georgia town planned four hundred Christmas Eve plates, and its mayor, its police, and a church full of volunteers served more than eight hundred.",
    "host": "Isabella",
-   "start": 157
+   "start": 102
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 197
+   "start": 146
   }
  ]
 }
