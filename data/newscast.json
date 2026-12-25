@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T00:52:00-06:00",
- "updated_label": "Friday, December 25, 2026 \u2014 the 12 AM hour (Central)",
- "duration_label": "3 minutes 6 seconds",
+ "updated": "2026-12-25T01:52:00-06:00",
+ "updated_label": "Friday, December 25, 2026 \u2014 the 1 AM hour (Central)",
+ "duration_label": "3 minutes 3 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "In Scranton, the founder is gone but his dinner is not: tomorrow, volunteers will welcome up to four thousand neighbours to a free Christmas table, and send every guest home carrying two more dinners.",
+   "title": "In Hennessey, Oklahoma, the loudest convoy on Main Street this Christmas Eve was not answering an emergency: police cars, fire trucks and a highway patrol were delivering presents, for the twenty-first year running.",
    "host": "Trevor",
-   "start": 57
+   "start": 58
   },
   {
-   "title": "A printer now lays down robot muscle the way a cook lays down noodles, soft silicone on the outside and a liquid electrode sealed inside, and the finished strands can feel their own bending. (opinion)",
+   "title": "On the Isle of Man today, an island has organised itself around one sentence: nobody on it will sit down to Christmas lunch alone.",
    "host": "Isabella",
-   "start": 94
+   "start": 101
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 141
+   "start": 139
   }
  ]
 }
