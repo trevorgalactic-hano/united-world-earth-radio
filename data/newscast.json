@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T04:52:00-06:00",
- "updated_label": "Friday, December 25, 2026 — the 4 AM hour (Central)",
- "duration_label": "3 minutes 14 seconds",
+ "updated": "2026-12-25T05:52:00-06:00",
+ "updated_label": "Friday, December 25, 2026 — the 5 AM hour (Central)",
+ "duration_label": "3 minutes 27 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Across Scotland this Christmas, football clubs are doing the season's most important work off the pitch: the Festive Friends programme is passing its 35,000th meal for older people who might otherwise spend the holiday alone.",
+   "title": "In Fleetwood, England, a town that decided to meet its children early has watched emergency mental-health visits by under-16s fall by 59 percent, from 430 to 177 in two years.",
    "host": "Trevor",
-   "start": 61
+   "start": 62
   },
   {
-   "title": "In Rockport, Massachusetts, Christmas morning has arrived the same way for 128 years: this week a record 124 volunteers packed more than 800 baskets for neighbours over 80, and today they are carrying them door to door.",
+   "title": "In Wake County, North Carolina, Christmas reached the doors that cannot come to the table: volunteers delivered about 1,700 holiday meals to older and homebound neighbours this week.",
    "host": "Isabella",
-   "start": 105
+   "start": 122
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 151
+   "start": 170
   }
  ]
 }
