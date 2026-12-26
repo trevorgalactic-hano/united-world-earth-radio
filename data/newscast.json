@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T22:52:00-06:00",
- "updated_label": "Friday, December 25, 2026 \u2014 the 10 PM hour (Central)",
- "duration_label": "3 minutes 30 seconds",
+ "updated": "2026-12-25T23:52:00-06:00",
+ "updated_label": "Friday, December 25, 2026 \u2014 the 11 PM hour (Central)",
+ "duration_label": "3 minutes 9 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "The largest trees on Earth just won a unanimous vote in both chambers of Congress, and the rescue now waiting for a signature was built by two parties, two chambers, and one tribe working from the same map.",
+   "title": "Three men on their way to a recycling job saw smoke over a Kentucky street, ran toward it instead of past it, and carried two small children and their grandmother out of a burning house alive.",
    "host": "Trevor",
-   "start": 60
+   "start": 62
   },
   {
-   "title": "HISTORY LESSON: Tomorrow is Boxing Day, and its name has nothing to do with sport. It comes from the boxes of alms that churches once opened on December 26 to feed the poor. (opinion)",
+   "title": "A Memphis judge kept his word to rule before Christmas, and a man who spent nearly twenty years in prison for a crime prosecutors now say he never committed walked out of jail and into his mother's arms.",
    "host": "Isabella",
-   "start": 114
+   "start": 105
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 166
+   "start": 150
   }
  ]
 }
