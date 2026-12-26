@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T15:52:00-06:00",
- "updated_label": "Saturday, December 26, 2026 \u2014 the 3 PM hour (Central)",
- "duration_label": "3 minutes 36 seconds",
+ "updated": "2026-12-26T16:52:00-06:00",
+ "updated_label": "Saturday, December 26, 2026 \u2014 the 4 PM hour (Central)",
+ "duration_label": "3 minutes 10 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Arizona's third graders gained three points in reading this year \u2014 a small number, told plainly, that points a whole state in the right direction. (opinion)",
+   "title": "A nasal medicine that began with one scientist searching for help for her own mother has won full registration in Cuba for people living with mild or moderate Alzheimer's disease.",
    "host": "Trevor",
-   "start": 60
+   "start": 55
   },
   {
-   "title": "On Christmas morning in Honolulu, the vans rolled out before the celebrations began, carrying hot Hawaiian meals and gifts to more than 600 elders who could not come to the table.",
+   "title": "In Oneida County, the people who run the county spent the holiday season giving back to it, with toys for children, help for neighbours and free films in two grand old theatres.",
    "host": "Isabella",
-   "start": 110
+   "start": 100
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 164
+   "start": 142
   }
  ]
 }
