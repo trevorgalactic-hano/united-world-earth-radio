@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T14:52:00-06:00",
- "updated_label": "Saturday, December 26, 2026 \u2014 the 2 PM hour (Central)",
- "duration_label": "3 minutes 21 seconds",
+ "updated": "2026-12-26T15:52:00-06:00",
+ "updated_label": "Saturday, December 26, 2026 \u2014 the 3 PM hour (Central)",
+ "duration_label": "3 minutes 36 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "A transplant can save a life and then set the gift against the body it saved \u2014 and for the patients steroids could not help, a shield that quiets the scarring cells answered in nearly three of every four. (opinion)",
+   "title": "Arizona's third graders gained three points in reading this year \u2014 a small number, told plainly, that points a whole state in the right direction. (opinion)",
    "host": "Trevor",
-   "start": 56
+   "start": 60
   },
   {
-   "title": "Robot sailboats that ride into hurricanes are giving forecasters the one thing coastal families need most: earlier, surer warning.",
+   "title": "On Christmas morning in Honolulu, the vans rolled out before the celebrations began, carrying hot Hawaiian meals and gifts to more than 600 elders who could not come to the table.",
    "host": "Isabella",
-   "start": 104
+   "start": 110
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 156
+   "start": 164
   }
  ]
 }
