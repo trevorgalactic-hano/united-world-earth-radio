@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T17:52:00-06:00",
- "updated_label": "Friday, December 25, 2026 \u2014 the 5 PM hour (Central)",
- "duration_label": "3 minutes 24 seconds",
+ "updated": "2026-12-25T18:52:00-06:00",
+ "updated_label": "Friday, December 25, 2026 \u2014 the 6 PM hour (Central)",
+ "duration_label": "3 minutes 18 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "This Christmas, American families, churches and neighbours are packing more than twelve million shoebox gifts for children overseas, and a brand-new Georgia workshop alone will send out over two million of them.",
+   "title": "At the University of Pittsburgh on Christmas Day, a residence hall became a warm room for a thousand neighbours, with a hot dinner for every guest and a winter coat fitted to anyone who needed one.",
    "host": "Trevor",
-   "start": 64
+   "start": 62
   },
   {
-   "title": "In Milwaukee on Christmas Day, five hundred volunteers gave up their own holiday dinners so that thousands of neighbours could sit down together to a feast where no one was a stranger.",
+   "title": "In Orange County this Christmas season, a company that sells clean water put forty thousand dollars and a hot holiday dinner behind families whose children are fighting for their health in nearby hospitals.",
    "host": "Isabella",
-   "start": 111
+   "start": 105
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 154
+   "start": 150
   }
  ]
 }
