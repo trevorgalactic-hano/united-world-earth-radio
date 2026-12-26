@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T20:52:00-06:00",
- "updated_label": "Friday, December 25, 2026 \u2014 the 8 PM hour (Central)",
- "duration_label": "4 minutes 13 seconds",
+ "updated": "2026-12-25T21:52:00-06:00",
+ "updated_label": "Friday, December 25, 2026 \u2014 the 9 PM hour (Central)",
+ "duration_label": "3 minutes 23 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,19 @@
    "start": 21
   },
   {
-   "title": "This Christmas evening I am seeing a Kentucky teenager close a ten-year winter clothing drive with more than twenty thousand items given away, twenty-seven otters living again in the river through Seoul, a Phoenix celebration that welcomed about a thousand neighbours with lunch, music, and fresh clothes, and an old ambulance rebuilt into a sleigh full of gifts. (opinion)",
+   "title": "In Phoenix this Christmas, seven thousand plates came with a message the Salvation Army wanted every guest to carry home: you are seen, you are heard, and you are not forgotten.",
    "host": "Trevor",
-   "start": 71
+   "start": 60
   },
   {
-   "title": "In Dublin, a Christmas dinner that began in 1924 filled a great hall again this year, and then sent thousands more dinners out of the door to people who could not come.",
+   "title": "Twenty years of watching two tiny moons circle an egg-shaped world have revealed the secret it kept inside: a heart of dense rock wrapped in ice about a hundred miles thick. (opinion)",
    "host": "Isabella",
-   "start": 116
-  },
-  {
-   "title": "In Australia, an eighty-one-year-old who mowed lawns seven days a week for half a century is spending this Christmas retired, because twenty-seven thousand strangers decided his years of quiet generosity had earned it.",
-   "host": "Trevor",
-   "start": 158
+   "start": 108
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 202
+   "start": 158
   }
  ]
 }
