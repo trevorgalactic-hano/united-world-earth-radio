@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T18:52:00-06:00",
- "updated_label": "Friday, December 25, 2026 \u2014 the 6 PM hour (Central)",
- "duration_label": "3 minutes 18 seconds",
+ "updated": "2026-12-25T19:52:00-06:00",
+ "updated_label": "Friday, December 25, 2026 \u2014 the 7 PM hour (Central)",
+ "duration_label": "3 minutes 31 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "At the University of Pittsburgh on Christmas Day, a residence hall became a warm room for a thousand neighbours, with a hot dinner for every guest and a winter coat fitted to anyone who needed one.",
+   "title": "In Baton Rouge on Christmas Day, no neighbour was left to eat alone: four hundred guests sat down together while seventeen hundred more dinners travelled out to the homes of people who could not come.",
    "host": "Trevor",
-   "start": 62
+   "start": 63
   },
   {
-   "title": "In Orange County this Christmas season, a company that sells clean water put forty thousand dollars and a hot holiday dinner behind families whose children are fighting for their health in nearby hospitals.",
+   "title": "Kwanzaa turns sixty in Detroit tomorrow \u2014 and a museum is celebrating with five free days of dance, song, storytelling and neighbors teaching neighbors. (opinion)",
    "host": "Isabella",
-   "start": 105
+   "start": 112
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 150
+   "start": 163
   }
  ]
 }
