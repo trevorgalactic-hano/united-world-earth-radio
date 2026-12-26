@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-26T03:52:00-06:00",
- "updated_label": "Saturday, December 26, 2026 \u2014 the 3 AM hour (Central)",
- "duration_label": "3 minutes 54 seconds",
+ "updated": "2026-12-26T04:52:00-06:00",
+ "updated_label": "Saturday, December 26, 2026 — the 4 AM hour (Central)",
+ "duration_label": "3 minutes 24 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome \u2014 the hour's headlines",
+   "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "A three-year-old girl who survived two rainy nights alone in the South African bush is alive today because a police dog named Ogi followed her scent and found her in less than an hour.",
+   "title": "A Seoul shopkeeper who had practised CPR for an emergency he hoped would never come used it on Christmas evening, and a woman who collapsed in his store is alive.",
    "host": "Trevor",
-   "start": 62
+   "start": 65
   },
   {
-   "title": "A year of guided exercise cut the time patients spent in an irregular heartbeat by almost half, in a Norwegian trial that watched every heartbeat for twelve months.",
+   "title": "After 117 years behind a dike, the tide is returning to Massachusetts' Herring River in careful stages, and the first measurements show cleaner, better-oxygenated water.",
    "host": "Isabella",
-   "start": 126
+   "start": 116
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 187
+   "start": 165
   }
  ]
 }
