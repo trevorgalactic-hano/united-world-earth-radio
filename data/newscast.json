@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T06:52:00-06:00",
- "updated_label": "Saturday, December 26, 2026 \u2014 the 6 AM hour (Central)",
- "duration_label": "3 minutes 39 seconds",
+ "updated": "2026-12-26T07:52:00-06:00",
+ "updated_label": "Saturday, December 26, 2026 \u2014 the 7 AM hour (Central)",
+ "duration_label": "3 minutes 31 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "A Florida teenager is alive after a cardiac arrest at school, and on Christmas morning his whole community made sure his family felt that miracle together.",
+   "title": "Twenty-one children are back in their families' arms in Zamfara tonight because police answered a Christmas morning tip and moved before the day was out.",
    "host": "Trevor",
    "start": 61
   },
   {
-   "title": "Georgia's little mountain train is running again after six silent years, restored for a fraction of the first estimate and carrying families up to the snow.",
+   "title": "Seven hundred forty-five white rhinos now live wild across nineteen African landscapes, and their calves already outnumber the animals lost along the way.",
    "host": "Isabella",
-   "start": 120
+   "start": 112
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 174
+   "start": 163
   }
  ]
 }
