@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T21:52:00-06:00",
- "updated_label": "Friday, December 25, 2026 \u2014 the 9 PM hour (Central)",
- "duration_label": "3 minutes 23 seconds",
+ "updated": "2026-12-25T22:52:00-06:00",
+ "updated_label": "Friday, December 25, 2026 \u2014 the 10 PM hour (Central)",
+ "duration_label": "3 minutes 30 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "In Phoenix this Christmas, seven thousand plates came with a message the Salvation Army wanted every guest to carry home: you are seen, you are heard, and you are not forgotten.",
+   "title": "The largest trees on Earth just won a unanimous vote in both chambers of Congress, and the rescue now waiting for a signature was built by two parties, two chambers, and one tribe working from the same map.",
    "host": "Trevor",
    "start": 60
   },
   {
-   "title": "Twenty years of watching two tiny moons circle an egg-shaped world have revealed the secret it kept inside: a heart of dense rock wrapped in ice about a hundred miles thick. (opinion)",
+   "title": "HISTORY LESSON: Tomorrow is Boxing Day, and its name has nothing to do with sport. It comes from the boxes of alms that churches once opened on December 26 to feed the poor. (opinion)",
    "host": "Isabella",
-   "start": 108
+   "start": 114
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 158
+   "start": 166
   }
  ]
 }
