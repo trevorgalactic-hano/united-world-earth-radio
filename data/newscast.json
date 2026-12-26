@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T23:52:00-06:00",
- "updated_label": "Friday, December 25, 2026 \u2014 the 11 PM hour (Central)",
- "duration_label": "3 minutes 9 seconds",
+ "updated": "2026-12-26T00:52:00-06:00",
+ "updated_label": "Saturday, December 26, 2026 \u2014 the 12 AM hour (Central)",
+ "duration_label": "3 minutes 22 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "Three men on their way to a recycling job saw smoke over a Kentucky street, ran toward it instead of past it, and carried two small children and their grandmother out of a burning house alive.",
+   "title": "In Zaporizhzhia this Christmas, about thirty thousand children are learning in real classrooms again, inside bright schools built underground where lessons, lunch, chess and a 3D printer all fit safely under one strong roof.",
    "host": "Trevor",
-   "start": 62
+   "start": 63
   },
   {
-   "title": "A Memphis judge kept his word to rule before Christmas, and a man who spent nearly twenty years in prison for a crime prosecutors now say he never committed walked out of jail and into his mother's arms.",
+   "title": "A toad the world believed extinct is calling again in Wyoming's Laramie Basin, because private landowners opened their land and a patient recovery team has released nearly a quarter of a million tadpoles and toads there since 2001.",
    "host": "Isabella",
-   "start": 105
+   "start": 112
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 150
+   "start": 158
   }
  ]
 }
