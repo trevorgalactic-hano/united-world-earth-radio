@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T09:52:00-06:00",
- "updated_label": "Saturday, December 26, 2026 \u2014 the 9 AM hour (Central)",
- "duration_label": "3 minutes 24 seconds",
+ "updated": "2026-12-26T10:52:00-06:00",
+ "updated_label": "Saturday, December 26, 2026 \u2014 the 10 AM hour (Central)",
+ "duration_label": "3 minutes 35 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "Three treatments that once meant a long drive are now offered in the Rio Grande Valley, and a half-million-dollar grant will train local clinicians to do research there too.",
+   "title": "A Georgia county's own Senior Services team just delivered holiday gifts to more than 530 older neighbours, for the twenty-first year and counting.",
    "host": "Trevor",
-   "start": 61
+   "start": 65
   },
   {
-   "title": "Children in Shanghai are receiving a heart device designed to close a hole and then quietly disappear, leaving nothing permanent behind.",
+   "title": "A small coach that clips onto a rescuer's breathing bag now tells a trainee, in light and sound, whether each rescue breath was too little, just right, or too much. (opinion)",
    "host": "Isabella",
-   "start": 114
+   "start": 115
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 163
+   "start": 170
   }
  ]
 }
