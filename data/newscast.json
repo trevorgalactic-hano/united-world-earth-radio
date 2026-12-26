@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T19:52:00-06:00",
- "updated_label": "Friday, December 25, 2026 \u2014 the 7 PM hour (Central)",
- "duration_label": "3 minutes 31 seconds",
+ "updated": "2026-12-25T20:52:00-06:00",
+ "updated_label": "Friday, December 25, 2026 \u2014 the 8 PM hour (Central)",
+ "duration_label": "4 minutes 13 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,27 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "In Baton Rouge on Christmas Day, no neighbour was left to eat alone: four hundred guests sat down together while seventeen hundred more dinners travelled out to the homes of people who could not come.",
+   "title": "This Christmas evening I am seeing a Kentucky teenager close a ten-year winter clothing drive with more than twenty thousand items given away, twenty-seven otters living again in the river through Seoul, a Phoenix celebration that welcomed about a thousand neighbours with lunch, music, and fresh clothes, and an old ambulance rebuilt into a sleigh full of gifts. (opinion)",
    "host": "Trevor",
-   "start": 63
+   "start": 71
   },
   {
-   "title": "Kwanzaa turns sixty in Detroit tomorrow \u2014 and a museum is celebrating with five free days of dance, song, storytelling and neighbors teaching neighbors. (opinion)",
+   "title": "In Dublin, a Christmas dinner that began in 1924 filled a great hall again this year, and then sent thousands more dinners out of the door to people who could not come.",
    "host": "Isabella",
-   "start": 112
+   "start": 116
+  },
+  {
+   "title": "In Australia, an eighty-one-year-old who mowed lawns seven days a week for half a century is spending this Christmas retired, because twenty-seven thousand strangers decided his years of quiet generosity had earned it.",
+   "host": "Trevor",
+   "start": 158
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 163
+   "start": 202
   }
  ]
 }
