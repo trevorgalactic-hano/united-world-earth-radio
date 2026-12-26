@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T05:52:00-06:00",
- "updated_label": "Saturday, December 26, 2026 \u2014 the 5 AM hour (Central)",
- "duration_label": "3 minutes 26 seconds",
+ "updated": "2026-12-26T06:52:00-06:00",
+ "updated_label": "Saturday, December 26, 2026 \u2014 the 6 AM hour (Central)",
+ "duration_label": "3 minutes 39 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "A lost sixteen-year-old on Hawaii's Kalalau Trail is home safe tonight because a text to 911 brought a fire department helicopter to the ridge above the ocean.",
+   "title": "A Florida teenager is alive after a cardiac arrest at school, and on Christmas morning his whole community made sure his family felt that miracle together.",
    "host": "Trevor",
-   "start": 62
+   "start": 61
   },
   {
-   "title": "A second set of eyes in an Ohio reading room has already found one stage 1 lung cancer that a routine chest X-ray report had missed.",
+   "title": "Georgia's little mountain train is running again after six silent years, restored for a fraction of the first estimate and carrying families up to the snow.",
    "host": "Isabella",
-   "start": 112
+   "start": 120
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 167
+   "start": 174
   }
  ]
 }
