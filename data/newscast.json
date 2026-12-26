@@ -1,34 +1,39 @@
 {
- "updated": "2026-12-26T07:52:00-06:00",
- "updated_label": "Saturday, December 26, 2026 \u2014 the 7 AM hour (Central)",
- "duration_label": "3 minutes 31 seconds",
+ "updated": "2026-12-26T08:52:00-06:00",
+ "updated_label": "Saturday, December 26, 2026 — the 8 AM hour (Central)",
+ "duration_label": "4 minutes 14 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome \u2014 the hour's headlines",
+   "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Twenty-one children are back in their families' arms in Zamfara tonight because police answered a Christmas morning tip and moved before the day was out.",
+   "title": "This Boxing Day morning I am seeing elementary school children pack three thousand toys in Virginia, thirty volunteers clear a Vermont shoreline so turtle nests pass one hundred, Arctic foxes climb from about forty adults to five hundred twenty-six, and a Cardiff chip shop open its doors free for the eighth year in a row.",
    "host": "Trevor",
-   "start": 61
+   "start": 70
   },
   {
-   "title": "Seven hundred forty-five white rhinos now live wild across nineteen African landscapes, and their calves already outnumber the animals lost along the way.",
+   "title": "About one hundred fifty Jewish volunteers worked Christmas Day in metro Atlanta so the people who care for seniors could go home to their own families.",
    "host": "Isabella",
-   "start": 112
+   "start": 118
+  },
+  {
+   "title": "Niagara Gospel Mission volunteers carried more than two thousand Christmas meals door to door across Niagara Falls, and every person who asked for one received one.",
+   "host": "Trevor",
+   "start": 164
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 163
+   "start": 211
   }
  ]
 }
