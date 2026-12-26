@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T00:52:00-06:00",
- "updated_label": "Saturday, December 26, 2026 \u2014 the 12 AM hour (Central)",
- "duration_label": "3 minutes 22 seconds",
+ "updated": "2026-12-26T01:52:00-06:00",
+ "updated_label": "Saturday, December 26, 2026 \u2014 the 1 AM hour (Central)",
+ "duration_label": "3 minutes 9 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "In Zaporizhzhia this Christmas, about thirty thousand children are learning in real classrooms again, inside bright schools built underground where lessons, lunch, chess and a 3D printer all fit safely under one strong roof.",
+   "title": "The largest offshore wind farm on Earth has begun sending electricity into Britain's grid, and when its 197 giant turbines are all turning, they will cover the needs of more than 3.3 million homes.",
    "host": "Trevor",
-   "start": 63
+   "start": 58
   },
   {
-   "title": "A toad the world believed extinct is calling again in Wyoming's Laramie Basin, because private landowners opened their land and a patient recovery team has released nearly a quarter of a million tadpoles and toads there since 2001.",
+   "title": "Life is quietly returning to Colombia's regrown forests, and scientists can now prove it by reading the traces animals leave behind in stream water and soil.",
    "host": "Isabella",
-   "start": 112
+   "start": 99
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 158
+   "start": 147
   }
  ]
 }
