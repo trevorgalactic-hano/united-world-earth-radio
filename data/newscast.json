@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T13:52:00-06:00",
- "updated_label": "Saturday, December 26, 2026 \u2014 the 1 PM hour (Central)",
- "duration_label": "3 minutes 26 seconds",
+ "updated": "2026-12-26T14:52:00-06:00",
+ "updated_label": "Saturday, December 26, 2026 \u2014 the 2 PM hour (Central)",
+ "duration_label": "3 minutes 21 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "A children's hospital raced through a holiday season to build an entire treatment programme around one twelve-year-old boy, and the readiness it built now waits for the next family too.",
+   "title": "A transplant can save a life and then set the gift against the body it saved \u2014 and for the patients steroids could not help, a shield that quiets the scarring cells answered in nearly three of every four. (opinion)",
    "host": "Trevor",
-   "start": 60
+   "start": 56
   },
   {
-   "title": "Italy's rarest deer, reduced to fewer than 300 animals inside one fenced forest, are now being born free in the mountains of Calabria.",
+   "title": "Robot sailboats that ride into hurricanes are giving forecasters the one thing coastal families need most: earlier, surer warning.",
    "host": "Isabella",
-   "start": 110
+   "start": 104
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 164
+   "start": 156
   }
  ]
 }
