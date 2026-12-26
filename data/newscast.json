@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T02:52:00-06:00",
- "updated_label": "Saturday, December 26, 2026 \u2014 the 2 AM hour (Central)",
- "duration_label": "3 minutes 41 seconds",
+ "updated": "2026-12-26T03:52:00-06:00",
+ "updated_label": "Saturday, December 26, 2026 \u2014 the 3 AM hour (Central)",
+ "duration_label": "3 minutes 54 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "A four-year-old boy and his father are safe this Christmas because three off-duty American service members happened to be walking along Miami's waterfront at exactly the moment the child rode his bicycle into Biscayne Bay.",
+   "title": "A three-year-old girl who survived two rainy nights alone in the South African bush is alive today because a police dog named Ogi followed her scent and found her in less than an hour.",
    "host": "Trevor",
-   "start": 66
+   "start": 62
   },
   {
-   "title": "More than half of all the electricity Europe generated last summer now comes from renewable sources, and sunshine did more of that work than any other single source.",
+   "title": "A year of guided exercise cut the time patients spent in an irregular heartbeat by almost half, in a Norwegian trial that watched every heartbeat for twelve months.",
    "host": "Isabella",
-   "start": 117
+   "start": 126
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 173
+   "start": 187
   }
  ]
 }
