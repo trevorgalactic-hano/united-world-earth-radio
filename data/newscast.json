@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T00:52:00-06:00",
- "updated_label": "Sunday, December 27, 2026 \u2014 the 12 AM hour (Central)",
- "duration_label": "3 minutes 16 seconds",
+ "updated": "2026-12-27T01:52:00-06:00",
+ "updated_label": "Sunday, December 27, 2026 \u2014 the 1 AM hour (Central)",
+ "duration_label": "3 minutes 28 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "Four thousand metres of black water hid them, but scientists have found whole neighbourhoods of tiny animals living inside the stones of the deep Pacific floor.",
+   "title": "A Canadian city has opened half a million dollars in federal safety funding to the youth groups who know its teenagers best, and the application window closes on January 25.",
    "host": "Trevor",
-   "start": 58
+   "start": 56
   },
   {
-   "title": "Maryland is training the people who run its water and power to defend them \u2014 $1.1 million for cyber skills, $1.5 million for community clinics. (opinion)",
+   "title": "Proteins designed from scratch in Seattle have learned to tell crystals where to grow, coaxing the mineral of bone and the oxides inside electronics into shapes nature never assigned them.",
    "host": "Isabella",
-   "start": 107
+   "start": 109
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 151
+   "start": 161
   }
  ]
 }
