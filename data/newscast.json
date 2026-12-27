@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-26T17:52:00-06:00",
- "updated_label": "Saturday, December 26, 2026 — the 5 PM hour (Central)",
- "duration_label": "3 minutes 7 seconds",
+ "updated": "2026-12-26T18:52:00-06:00",
+ "updated_label": "Saturday, December 26, 2026 \u2014 the 6 PM hour (Central)",
+ "duration_label": "3 minutes 22 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome — the hour's headlines",
+   "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Michigan is offering four million dollars to carry career help to the young people who face the steepest climb into work, in every one of the state's ten regions at once.",
+   "title": "Twenty-five new turbines now do the work of more than one hundred and sixty old ones on a California ridge, and the rebuilt farm can power the homes of a small city.",
    "host": "Trevor",
-   "start": 54
+   "start": 58
   },
   {
-   "title": "Eight months after his Achilles tendon tore in that same arena, he walked back onto its court on Christmas night — and the whole building rose to its feet.",
+   "title": "A Broadway musical that was set to close in January just won two more weeks \u2014 because one scientist in the audience decided the students and teachers asking for free seats should get them. (opinion)",
    "host": "Isabella",
-   "start": 101
+   "start": 110
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 144
+   "start": 159
   }
  ]
 }
