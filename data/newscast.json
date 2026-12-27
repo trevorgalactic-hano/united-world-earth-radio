@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T21:52:00-06:00",
- "updated_label": "Saturday, December 26, 2026 \u2014 the 9 PM hour (Central)",
- "duration_label": "2 minutes 56 seconds",
+ "updated": "2026-12-26T22:52:00-06:00",
+ "updated_label": "Saturday, December 26, 2026 \u2014 the 10 PM hour (Central)",
+ "duration_label": "3 minutes 28 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "Illinois just turned lottery tickets into homes, horses, legal help, and second careers for the veterans who carried this country.",
+   "title": "New York is putting more than twenty-six million dollars behind fifty-six parks and historic places, and every community on the list has to put its own shoulder to the wheel too.",
    "host": "Trevor",
-   "start": 51
+   "start": 60
   },
   {
-   "title": "Mississippi is paying rural ambulance crews to heal people where they stand, so a long ride to a hospital is no longer the only answer.",
+   "title": "A flower smaller than a grain of rice waited one hundred million years inside a Kansas rock, and a museum scanner has finally let the world see it.",
    "host": "Isabella",
-   "start": 95
+   "start": 112
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 132
+   "start": 159
   }
  ]
 }
