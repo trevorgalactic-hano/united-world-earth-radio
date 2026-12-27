@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T10:52:00-06:00",
- "updated_label": "Sunday, December 27, 2026 \u2014 the 10 AM hour (Central)",
- "duration_label": "3 minutes 20 seconds",
+ "updated": "2026-12-27T11:52:00-06:00",
+ "updated_label": "Sunday, December 27, 2026 \u2014 the 11 AM hour (Central)",
+ "duration_label": "3 minutes 23 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "A sensor worn at the waist has learned to tell a fall from an ordinary day with near-perfect marks in the laboratory, and it can show its working and guard the wearer's privacy while it does so. (opinion)",
+   "title": "Seven hundred and sixty fish no longer than a finger were carried to safety after fire, and their own DNA solved the mystery of where they could live if home was lost. (opinion)",
    "host": "Trevor",
-   "start": 62
+   "start": 65
   },
   {
-   "title": "A spacecraft sent to visit two asteroids found hundreds of slow-drifting boulders keeping them company, and it is staying on course to learn from them. (opinion)",
+   "title": "Twelve tall cranes flew in from Thailand as a gift between neighbours, and a Mekong wetland that had gone quiet is learning to hope in pairs again. (opinion)",
    "host": "Isabella",
    "start": 112
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 155
+   "start": 157
   }
  ]
 }
