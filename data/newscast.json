@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T23:52:00-06:00",
- "updated_label": "Saturday, December 26, 2026 \u2014 the 11 PM hour (Central)",
- "duration_label": "3 minutes 25 seconds",
+ "updated": "2026-12-27T00:52:00-06:00",
+ "updated_label": "Sunday, December 27, 2026 \u2014 the 12 AM hour (Central)",
+ "duration_label": "3 minutes 16 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "Humanity has now heard 490 collisions between black holes and neutron stars, and the newest hundred arrived together in the largest catalogue of gravitational waves ever opened freely to the whole world. (opinion)",
+   "title": "Four thousand metres of black water hid them, but scientists have found whole neighbourhoods of tiny animals living inside the stones of the deep Pacific floor.",
    "host": "Trevor",
-   "start": 65
+   "start": 58
   },
   {
-   "title": "Sixty-two young snakes, raised at a zoo because the wild is hardest on the smallest, slipped into Peninsula wetlands this fall as the first head-started generation of one of America's rarest reptiles. (opinion)",
+   "title": "Maryland is training the people who run its water and power to defend them \u2014 $1.1 million for cyber skills, $1.5 million for community clinics. (opinion)",
    "host": "Isabella",
-   "start": 112
+   "start": 107
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 152
+   "start": 151
   }
  ]
 }
