@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T15:52:00-06:00",
- "updated_label": "Sunday, December 27, 2026 \u2014 the 3 PM hour (Central)",
- "duration_label": "3 minutes 8 seconds",
+ "updated": "2026-12-27T16:52:00-06:00",
+ "updated_label": "Sunday, December 27, 2026 \u2014 the 4 PM hour (Central)",
+ "duration_label": "3 minutes 3 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "Kentucky has wiped away two hundred and seventy million dollars of medical debt for one hundred and twelve thousand of its people, and the last round alone freed forty-five thousand neighbours from one hundred and eighteen million dollars of bills.",
+   "title": "Spain's first public proton therapy centre has taken delivery of its accelerator in Santiago de Compostela, and its first patients, many of them children, are expected in the opening months of 2027.",
    "host": "Trevor",
-   "start": 58
+   "start": 61
   },
   {
-   "title": "Fifteen hundred and fifty volunteer hours in one Alberta garden became more than sixty-eight hundred kilograms of fresh food for neighbours who needed it this year.",
+   "title": "A Vallejo rapper turned twelve days of Christmas music into eighty-two thousand dollars that paid the rent, the power bills and the grocery runs of three hundred and fifty-one families.",
    "host": "Isabella",
-   "start": 106
+   "start": 108
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 157
+   "start": 152
   }
  ]
 }
