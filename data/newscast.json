@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T07:52:00-06:00",
- "updated_label": "Sunday, December 27, 2026 \u2014 the 7 AM hour (Central)",
- "duration_label": "3 minutes 53 seconds",
+ "updated": "2026-12-27T08:52:00-06:00",
+ "updated_label": "Sunday, December 27, 2026 \u2014 the 8 AM hour (Central)",
+ "duration_label": "4 minutes 49 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,24 @@
    "start": 21
   },
   {
-   "title": "A compound the body makes from pomegranates helped stiff hearts relax again in the laboratory, opening a new target for a hard-to-treat failure.",
+   "title": "This Sunday morning I am seeing the farthest quasar ever found shining out of the universe's first six hundred thirty million years, a father's voice come back to his children after sixty years in a box, one hundred thirty hot lunches served with coffee in Florida, and a Canadian town that kept its doors open all night against the cold. (opinion)",
    "host": "Trevor",
-   "start": 61
+   "start": 70
   },
   {
-   "title": "Twenty metres under a South Korean landfill, scientists found a bacterium whose enzyme can roughen the world's most stubborn plastic enough for the next step to begin.",
+   "title": "A sixty-dollar blood test reads the chemical fingerprint lung cancer leaves in the blood, and in a blinded trial it caught more than nine cases in ten.",
    "host": "Isabella",
-   "start": 121
+   "start": 120
+  },
+  {
+   "title": "HISTORY LESSON: Three hundred and sixty-nine years ago today, thirty settlers who were not Quakers risked prison to tell their governor that conscience belongs to God, not to him. (opinion)",
+   "host": "Trevor",
+   "start": 173
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 185
+   "start": 236
   }
  ]
 }
