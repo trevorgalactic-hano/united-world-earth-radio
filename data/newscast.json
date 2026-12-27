@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T22:52:00-06:00",
- "updated_label": "Saturday, December 26, 2026 \u2014 the 10 PM hour (Central)",
- "duration_label": "3 minutes 28 seconds",
+ "updated": "2026-12-26T23:52:00-06:00",
+ "updated_label": "Saturday, December 26, 2026 \u2014 the 11 PM hour (Central)",
+ "duration_label": "3 minutes 25 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "New York is putting more than twenty-six million dollars behind fifty-six parks and historic places, and every community on the list has to put its own shoulder to the wheel too.",
+   "title": "Humanity has now heard 490 collisions between black holes and neutron stars, and the newest hundred arrived together in the largest catalogue of gravitational waves ever opened freely to the whole world. (opinion)",
    "host": "Trevor",
-   "start": 60
+   "start": 65
   },
   {
-   "title": "A flower smaller than a grain of rice waited one hundred million years inside a Kansas rock, and a museum scanner has finally let the world see it.",
+   "title": "Sixty-two young snakes, raised at a zoo because the wild is hardest on the smallest, slipped into Peninsula wetlands this fall as the first head-started generation of one of America's rarest reptiles. (opinion)",
    "host": "Isabella",
    "start": 112
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 159
+   "start": 152
   }
  ]
 }
