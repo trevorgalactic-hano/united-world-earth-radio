@@ -1,39 +1,34 @@
 {
- "updated": "2026-12-27T08:52:00-06:00",
- "updated_label": "Sunday, December 27, 2026 \u2014 the 8 AM hour (Central)",
- "duration_label": "4 minutes 49 seconds",
+ "updated": "2026-12-27T09:52:00-06:00",
+ "updated_label": "Sunday, December 27, 2026 — the 9 AM hour (Central)",
+ "duration_label": "3 minutes 48 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome \u2014 the hour's headlines",
+   "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "This Sunday morning I am seeing the farthest quasar ever found shining out of the universe's first six hundred thirty million years, a father's voice come back to his children after sixty years in a box, one hundred thirty hot lunches served with coffee in Florida, and a Canadian town that kept its doors open all night against the cold. (opinion)",
+   "title": "Scientists have drawn a map of how the tuberculosis bacterium's vital genes cooperate, and the map has already surfaced four drug pairings that reinforce each other.",
    "host": "Trevor",
-   "start": 70
+   "start": 72
   },
   {
-   "title": "A sixty-dollar blood test reads the chemical fingerprint lung cancer leaves in the blood, and in a blinded trial it caught more than nine cases in ten.",
+   "title": "HISTORY LESSON: Five hundred and fourteen years ago today, a king an ocean away signed the first codified laws in the Americas declaring that Indigenous people were free, must be fed and rested, and must never be beaten or called by any name but their own. (opinion)",
    "host": "Isabella",
-   "start": 120
-  },
-  {
-   "title": "HISTORY LESSON: Three hundred and sixty-nine years ago today, thirty settlers who were not Quakers risked prison to tell their governor that conscience belongs to God, not to him. (opinion)",
-   "host": "Trevor",
-   "start": 173
+   "start": 124
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 236
+   "start": 178
   }
  ]
 }
