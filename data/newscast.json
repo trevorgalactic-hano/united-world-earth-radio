@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T19:52:00-06:00",
- "updated_label": "Saturday, December 26, 2026 \u2014 the 7 PM hour (Central)",
- "duration_label": "3 minutes 9 seconds",
+ "updated": "2026-12-26T20:52:00-06:00",
+ "updated_label": "Saturday, December 26, 2026 \u2014 the 8 PM hour (Central)",
+ "duration_label": "3 minutes 48 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,24 @@
    "start": 22
   },
   {
-   "title": "Pennsylvania is putting ten million dollars between its neighbours and hate, so that a church, a synagogue, a mosque, and a school can each open their doors without fear.",
-   "host": "Trevor",
-   "start": 58
+   "title": "This evening I am seeing a Wisconsin promise widen until a hundred thousand dollars no longer closes a university door, two young volunteers count three hundred and eight gifts in a California park, three red wolf sisters settle into a new Miami home, and a Washington museum open a free week of Kwanzaa with a story. (opinion)",
+   "host": "Isabella",
+   "start": 63
   },
   {
-   "title": "When some bees in a colony are weakened, their healthy nestmates coax them back to the work, and the whole hive keeps its cool.",
+   "title": "Utah is opening nearly ten million dollars on New Year's Day so rural towns can grow, store, and sell more of their own food.",
+   "host": "Trevor",
+   "start": 104
+  },
+  {
+   "title": "A pill that could one day be swallowed in a radiation emergency has passed its first safety test in people.",
    "host": "Isabella",
-   "start": 103
+   "start": 145
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 146
+   "start": 185
   }
  ]
 }
