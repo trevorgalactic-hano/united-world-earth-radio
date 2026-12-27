@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T13:52:00-06:00",
- "updated_label": "Sunday, December 27, 2026 \u2014 the 1 PM hour (Central)",
- "duration_label": "3 minutes 16 seconds",
+ "updated": "2026-12-27T14:52:00-06:00",
+ "updated_label": "Sunday, December 27, 2026 \u2014 the 2 PM hour (Central)",
+ "duration_label": "3 minutes 18 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Gut bacteria in mice now keep a diary in their own DNA, writing down what passed through the gut and which bacterial families rose and fell across a hundred days.",
+   "title": "In sixty-five schools across four states, children are learning more mathematics by playing, talking, and building together \u2014 and their teachers are enjoying school more, too. (opinion)",
    "host": "Trevor",
-   "start": 61
+   "start": 63
   },
   {
-   "title": "HISTORY LESSON: Seventy-nine years ago today, a puppet who did not exist yet made his television debut from inside a desk drawer, and children's television was never the same again. (opinion)",
+   "title": "Their chemotherapy had stopped holding the cancer back, and the genetic twist in their tumours shut out most targeted pills \u2014 now a five-minute injection that grips two growth signals at once has been cleared in China for exactly those patients. (opinion)",
    "host": "Isabella",
-   "start": 111
+   "start": 112
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 158
+   "start": 165
   }
  ]
 }
