@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T18:52:00-06:00",
- "updated_label": "Saturday, December 26, 2026 \u2014 the 6 PM hour (Central)",
- "duration_label": "3 minutes 22 seconds",
+ "updated": "2026-12-26T19:52:00-06:00",
+ "updated_label": "Saturday, December 26, 2026 \u2014 the 7 PM hour (Central)",
+ "duration_label": "3 minutes 9 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "Twenty-five new turbines now do the work of more than one hundred and sixty old ones on a California ridge, and the rebuilt farm can power the homes of a small city.",
+   "title": "Pennsylvania is putting ten million dollars between its neighbours and hate, so that a church, a synagogue, a mosque, and a school can each open their doors without fear.",
    "host": "Trevor",
    "start": 58
   },
   {
-   "title": "A Broadway musical that was set to close in January just won two more weeks \u2014 because one scientist in the audience decided the students and teachers asking for free seats should get them. (opinion)",
+   "title": "When some bees in a colony are weakened, their healthy nestmates coax them back to the work, and the whole hive keeps its cool.",
    "host": "Isabella",
-   "start": 110
+   "start": 103
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 159
+   "start": 146
   }
  ]
 }
