@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T14:52:00-06:00",
- "updated_label": "Sunday, December 27, 2026 \u2014 the 2 PM hour (Central)",
- "duration_label": "3 minutes 18 seconds",
+ "updated": "2026-12-27T15:52:00-06:00",
+ "updated_label": "Sunday, December 27, 2026 \u2014 the 3 PM hour (Central)",
+ "duration_label": "3 minutes 8 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "In sixty-five schools across four states, children are learning more mathematics by playing, talking, and building together \u2014 and their teachers are enjoying school more, too. (opinion)",
+   "title": "Kentucky has wiped away two hundred and seventy million dollars of medical debt for one hundred and twelve thousand of its people, and the last round alone freed forty-five thousand neighbours from one hundred and eighteen million dollars of bills.",
    "host": "Trevor",
-   "start": 63
+   "start": 58
   },
   {
-   "title": "Their chemotherapy had stopped holding the cancer back, and the genetic twist in their tumours shut out most targeted pills \u2014 now a five-minute injection that grips two growth signals at once has been cleared in China for exactly those patients. (opinion)",
+   "title": "Fifteen hundred and fifty volunteer hours in one Alberta garden became more than sixty-eight hundred kilograms of fresh food for neighbours who needed it this year.",
    "host": "Isabella",
-   "start": 112
+   "start": 106
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 165
+   "start": 157
   }
  ]
 }
