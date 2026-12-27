@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T04:52:00-06:00",
- "updated_label": "Sunday, December 27, 2026 \u2014 the 4 AM hour (Central)",
- "duration_label": "3 minutes 19 seconds",
+ "updated": "2026-12-27T05:52:00-06:00",
+ "updated_label": "Sunday, December 27, 2026 \u2014 the 5 AM hour (Central)",
+ "duration_label": "3 minutes 11 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "The world's health ledger for 2026 closes with 150 million vaccine doses delivered to children the pandemic left behind, and a lifespan nearly whole again.",
+   "title": "Vanuatu's northern islands have carried an old reef custom out to sea, protecting 71,000 square kilometres of ocean at their own request.",
    "host": "Trevor",
    "start": 64
   },
   {
-   "title": "A Delaware university has $19.9 million to train its own neighbours for the rural clinic jobs that sit empty, starting with the dental chair.",
+   "title": "A virus chosen to hunt one man's drug-resistant knee infection is saving his leg, and Pittsburgh doctors are building a library so the next patient can be matched faster.",
    "host": "Isabella",
-   "start": 109
+   "start": 107
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 157
+   "start": 149
   }
  ]
 }
