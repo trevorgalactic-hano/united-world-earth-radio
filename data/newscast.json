@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T06:52:00-06:00",
- "updated_label": "Sunday, December 27, 2026 \u2014 the 6 AM hour (Central)",
- "duration_label": "3 minutes 31 seconds",
+ "updated": "2026-12-27T07:52:00-06:00",
+ "updated_label": "Sunday, December 27, 2026 \u2014 the 7 AM hour (Central)",
+ "duration_label": "3 minutes 53 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Sixteen Indiana groups that stand beside mothers and newborns will share $8.4 million, and most of the money stays committed for three full years.",
+   "title": "A compound the body makes from pomegranates helped stiff hearts relax again in the laboratory, opening a new target for a hard-to-treat failure.",
    "host": "Trevor",
-   "start": 66
+   "start": 61
   },
   {
-   "title": "HISTORY LESSON: Eighty-one years ago today, signatures in Washington brought the World Bank and the International Monetary Fund into existence, because nations decided rebuilding should be organised together. (opinion)",
+   "title": "Twenty metres under a South Korean landfill, scientists found a bacterium whose enzyme can roughen the world's most stubborn plastic enough for the next step to begin.",
    "host": "Isabella",
-   "start": 114
+   "start": 121
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 163
+   "start": 185
   }
  ]
 }
