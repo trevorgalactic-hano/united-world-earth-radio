@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T16:52:00-06:00",
- "updated_label": "Sunday, December 27, 2026 \u2014 the 4 PM hour (Central)",
- "duration_label": "3 minutes 3 seconds",
+ "updated": "2026-12-27T17:52:00-06:00",
+ "updated_label": "Sunday, December 27, 2026 \u2014 the 5 PM hour (Central)",
+ "duration_label": "3 minutes 1 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Spain's first public proton therapy centre has taken delivery of its accelerator in Santiago de Compostela, and its first patients, many of them children, are expected in the opening months of 2027.",
+   "title": "Nearly five hundred San Diego families, four in ten of their children in foster care, had a hot breakfast, gifts, bicycles, and even sixteen tons of snow waiting for them on Christmas morning because a man who grew up in foster care himself refused to let the day pass them by.",
    "host": "Trevor",
-   "start": 61
+   "start": 58
   },
   {
-   "title": "A Vallejo rapper turned twelve days of Christmas music into eighty-two thousand dollars that paid the rent, the power bills and the grocery runs of three hundred and fifty-one families.",
+   "title": "Sixteen years after his last trophy, a golfer who had vanished for twelve of them came from five shots back on one Sunday morning \u2014 and dedicated the win to everyone still struggling. (opinion)",
    "host": "Isabella",
-   "start": 108
+   "start": 103
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 152
+   "start": 150
   }
  ]
 }
