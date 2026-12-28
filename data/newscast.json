@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-28T02:52:00-06:00",
- "updated_label": "Monday, December 28, 2026 — the 2 AM hour (Central)",
- "duration_label": "3 minutes 14 seconds",
+ "updated": "2026-12-28T03:52:00-06:00",
+ "updated_label": "Monday, December 28, 2026 \u2014 the 3 AM hour (Central)",
+ "duration_label": "3 minutes 17 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome — the hour's headlines",
+   "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "For the forty-fourth Christmas in a row, East York's volunteers carried a hot dinner to more than four hundred older neighbours, including the ones who can no longer come to the table themselves.",
+   "title": "On the coldest, wettest night of the holiday, volunteers crossed a river so that Plymouth's soup run would not miss a single night, and seventy-one people ate hot food because they did.",
    "host": "Trevor",
-   "start": 62
+   "start": 61
   },
   {
-   "title": "After three years sleeping in St. Paul's encampments, Justin Ford spent this Christmas behind his own front door, because the volunteers who had fed him decided feeding was only the first half of the job.",
+   "title": "When Buchanan's Christmas Eve lights were thrown away by mistake, thirty-five neighbours answered an SOS and rebuilt a forty-year tradition in about ninety minutes.",
    "host": "Isabella",
-   "start": 107
+   "start": 106
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 149
+   "start": 150
   }
  ]
 }
