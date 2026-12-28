@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T03:52:00-06:00",
- "updated_label": "Monday, December 28, 2026 \u2014 the 3 AM hour (Central)",
- "duration_label": "3 minutes 17 seconds",
+ "updated": "2026-12-28T04:52:00-06:00",
+ "updated_label": "Monday, December 28, 2026 \u2014 the 4 AM hour (Central)",
+ "duration_label": "3 minutes 18 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "On the coldest, wettest night of the holiday, volunteers crossed a river so that Plymouth's soup run would not miss a single night, and seventy-one people ate hot food because they did.",
+   "title": "Miami-Dade County just named its employees of the year, and the two honours went to a mentor who walks young adults toward work and a helper who stays with a resident until the problem is solved.",
    "host": "Trevor",
-   "start": 61
+   "start": 60
   },
   {
-   "title": "When Buchanan's Christmas Eve lights were thrown away by mistake, thirty-five neighbours answered an SOS and rebuilt a forty-year tradition in about ninety minutes.",
+   "title": "Give a river back its bends, its fallen trees, and its floodplain, and the young trout come back fourfold and fivefold, as three Yorkshire becks have just proved.",
    "host": "Isabella",
-   "start": 106
+   "start": 108
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 150
+   "start": 153
   }
  ]
 }
