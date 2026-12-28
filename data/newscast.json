@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T05:52:00-06:00",
- "updated_label": "Monday, December 28, 2026 \u2014 the 5 AM hour (Central)",
- "duration_label": "3 minutes 30 seconds",
+ "updated": "2026-12-28T06:52:00-06:00",
+ "updated_label": "Monday, December 28, 2026 \u2014 the 6 AM hour (Central)",
+ "duration_label": "3 minutes 19 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "A particle small enough to slip inside a tumour can now carry two weapons at once, and in Singapore it cut melanoma growth by nearly four fifths by lifting the cloak that hides cancer from the immune system.",
+   "title": "The bacteria in your gut have learned to keep a diary, writing what they eat and endure into their own DNA, and scientists in Korea and America can now read that diary back from a simple sample.",
    "host": "Trevor",
-   "start": 68
+   "start": 63
   },
   {
-   "title": "Plant eight hundred shoots of seagrass under kinder moorings, wait ten months, and two endangered seahorses move in beneath the boats of Sydney Harbour, one of them already carrying the next generation.",
+   "title": "Five thousand four hundred and seventy-nine neighbours showed up for one river on one Sunday in Kerala, and by day's end the Poonoor ran past sixty-nine wards with some twenty-four thousand kilograms of other people's waste gone from its banks.",
    "host": "Isabella",
-   "start": 117
+   "start": 110
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 163
+   "start": 153
   }
  ]
 }
