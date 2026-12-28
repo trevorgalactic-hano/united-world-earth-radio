@@ -1,34 +1,39 @@
 {
- "updated": "2026-12-28T07:52:00-06:00",
- "updated_label": "Monday, December 28, 2026 \u2014 the 7 AM hour (Central)",
- "duration_label": "3 minutes 21 seconds",
+ "updated": "2026-12-28T08:52:00-06:00",
+ "updated_label": "Monday, December 28, 2026 — the 8 AM hour (Central)",
+ "duration_label": "4 minutes 15 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome \u2014 the hour's headlines",
+   "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Thailand has decided that a family's own roof should help pay the family's own electric bill, raising its home solar grant to 75,000 baht so that the smallest system now costs a household nothing at all.",
-   "host": "Trevor",
-   "start": 61
-  },
-  {
-   "title": "In a Phoenix courtyard this week, the holidays sound like a flute, a bird song and a child's pencil at an art table \u2014 because a museum opened its gates for free and let living cultures do the teaching. (opinion)",
+   "title": "This Monday morning I am seeing five Florida children who gained forever homes on Christmas Day, a ninety-nine-year-old Navy veteran collecting the bachelor's degree he set aside at thirteen, a father of nine home for the holidays with a new heart, lungs and kidney, and twenty-seven hundred Christmas meals carried to Syracuse doorsteps before the table was even set. (opinion)",
    "host": "Isabella",
-   "start": 107
+   "start": 63
+  },
+  {
+   "title": "A diabetes medicine already sitting in millions of bathroom cabinets has now been shown, for the first time in people, to quiet the very blood-cell clumps that inflame arteries and endanger hearts.",
+   "host": "Trevor",
+   "start": 113
+  },
+  {
+   "title": "HISTORY LESSON: Forty-five years ago tomorrow, a healthy baby girl of five pounds and twelve ounces was born in Norfolk, Virginia, and became the first child in the United States born through in vitro fertilisation, opening a door through which millions of families have since walked. (opinion)",
+   "host": "Isabella",
+   "start": 160
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 156
+   "start": 208
   }
  ]
 }
