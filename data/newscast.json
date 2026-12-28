@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T19:52:00-06:00",
- "updated_label": "Sunday, December 27, 2026 \u2014 the 7 PM hour (Central)",
- "duration_label": "3 minutes 27 seconds",
+ "updated": "2026-12-27T20:52:00-06:00",
+ "updated_label": "Sunday, December 27, 2026 \u2014 the 8 PM hour (Central)",
+ "duration_label": "3 minutes 10 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "An Alzheimer's treatment that once meant a hospital chair every two weeks can now begin at a family's own kitchen table, in two small injections of about fifteen seconds each.",
+   "title": "One hundred and sixty-one families in Japan said yes to organ donation after brain death this year, a national record for the second year running, and each yes became another family's second chance.",
    "host": "Trevor",
-   "start": 69
+   "start": 61
   },
   {
-   "title": "Cancer-fighting cells engineered from a patient's own immune system have been taught a quieter way to fight, turned down by one small switch so they keep their strength instead of burning out inside solid tumours.",
+   "title": "A molecule that makes its own light deep inside the brain has broken apart the toxic protein clumps behind Alzheimer's and its sister diseases in laboratory tests, and shrunk their build-up in living mice over four months.",
    "host": "Isabella",
-   "start": 120
+   "start": 104
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 174
+   "start": 152
   }
  ]
 }
