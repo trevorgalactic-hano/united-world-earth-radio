@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T01:52:00-06:00",
- "updated_label": "Monday, December 28, 2026 — the 1 AM hour (Central)",
- "duration_label": "3 minutes 37 seconds",
+ "updated": "2026-12-28T02:52:00-06:00",
+ "updated_label": "Monday, December 28, 2026 — the 2 AM hour (Central)",
+ "duration_label": "3 minutes 14 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "Three thousand nine hundred free smoke alarms now stand guard over five thousand South Florida neighbours, put there by volunteers who also answered twelve hundred home fires this year.",
+   "title": "For the forty-fourth Christmas in a row, East York's volunteers carried a hot dinner to more than four hundred older neighbours, including the ones who can no longer come to the table themselves.",
    "host": "Trevor",
-   "start": 64
+   "start": 62
   },
   {
-   "title": "A little reef fish that can change sex may be carrying its whole species through the storms, and a thousand simulated centuries just explained how.",
+   "title": "After three years sleeping in St. Paul's encampments, Justin Ford spent this Christmas behind his own front door, because the volunteers who had fed him decided feeding was only the first half of the job.",
    "host": "Isabella",
-   "start": 118
+   "start": 107
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 175
+   "start": 149
   }
  ]
 }
