@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-28T00:52:00-06:00",
- "updated_label": "Monday, December 28, 2026 \u2014 the 12 AM hour (Central)",
- "duration_label": "3 minutes 38 seconds",
+ "updated": "2026-12-28T01:52:00-06:00",
+ "updated_label": "Monday, December 28, 2026 — the 1 AM hour (Central)",
+ "duration_label": "3 minutes 37 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome \u2014 the hour's headlines",
+   "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "A flightless parrot at a record 325, a whale stepped down from endangered, and dolphins up by thirty: the world's patient protectors closed 2026 with a winners' list worth reading twice.",
+   "title": "Three thousand nine hundred free smoke alarms now stand guard over five thousand South Florida neighbours, put there by volunteers who also answered twelve hundred home fires this year.",
    "host": "Trevor",
-   "start": 62
+   "start": 64
   },
   {
-   "title": "In Incheon, a thousand Santas spent Christmas Day in their own cars so that two thousand households, and the schoolchildren inside them, would not be left out of the holiday.",
+   "title": "A little reef fish that can change sex may be carrying its whole species through the storms, and a thousand simulated centuries just explained how.",
    "host": "Isabella",
-   "start": 120
+   "start": 118
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 171
+   "start": 175
   }
  ]
 }
