@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T14:52:00-06:00",
- "updated_label": "Monday, December 28, 2026 \u2014 the 2 PM hour (Central)",
- "duration_label": "3 minutes 4 seconds",
+ "updated": "2026-12-28T15:52:00-06:00",
+ "updated_label": "Monday, December 28, 2026 \u2014 the 3 PM hour (Central)",
+ "duration_label": "3 minutes 2 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Their leukemia had come back or refused to yield to earlier care, yet a twice-a-day pill that loosens one tangled protein handshake sent more than half of them into remission. (opinion)",
+   "title": "On Christmas morning a quarter of a million people chose a free five-kilometre walk or run with their neighbours over a long lie-in, and 177 local events drew the biggest crowds they have ever seen.",
    "host": "Trevor",
-   "start": 53
+   "start": 55
   },
   {
-   "title": "A simple blood draw now answers the hardest question in memory care, and a study of more than 3,300 patients published today shows it makes doctors right far more often.",
+   "title": "Residents of Greater Portmore can now have an X-ray, a laboratory test, an eye screening, or a physiotherapy session in their own community, at a new $660-million health centre that opened this month.",
    "host": "Isabella",
-   "start": 96
+   "start": 97
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 143
+   "start": 141
   }
  ]
 }
