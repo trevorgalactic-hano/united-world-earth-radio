@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T18:52:00-06:00",
- "updated_label": "Sunday, December 27, 2026 \u2014 the 6 PM hour (Central)",
- "duration_label": "3 minutes 3 seconds",
+ "updated": "2026-12-27T19:52:00-06:00",
+ "updated_label": "Sunday, December 27, 2026 \u2014 the 7 PM hour (Central)",
+ "duration_label": "3 minutes 27 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Four hundred children born with hearts that need a surgeon's help will receive their operations, in the Emirates and far beyond it, because a campaign in Abu Dhabi set a goal in October and a whole community carried it home.",
+   "title": "An Alzheimer's treatment that once meant a hospital chair every two weeks can now begin at a family's own kitchen table, in two small injections of about fifteen seconds each.",
    "host": "Trevor",
-   "start": 62
+   "start": 69
   },
   {
-   "title": "In a West African rainforest the chimpanzees drop the seeds and the tunnelling dung beetles plant them, and a seed buried an inch or two down is dozens of times more likely to become a tree.",
+   "title": "Cancer-fighting cells engineered from a patient's own immune system have been taught a quieter way to fight, turned down by one small switch so they keep their strength instead of burning out inside solid tumours.",
    "host": "Isabella",
-   "start": 108
+   "start": 120
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 153
+   "start": 174
   }
  ]
 }
