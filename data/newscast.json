@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T04:52:00-06:00",
- "updated_label": "Monday, December 28, 2026 \u2014 the 4 AM hour (Central)",
- "duration_label": "3 minutes 18 seconds",
+ "updated": "2026-12-28T05:52:00-06:00",
+ "updated_label": "Monday, December 28, 2026 \u2014 the 5 AM hour (Central)",
+ "duration_label": "3 minutes 30 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Miami-Dade County just named its employees of the year, and the two honours went to a mentor who walks young adults toward work and a helper who stays with a resident until the problem is solved.",
+   "title": "A particle small enough to slip inside a tumour can now carry two weapons at once, and in Singapore it cut melanoma growth by nearly four fifths by lifting the cloak that hides cancer from the immune system.",
    "host": "Trevor",
-   "start": 60
+   "start": 68
   },
   {
-   "title": "Give a river back its bends, its fallen trees, and its floodplain, and the young trout come back fourfold and fivefold, as three Yorkshire becks have just proved.",
+   "title": "Plant eight hundred shoots of seagrass under kinder moorings, wait ten months, and two endangered seahorses move in beneath the boats of Sydney Harbour, one of them already carrying the next generation.",
    "host": "Isabella",
-   "start": 108
+   "start": 117
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 153
+   "start": 163
   }
  ]
 }
