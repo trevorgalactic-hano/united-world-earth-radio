@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T20:52:00-06:00",
- "updated_label": "Sunday, December 27, 2026 \u2014 the 8 PM hour (Central)",
- "duration_label": "3 minutes 10 seconds",
+ "updated": "2026-12-27T21:52:00-06:00",
+ "updated_label": "Sunday, December 27, 2026 \u2014 the 9 PM hour (Central)",
+ "duration_label": "4 minutes 0 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,24 @@
    "start": 22
   },
   {
-   "title": "One hundred and sixty-one families in Japan said yes to organ donation after brain death this year, a national record for the second year running, and each yes became another family's second chance.",
+   "title": "A new eye medicine that fights leaking blood vessels and inflammation at the same time kept patients' sight just as well as the standard treatment in a large trial, while letting nearly three in four of them wait four months between doses.",
    "host": "Trevor",
-   "start": 61
+   "start": 69
   },
   {
-   "title": "A molecule that makes its own light deep inside the brain has broken apart the toxic protein clumps behind Alzheimer's and its sister diseases in laboratory tests, and shrunk their build-up in living mice over four months.",
+   "title": "A ladder that rides in a pickup for roof work became a bridge across broken ice on a Minnesota lake, and two young people crawled over black water to safety while the snow came down.",
    "host": "Isabella",
-   "start": 104
+   "start": 115
+  },
+  {
+   "title": "This evening I am seeing two astronauts bolt a new cooling pump into their space station after six hours outside its walls, a garden of pebbles bloom again after twenty-four centuries in the school where Aristotle taught Alexander, a dry-climate city bank three point three billion gallons of storm rain for forty thousand homes, and a service day in upstate New York with a waiting list of people eager to help. (opinion)",
+   "host": "Trevor",
+   "start": 156
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 152
+   "start": 202
   }
  ]
 }
