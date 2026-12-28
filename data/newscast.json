@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T06:52:00-06:00",
- "updated_label": "Monday, December 28, 2026 \u2014 the 6 AM hour (Central)",
- "duration_label": "3 minutes 19 seconds",
+ "updated": "2026-12-28T07:52:00-06:00",
+ "updated_label": "Monday, December 28, 2026 \u2014 the 7 AM hour (Central)",
+ "duration_label": "3 minutes 21 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "The bacteria in your gut have learned to keep a diary, writing what they eat and endure into their own DNA, and scientists in Korea and America can now read that diary back from a simple sample.",
+   "title": "Thailand has decided that a family's own roof should help pay the family's own electric bill, raising its home solar grant to 75,000 baht so that the smallest system now costs a household nothing at all.",
    "host": "Trevor",
-   "start": 63
+   "start": 61
   },
   {
-   "title": "Five thousand four hundred and seventy-nine neighbours showed up for one river on one Sunday in Kerala, and by day's end the Poonoor ran past sixty-nine wards with some twenty-four thousand kilograms of other people's waste gone from its banks.",
+   "title": "In a Phoenix courtyard this week, the holidays sound like a flute, a bird song and a child's pencil at an art table \u2014 because a museum opened its gates for free and let living cultures do the teaching. (opinion)",
    "host": "Isabella",
-   "start": 110
+   "start": 107
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 153
+   "start": 156
   }
  ]
 }
