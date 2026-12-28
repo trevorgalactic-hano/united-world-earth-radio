@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T13:52:00-06:00",
- "updated_label": "Monday, December 28, 2026 \u2014 the 1 PM hour (Central)",
- "duration_label": "3 minutes 36 seconds",
+ "updated": "2026-12-28T14:52:00-06:00",
+ "updated_label": "Monday, December 28, 2026 \u2014 the 2 PM hour (Central)",
+ "duration_label": "3 minutes 4 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "Two people who lost a leg above the knee years ago stood up more surely and climbed stairs more easily after surgeons reconnected the muscles their first operations had parted, and both began to feel the bionic knee as part of their own body.",
+   "title": "Their leukemia had come back or refused to yield to earlier care, yet a twice-a-day pill that loosens one tangled protein handshake sent more than half of them into remission. (opinion)",
    "host": "Trevor",
-   "start": 60
+   "start": 53
   },
   {
-   "title": "Chicago just put another $160,000 behind a simple bargain: buy fresh food with your food benefits, and the city doubles the produce money in your hand.",
+   "title": "A simple blood draw now answers the hardest question in memory care, and a study of more than 3,300 patients published today shows it makes doctors right far more often.",
    "host": "Isabella",
-   "start": 118
+   "start": 96
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 173
+   "start": 143
   }
  ]
 }
