@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T23:52:00-06:00",
- "updated_label": "Sunday, December 27, 2026 \u2014 the 11 PM hour (Central)",
- "duration_label": "3 minutes 10 seconds",
+ "updated": "2026-12-28T00:52:00-06:00",
+ "updated_label": "Monday, December 28, 2026 \u2014 the 12 AM hour (Central)",
+ "duration_label": "3 minutes 38 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "A Florida fire district that has been chasing a safer crew size for its fast-growing corner of Manatee County has won a federal grant of more than two and two-thirds million dollars to hire twelve new firefighters.",
+   "title": "A flightless parrot at a record 325, a whale stepped down from endangered, and dolphins up by thirty: the world's patient protectors closed 2026 with a winners' list worth reading twice.",
    "host": "Trevor",
-   "start": 59
+   "start": 62
   },
   {
-   "title": "Off Mozambique, a forest that drowned thousands of years ago has become a nursery for young fish, and each of its dark peat reefs shelters about as many small fish species as the coral reef nearby.",
+   "title": "In Incheon, a thousand Santas spent Christmas Day in their own cars so that two thousand households, and the schoolchildren inside them, would not be left out of the holiday.",
    "host": "Isabella",
-   "start": 101
+   "start": 120
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 148
+   "start": 171
   }
  ]
 }
