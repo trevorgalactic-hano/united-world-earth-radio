@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T08:52:00-06:00",
- "updated_label": "Monday, December 28, 2026 — the 8 AM hour (Central)",
- "duration_label": "4 minutes 15 seconds",
+ "updated": "2026-12-28T09:52:00-06:00",
+ "updated_label": "Monday, December 28, 2026 — the 9 AM hour (Central)",
+ "duration_label": "3 minutes 23 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,19 @@
    "start": 21
   },
   {
-   "title": "This Monday morning I am seeing five Florida children who gained forever homes on Christmas Day, a ninety-nine-year-old Navy veteran collecting the bachelor's degree he set aside at thirteen, a father of nine home for the holidays with a new heart, lungs and kidney, and twenty-seven hundred Christmas meals carried to Syracuse doorsteps before the table was even set. (opinion)",
-   "host": "Isabella",
-   "start": 63
-  },
-  {
-   "title": "A diabetes medicine already sitting in millions of bathroom cabinets has now been shown, for the first time in people, to quiet the very blood-cell clumps that inflame arteries and endanger hearts.",
+   "title": "Tomorrow morning, Pakistan's largest cancer hospital opens its doors in Karachi, and for most of the families who walk in, the treatment will cost them nothing.",
    "host": "Trevor",
-   "start": 113
+   "start": 57
   },
   {
-   "title": "HISTORY LESSON: Forty-five years ago tomorrow, a healthy baby girl of five pounds and twelve ounces was born in Norfolk, Virginia, and became the first child in the United States born through in vitro fertilisation, opening a door through which millions of families have since walked. (opinion)",
+   "title": "South Korea now loses fewer people to cancer, for its size, than any other rich country on Earth, and the reason is a system that finds the disease early and treats it well.",
    "host": "Isabella",
-   "start": 160
+   "start": 101
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 208
+   "start": 148
   }
  ]
 }
