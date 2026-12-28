@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T16:52:00-06:00",
- "updated_label": "Monday, December 28, 2026 \u2014 the 4 PM hour (Central)",
- "duration_label": "3 minutes 1 seconds",
+ "updated": "2026-12-28T17:52:00-06:00",
+ "updated_label": "Monday, December 28, 2026 \u2014 the 5 PM hour (Central)",
+ "duration_label": "2 minutes 56 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "A year after one short procedure, nearly two in three patients with chronic disc pain still had meaningful relief, and the patients who started with a sham treatment improved the same way once they received the real one.",
+   "title": "Lagos has honoured eleven of its public servants with cars and cash prizes, in a governor's luncheon built to say out loud that the people who keep a great city running are seen.",
    "host": "Trevor",
-   "start": 53
+   "start": 56
   },
   {
-   "title": "A sea the world had written off is filling ahead of schedule, and an antelope that nearly vanished now counts in the millions, because the nations sharing one watershed chose to share the work of saving it.",
+   "title": "One hundred and fifty-seven years ago today, an Ohio dentist patented a chewing gum made of rubber, chalk, and licorice root, and he meant it to clean your teeth. (opinion)",
    "host": "Isabella",
    "start": 96
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 145
+   "start": 142
   }
  ]
 }
