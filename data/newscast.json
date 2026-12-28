@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T15:52:00-06:00",
- "updated_label": "Monday, December 28, 2026 \u2014 the 3 PM hour (Central)",
- "duration_label": "3 minutes 2 seconds",
+ "updated": "2026-12-28T16:52:00-06:00",
+ "updated_label": "Monday, December 28, 2026 \u2014 the 4 PM hour (Central)",
+ "duration_label": "3 minutes 1 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "On Christmas morning a quarter of a million people chose a free five-kilometre walk or run with their neighbours over a long lie-in, and 177 local events drew the biggest crowds they have ever seen.",
+   "title": "A year after one short procedure, nearly two in three patients with chronic disc pain still had meaningful relief, and the patients who started with a sham treatment improved the same way once they received the real one.",
    "host": "Trevor",
-   "start": 55
+   "start": 53
   },
   {
-   "title": "Residents of Greater Portmore can now have an X-ray, a laboratory test, an eye screening, or a physiotherapy session in their own community, at a new $660-million health centre that opened this month.",
+   "title": "A sea the world had written off is filling ahead of schedule, and an antelope that nearly vanished now counts in the millions, because the nations sharing one watershed chose to share the work of saving it.",
    "host": "Isabella",
-   "start": 97
+   "start": 96
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 141
+   "start": 145
   }
  ]
 }
