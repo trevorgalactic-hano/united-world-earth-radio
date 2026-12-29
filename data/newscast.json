@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T15:52:00-06:00",
- "updated_label": "Tuesday, December 29, 2026 \u2014 the 3 PM hour (Central)",
- "duration_label": "4 minutes 16 seconds",
+ "updated": "2026-12-29T16:52:00-06:00",
+ "updated_label": "Tuesday, December 29, 2026 \u2014 the 4 PM hour (Central)",
+ "duration_label": "3 minutes 23 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "A beam of light passed through a drop of harbour water can now watch the smallest swimming animals closely enough to warn us about invisible plastic pollution long before any creature dies of it.",
+   "title": "Engineers in Massachusetts have taught an ordinary soil bacterium to feed on the broken-down remains of waste plastic and build vitamins and milk proteins from it, a first step toward turning part of the world's rubbish into ingredients for food.",
    "host": "Trevor",
-   "start": 64
+   "start": 67
   },
   {
-   "title": "Delaware has given its highest civilian honour to two public servants whose decades of work, one leading the state's chamber of commerce and its city halls, the other serving four terms on a county council, were spent leaving their communities better than they found them.",
+   "title": "In the Himalayan foothills of India, the longest venomous snake on Earth is raising its young within sight of village homes, and the neighbours have become its guardians, watching over fifty-six nests until about a thousand hatchlings slipped safely away into the forest.",
    "host": "Isabella",
-   "start": 142
+   "start": 118
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 213
+   "start": 163
   }
  ]
 }
