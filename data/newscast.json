@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T17:52:00-06:00",
- "updated_label": "Monday, December 28, 2026 \u2014 the 5 PM hour (Central)",
- "duration_label": "2 minutes 56 seconds",
+ "updated": "2026-12-28T18:52:00-06:00",
+ "updated_label": "Monday, December 28, 2026 \u2014 the 6 PM hour (Central)",
+ "duration_label": "3 minutes 23 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Lagos has honoured eleven of its public servants with cars and cash prizes, in a governor's luncheon built to say out loud that the people who keep a great city running are seen.",
+   "title": "Seven hundred Ukrainian defenders are set to welcome the New Year at home, because negotiators have now agreed the lists for a December 30 exchange that completes the largest prisoner swap of the war.",
    "host": "Trevor",
-   "start": 56
+   "start": 61
   },
   {
-   "title": "One hundred and fifty-seven years ago today, an Ohio dentist patented a chewing gum made of rubber, chalk, and licorice root, and he meant it to clean your teeth. (opinion)",
+   "title": "Indonesia is preparing to protect an ocean area larger than many countries, some twelve million hectares of sea south of Java, Bali, and the Nusa Tenggara islands, and it is doing the arithmetic before it draws the line on the map.",
    "host": "Isabella",
-   "start": 96
+   "start": 110
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 142
+   "start": 165
   }
  ]
 }
