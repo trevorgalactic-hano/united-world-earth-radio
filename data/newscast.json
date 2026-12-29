@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T12:52:00-06:00",
- "updated_label": "Tuesday, December 29, 2026 \u2014 the 12 PM hour (Central)",
- "duration_label": "3 minutes 31 seconds",
+ "updated": "2026-12-29T13:52:00-06:00",
+ "updated_label": "Tuesday, December 29, 2026 \u2014 the 1 PM hour (Central)",
+ "duration_label": "3 minutes 32 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "Massachusetts has put a quarter of a million dollars behind the local councils that know, street by street, where the healthy food is missing.",
+   "title": "After 1,436 days without a match, a winger whose knee once seemed finished is training with his team-mates again \u2014 twice in one week.",
    "host": "Trevor",
-   "start": 63
+   "start": 62
   },
   {
-   "title": "A drug that teaches the cell to throw out one harmful protein has protected mice from a rare and fatal genetic disease, and its makers are preparing to ask whether it can help people.",
+   "title": "For twenty-five years one Indiana county worker has kept the maps behind the 911 system accurate, and this month Delaware County named Kyle Johnson its Government Employee of the Year.",
    "host": "Isabella",
-   "start": 115
+   "start": 122
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 169
+   "start": 173
   }
  ]
 }
