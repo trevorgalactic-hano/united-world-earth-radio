@@ -1,34 +1,39 @@
 {
- "updated": "2026-12-29T07:52:00-06:00",
- "updated_label": "Tuesday, December 29, 2026 \u2014 the 7 AM hour (Central)",
- "duration_label": "3 minutes 11 seconds",
+ "updated": "2026-12-29T08:52:00-06:00",
+ "updated_label": "Tuesday, December 29, 2026 — the 8 AM hour (Central)",
+ "duration_label": "4 minutes 6 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome \u2014 the hour's headlines",
+   "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
    "start": 22
   },
   {
-   "title": "Around a dying star three thousand light-years away, the Webb telescope has found the infrared fingerprint of carbon-ring molecules that carry a nitrogen tag, a family never before glimpsed outside the coldest clouds in space.",
+   "title": "This Tuesday morning I am seeing an Oklahoma town build a new home in thirty-three days for the woman who looked after its children for thirty-eight years, a Spanish incubator costing three hundred and fifty euros in materials help more than five thousand premature babies in thirty-seven countries, the sound of a healthy reef draw up to fourteen times more young fish toward home, and an Irishman once given a five percent chance of walking again cross America on foot in one hundred and seven days.",
    "host": "Trevor",
-   "start": 59
+   "start": 64
   },
   {
-   "title": "HISTORY LESSON: One hundred and fifty years ago today, a church organist's son was born in a small Catalan town, and he grew into the cellist who carried a song of birds to the United Nations as his argument for peace.",
+   "title": "From a scoop of Saskatchewan farm soil kept frozen for nearly twenty years, scientists have drawn an antibiotic that stops the tuberculosis family of bacteria at a pocket no medicine in use has ever touched.",
    "host": "Isabella",
-   "start": 105
+   "start": 112
+  },
+  {
+   "title": "Saudi Arabia has more than doubled the sea it protects in a single year, bringing 35,900 square kilometres of Red Sea water under reserve status and moving halfway toward its 2030 goal.",
+   "host": "Trevor",
+   "start": 159
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 146
+   "start": 201
   }
  ]
 }
