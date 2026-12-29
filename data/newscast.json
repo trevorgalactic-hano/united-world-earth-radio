@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T14:52:00-06:00",
- "updated_label": "Tuesday, December 29, 2026 \u2014 the 2 PM hour (Central)",
- "duration_label": "3 minutes 55 seconds",
+ "updated": "2026-12-29T15:52:00-06:00",
+ "updated_label": "Tuesday, December 29, 2026 \u2014 the 3 PM hour (Central)",
+ "duration_label": "4 minutes 16 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "A mother who could not give her kidney to her own son gave it to a stranger instead, and on the same day a stranger's kidney gave her little boy his life back.",
+   "title": "A beam of light passed through a drop of harbour water can now watch the smallest swimming animals closely enough to warn us about invisible plastic pollution long before any creature dies of it.",
    "host": "Trevor",
-   "start": 62
+   "start": 64
   },
   {
-   "title": "A small patch of a donor's skin, no bigger than a bank card, has become the world's first visible early-warning system for a transplanted liver in danger.",
+   "title": "Delaware has given its highest civilian honour to two public servants whose decades of work, one leading the state's chamber of commerce and its city halls, the other serving four terms on a county council, were spent leaving their communities better than they found them.",
    "host": "Isabella",
-   "start": 124
+   "start": 142
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 194
+   "start": 213
   }
  ]
 }
