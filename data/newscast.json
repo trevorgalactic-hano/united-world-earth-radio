@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T20:52:00-06:00",
- "updated_label": "Monday, December 28, 2026 — the 8 PM hour (Central)",
- "duration_label": "3 minutes 16 seconds",
+ "updated": "2026-12-28T21:52:00-06:00",
+ "updated_label": "Monday, December 28, 2026 — the 9 PM hour (Central)",
+ "duration_label": "3 minutes 45 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,24 @@
    "start": 22
   },
   {
-   "title": "California put ninety-three million dollars behind a plain promise today: in twelve more communities, the work of moving people out of encampments and into homes has fresh money, named towns, and a deadline.",
+   "title": "New York put more than twenty-three million dollars into the hands of its own towns today, the largest Climate Smart Communities round in ten years, so villages can study their floods before the water arrives and heat their halls without burning more fuel.",
    "host": "Trevor",
-   "start": 64
+   "start": 61
   },
   {
-   "title": "The trick that keeps modern RNA medicines from falling apart, swapping one atom in the molecule's backbone, was invented by ancient microbes hundreds of millions of years before laboratories existed, and the microbes still do it with a precision our factories cannot match.",
+   "title": "A crystal chemists had failed to build for more than a hundred years now exists in a Kyushu laboratory, and the gaps in its frame are exactly what let protons race through it.",
    "host": "Isabella",
-   "start": 112
+   "start": 105
+  },
+  {
+   "title": "This evening I am seeing twenty-one rescued animals walk back into a Vietnamese forest, a Moon rocket complete a four-mile journey to its Florida launch pad at less than a mile an hour, two football rivals pack fifty thousand meals side by side in Orlando, and a Jacksonville landmark welcome guests beneath a restored skylight for the first time in nearly thirty years.",
+   "host": "Trevor",
+   "start": 148
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 162
+   "start": 192
   }
  ]
 }
