@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T06:52:00-06:00",
- "updated_label": "Tuesday, December 29, 2026 \u2014 the 6 AM hour (Central)",
- "duration_label": "3 minutes 28 seconds",
+ "updated": "2026-12-29T07:52:00-06:00",
+ "updated_label": "Tuesday, December 29, 2026 \u2014 the 7 AM hour (Central)",
+ "duration_label": "3 minutes 11 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "Thirty-nine Utah volunteers flew past the last airport and boated into the Amazon so that a Peruvian river town with no eye doctor could see clearly again.",
+   "title": "Around a dying star three thousand light-years away, the Webb telescope has found the infrared fingerprint of carbon-ring molecules that carry a nitrogen tag, a family never before glimpsed outside the coldest clouds in space.",
    "host": "Trevor",
    "start": 59
   },
   {
-   "title": "A T-cell therapy for multiple myeloma may now be used earlier in a patient's journey, after a large trial showed people living longer without their disease advancing.",
+   "title": "HISTORY LESSON: One hundred and fifty years ago today, a church organist's son was born in a small Catalan town, and he grew into the cellist who carried a song of birds to the United Nations as his argument for peace.",
    "host": "Isabella",
-   "start": 107
+   "start": 105
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 158
+   "start": 146
   }
  ]
 }
