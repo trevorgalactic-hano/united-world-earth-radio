@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T22:52:00-06:00",
- "updated_label": "Monday, December 28, 2026 \u2014 the 10 PM hour (Central)",
- "duration_label": "2 minutes 58 seconds",
+ "updated": "2026-12-28T23:52:00-06:00",
+ "updated_label": "Monday, December 28, 2026 \u2014 the 11 PM hour (Central)",
+ "duration_label": "3 minutes 38 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "A dog lead saved his friend on a beach with no lifeguard, so an Australian woodwork teacher built the proper kit himself, and more than four hundred of them now wait on beaches across his country.",
+   "title": "A Maine bank spent December walking into food pantries and housing groups with surprise checks, and its neighbours filled the branches with more than three thousand two hundred items of food to go with them.",
    "host": "Trevor",
-   "start": 60
+   "start": 64
   },
   {
-   "title": "North Carolina's own credit union members just put one and a half million dollars behind the food banks and meal drivers who reach every one of the state's one hundred counties.",
+   "title": "HISTORY LESSON: Fifty-six years ago tomorrow, a president's signature turned the simple promise that a worker should come home whole into the law of the United States. (opinion)",
    "host": "Isabella",
-   "start": 102
+   "start": 116
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 146
+   "start": 174
   }
  ]
 }
