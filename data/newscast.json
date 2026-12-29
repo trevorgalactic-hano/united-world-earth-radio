@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T04:52:00-06:00",
- "updated_label": "Tuesday, December 29, 2026 \u2014 the 4 AM hour (Central)",
+ "updated": "2026-12-29T05:52:00-06:00",
+ "updated_label": "Tuesday, December 29, 2026 \u2014 the 5 AM hour (Central)",
  "duration_label": "3 minutes 11 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "A South Korean province ended its year by putting its quietest workers on a stage, from the disaster teams who kept flood season casualty-free to the finance chief who helped residents climb out of debt.",
+   "title": "On Christmas Day in Detroit, Jewish and Muslim volunteers loaded cars at a Lutheran church and carried gifts to the doors of more than three hundred families.",
    "host": "Trevor",
-   "start": 51
+   "start": 58
   },
   {
-   "title": "A dolphin stranded on a winter beach rode a hovercraft back to deep water on Sunday, carried by three teams of rescuers who had never let the Christmas weekend close their stations.",
+   "title": "South Korea's finance ministry closed its year by honouring fourteen officials whose best work was felt at the checkout, in a young person's first job, and in a retiree's pension.",
    "host": "Isabella",
-   "start": 100
+   "start": 102
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 143
+   "start": 147
   }
  ]
 }
