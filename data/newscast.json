@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T23:52:00-06:00",
- "updated_label": "Monday, December 28, 2026 \u2014 the 11 PM hour (Central)",
- "duration_label": "3 minutes 38 seconds",
+ "updated": "2026-12-29T00:52:00-06:00",
+ "updated_label": "Tuesday, December 29, 2026 \u2014 the 12 AM hour (Central)",
+ "duration_label": "3 minutes 9 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "A Maine bank spent December walking into food pantries and housing groups with surprise checks, and its neighbours filled the branches with more than three thousand two hundred items of food to go with them.",
+   "title": "Two college football fan bases that came to Orlando to beat each other first stood shoulder to shoulder and packed fifty thousand meals for hungry children in the town hosting their game.",
    "host": "Trevor",
-   "start": 64
+   "start": 61
   },
   {
-   "title": "HISTORY LESSON: Fifty-six years ago tomorrow, a president's signature turned the simple promise that a worker should come home whole into the law of the United States. (opinion)",
+   "title": "The day after Christmas, more than fifty Florida volunteers turned a churchyard into a workshop and built twenty beds for children who have been sleeping without one.",
    "host": "Isabella",
-   "start": 116
+   "start": 104
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 174
+   "start": 147
   }
  ]
 }
