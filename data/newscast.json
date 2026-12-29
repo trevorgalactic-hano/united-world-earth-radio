@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T09:52:00-06:00",
- "updated_label": "Tuesday, December 29, 2026 \u2014 the 9 AM hour (Central)",
- "duration_label": "3 minutes 29 seconds",
+ "updated": "2026-12-29T10:52:00-06:00",
+ "updated_label": "Tuesday, December 29, 2026 \u2014 the 10 AM hour (Central)",
+ "duration_label": "3 minutes 34 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "Across Southeast Asia this year, the people who live closest to the forest and the sea became conservation's strongest workforce, and the wildlife numbers are beginning to answer.",
+   "title": "A satellite no bigger than a shoebox, built to study X-rays, is now also reading the air it flies through, using the navigation notes it already sends home to show when sunlight makes the sky swell.",
    "host": "Trevor",
-   "start": 63
+   "start": 64
   },
   {
-   "title": "California has voted nearly seventy million dollars into the care of its coast in a single meeting, and twelve point six million of it is aimed at regrowing the underwater forests.",
+   "title": "A sensor thinner than a soap film has learned to read the veins in a hand and the pulse beneath them using nothing stronger than the daylight coming through a window.",
    "host": "Isabella",
-   "start": 115
+   "start": 119
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 166
+   "start": 170
   }
  ]
 }
