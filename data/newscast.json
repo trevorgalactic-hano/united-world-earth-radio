@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T16:52:00-06:00",
- "updated_label": "Tuesday, December 29, 2026 \u2014 the 4 PM hour (Central)",
- "duration_label": "3 minutes 23 seconds",
+ "updated": "2026-12-29T17:52:00-06:00",
+ "updated_label": "Tuesday, December 29, 2026 \u2014 the 5 PM hour (Central)",
+ "duration_label": "3 minutes 6 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "Engineers in Massachusetts have taught an ordinary soil bacterium to feed on the broken-down remains of waste plastic and build vitamins and milk proteins from it, a first step toward turning part of the world's rubbish into ingredients for food.",
+   "title": "Minnesota is the fifth state where a veteran without a home is the rare exception, not the rule.",
    "host": "Trevor",
-   "start": 67
+   "start": 59
   },
   {
-   "title": "In the Himalayan foothills of India, the longest venomous snake on Earth is raising its young within sight of village homes, and the neighbours have become its guardians, watching over fifty-six nests until about a thousand hatchlings slipped safely away into the forest.",
+   "title": "Wisconsin puts $638 million behind clean water for 70 towns and cities.",
    "host": "Isabella",
-   "start": 118
+   "start": 105
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 163
+   "start": 154
   }
  ]
 }
