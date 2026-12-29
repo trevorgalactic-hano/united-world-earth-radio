@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T02:52:00-06:00",
- "updated_label": "Tuesday, December 29, 2026 \u2014 the 2 AM hour (Central)",
- "duration_label": "3 minutes 15 seconds",
+ "updated": "2026-12-29T03:52:00-06:00",
+ "updated_label": "Tuesday, December 29, 2026 \u2014 the 3 AM hour (Central)",
+ "duration_label": "3 minutes 8 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "HISTORY LESSON: Thirty years ago tomorrow, Guatemala's government and its guerrilla opponents signed one agreement that ended thirty-six years of war, and the peace they negotiated has never since been broken by a return to that war.",
+   "title": "Two dead stars spend seventy-nine days drifting far apart, then whip past each other in forty-six minutes on the most stretched orbit ever measured for their kind.",
    "host": "Trevor",
-   "start": 59
+   "start": 60
   },
   {
-   "title": "Seven railway workers in India were honoured today not for speed or seniority, but for noticing danger early and speaking up in time for their railway to stop it.",
+   "title": "HISTORY LESSON: Sixty-seven years ago tomorrow, Richard Feynman stood up after dinner at Caltech and told the world's physicists that the smallest room of all was still empty, and a whole science walked in.",
    "host": "Isabella",
-   "start": 109
+   "start": 104
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 153
+   "start": 148
   }
  ]
 }
