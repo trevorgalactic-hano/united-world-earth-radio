@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T10:52:00-06:00",
- "updated_label": "Tuesday, December 29, 2026 \u2014 the 10 AM hour (Central)",
- "duration_label": "3 minutes 34 seconds",
+ "updated": "2026-12-29T11:52:00-06:00",
+ "updated_label": "Tuesday, December 29, 2026 \u2014 the 11 AM hour (Central)",
+ "duration_label": "3 minutes 21 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "A satellite no bigger than a shoebox, built to study X-rays, is now also reading the air it flies through, using the navigation notes it already sends home to show when sunlight makes the sky swell.",
+   "title": "Seven hundred small voles are back on a river that lost them for twenty years, and their tiny footprints in the mud are the proof.",
    "host": "Trevor",
-   "start": 64
+   "start": 62
   },
   {
-   "title": "A sensor thinner than a soap film has learned to read the veins in a hand and the pulse beneath them using nothing stronger than the daylight coming through a window.",
+   "title": "A Long Island soup kitchen that refused to miss a single lunch through a fire and two months of repairs has welcomed its neighbours back to the table.",
    "host": "Isabella",
-   "start": 119
+   "start": 113
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 170
+   "start": 159
   }
  ]
 }
