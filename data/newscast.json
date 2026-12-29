@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T05:52:00-06:00",
- "updated_label": "Tuesday, December 29, 2026 \u2014 the 5 AM hour (Central)",
- "duration_label": "3 minutes 11 seconds",
+ "updated": "2026-12-29T06:52:00-06:00",
+ "updated_label": "Tuesday, December 29, 2026 \u2014 the 6 AM hour (Central)",
+ "duration_label": "3 minutes 28 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "On Christmas Day in Detroit, Jewish and Muslim volunteers loaded cars at a Lutheran church and carried gifts to the doors of more than three hundred families.",
+   "title": "Thirty-nine Utah volunteers flew past the last airport and boated into the Amazon so that a Peruvian river town with no eye doctor could see clearly again.",
    "host": "Trevor",
-   "start": 58
+   "start": 59
   },
   {
-   "title": "South Korea's finance ministry closed its year by honouring fourteen officials whose best work was felt at the checkout, in a young person's first job, and in a retiree's pension.",
+   "title": "A T-cell therapy for multiple myeloma may now be used earlier in a patient's journey, after a large trial showed people living longer without their disease advancing.",
    "host": "Isabella",
-   "start": 102
+   "start": 107
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 147
+   "start": 158
   }
  ]
 }
