@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T03:52:00-06:00",
- "updated_label": "Tuesday, December 29, 2026 \u2014 the 3 AM hour (Central)",
- "duration_label": "3 minutes 8 seconds",
+ "updated": "2026-12-29T04:52:00-06:00",
+ "updated_label": "Tuesday, December 29, 2026 \u2014 the 4 AM hour (Central)",
+ "duration_label": "3 minutes 11 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Two dead stars spend seventy-nine days drifting far apart, then whip past each other in forty-six minutes on the most stretched orbit ever measured for their kind.",
+   "title": "A South Korean province ended its year by putting its quietest workers on a stage, from the disaster teams who kept flood season casualty-free to the finance chief who helped residents climb out of debt.",
    "host": "Trevor",
-   "start": 60
+   "start": 51
   },
   {
-   "title": "HISTORY LESSON: Sixty-seven years ago tomorrow, Richard Feynman stood up after dinner at Caltech and told the world's physicists that the smallest room of all was still empty, and a whole science walked in.",
+   "title": "A dolphin stranded on a winter beach rode a hovercraft back to deep water on Sunday, carried by three teams of rescuers who had never let the Christmas weekend close their stations.",
    "host": "Isabella",
-   "start": 104
+   "start": 100
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 148
+   "start": 143
   }
  ]
 }
