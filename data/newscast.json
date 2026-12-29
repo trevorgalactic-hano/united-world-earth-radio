@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T13:52:00-06:00",
- "updated_label": "Tuesday, December 29, 2026 \u2014 the 1 PM hour (Central)",
- "duration_label": "3 minutes 32 seconds",
+ "updated": "2026-12-29T14:52:00-06:00",
+ "updated_label": "Tuesday, December 29, 2026 \u2014 the 2 PM hour (Central)",
+ "duration_label": "3 minutes 55 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "After 1,436 days without a match, a winger whose knee once seemed finished is training with his team-mates again \u2014 twice in one week.",
+   "title": "A mother who could not give her kidney to her own son gave it to a stranger instead, and on the same day a stranger's kidney gave her little boy his life back.",
    "host": "Trevor",
    "start": 62
   },
   {
-   "title": "For twenty-five years one Indiana county worker has kept the maps behind the 911 system accurate, and this month Delaware County named Kyle Johnson its Government Employee of the Year.",
+   "title": "A small patch of a donor's skin, no bigger than a bank card, has become the world's first visible early-warning system for a transplanted liver in danger.",
    "host": "Isabella",
-   "start": 122
+   "start": 124
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 173
+   "start": 194
   }
  ]
 }
