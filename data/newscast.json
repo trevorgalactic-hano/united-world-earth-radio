@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T18:52:00-06:00",
- "updated_label": "Tuesday, December 29, 2026 \u2014 the 6 PM hour (Central)",
- "duration_label": "3 minutes 54 seconds",
+ "updated": "2026-12-29T19:52:00-06:00",
+ "updated_label": "Tuesday, December 29, 2026 \u2014 the 7 PM hour (Central)",
+ "duration_label": "3 minutes 39 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "A whole Indian state passed the hat for three toddlers it had never met, and in fifty days Kerala raised the forty-eight crore rupees that will pay for the gene therapy all three brothers need.",
+   "title": "An Oxford-trained algorithm can now read the plainest heart scan in the hospital, the simple calcium check, and find the hidden inflammation that warns of a heart attack years before it strikes.",
    "host": "Trevor",
-   "start": 63
+   "start": 58
   },
   {
-   "title": "Two astronauts working outside the space station today finished a three-spacewalk repair that brought a failed cooling loop back to life, and the replacement pump is now running normally high above the Earth.",
+   "title": "Portugal's president has signed into law a marine reserve of one hundred and seventy-three thousand square kilometres, an ocean sanctuary almost twice the size of the country itself, raised over underwater mountains no eye will ever see from shore.",
    "host": "Isabella",
-   "start": 128
+   "start": 110
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 185
+   "start": 176
   }
  ]
 }
