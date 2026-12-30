@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T13:52:00-06:00",
- "updated_label": "Wednesday, December 30, 2026 \u2014 the 1 PM hour (Central)",
- "duration_label": "3 minutes 22 seconds",
+ "updated": "2026-12-30T14:52:00-06:00",
+ "updated_label": "Wednesday, December 30, 2026 \u2014 the 2 PM hour (Central)",
+ "duration_label": "3 minutes 12 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "For dozens of families who waited years with no medicine at all, 2026 ends with a first treatment in hand, and that word first is doing heavy, happy work.",
+   "title": "Through one long night in Peshawar, six young hearts received new valves through a vein in the leg \u2014 no opened chests, no bills for their families, and every patient home again.",
    "host": "Trevor",
-   "start": 59
+   "start": 60
   },
   {
-   "title": "A Florida teenager who lost his ordinary days to a hurricane now ships ordinary days back to children in Hawaii, two hundred and fifty-three boxes at a time.",
+   "title": "Ghana took the clinic to the village instead of waiting for the village to come to the clinic, and found more than seven hundred illnesses nobody knew they had.",
    "host": "Isabella",
-   "start": 107
+   "start": 105
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 158
+   "start": 152
   }
  ]
 }
