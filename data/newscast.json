@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T16:52:00-06:00",
- "updated_label": "Wednesday, December 30, 2026 \u2014 the 4 PM hour (Central)",
- "duration_label": "3 minutes 29 seconds",
+ "updated": "2026-12-30T17:52:00-06:00",
+ "updated_label": "Wednesday, December 30, 2026 \u2014 the 5 PM hour (Central)",
+ "duration_label": "3 minutes 17 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "In Dauphin County, 319 families who had a hard year shopped for Christmas free of charge, and 712 children found gifts, books and stuffed animals waiting.",
+   "title": "Senegal buried half as many malaria victims this year as last, and the children under five who once filled the wards are going home instead.",
    "host": "Trevor",
-   "start": 60
+   "start": 58
   },
   {
-   "title": "California now sells its own insulin at eleven dollars a pen and its overdose antidote at sixteen fifty, and the state says the buying power behind those prices returned billions to families.",
+   "title": "Two concussions made him wonder whether he should retire, and a blood clot in his lung ended his next season a game early \u2014 and this year his own team-mates named him their man of courage.",
    "host": "Isabella",
-   "start": 110
+   "start": 109
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 169
+   "start": 158
   }
  ]
 }
