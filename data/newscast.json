@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T04:52:00-06:00",
- "updated_label": "Wednesday, December 30, 2026 \u2014 the 4 AM hour (Central)",
- "duration_label": "3 minutes 21 seconds",
+ "updated": "2026-12-30T05:52:00-06:00",
+ "updated_label": "Wednesday, December 30, 2026 \u2014 the 5 AM hour (Central)",
+ "duration_label": "3 minutes 48 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "In the forests where China's rarest big cats nearly vanished, patient patrols and restored woodland have more than doubled the wild tigers and leopards since 2017, and the forest itself is coming back with them.",
+   "title": "In a trial of thirty-nine people whose kidney tumours were thought too awkward to remove safely, two medicines given before surgery shrank every single tumour, and every patient kept part of the kidney the cancer had threatened.",
    "host": "Trevor",
-   "start": 59
+   "start": 60
   },
   {
-   "title": "A gel spun from silk has taught ordinary heart muscle to keep its own beat in a large animal, holding a living rhythm for weeks with no battery, no wires and no implanted device.",
+   "title": "On the highest great plateau on Earth, a conservation law written for one region is being measured in returning antelope and snow leopards, steadier ecosystems, and courts that have closed more than one hundred and sixty thousand environmental cases.",
    "host": "Isabella",
-   "start": 111
+   "start": 119
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 160
+   "start": 185
   }
  ]
 }
