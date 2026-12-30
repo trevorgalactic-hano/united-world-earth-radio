@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T17:52:00-06:00",
- "updated_label": "Tuesday, December 29, 2026 \u2014 the 5 PM hour (Central)",
- "duration_label": "3 minutes 6 seconds",
+ "updated": "2026-12-29T18:52:00-06:00",
+ "updated_label": "Tuesday, December 29, 2026 \u2014 the 6 PM hour (Central)",
+ "duration_label": "3 minutes 54 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "Minnesota is the fifth state where a veteran without a home is the rare exception, not the rule.",
+   "title": "A whole Indian state passed the hat for three toddlers it had never met, and in fifty days Kerala raised the forty-eight crore rupees that will pay for the gene therapy all three brothers need.",
    "host": "Trevor",
-   "start": 59
+   "start": 63
   },
   {
-   "title": "Wisconsin puts $638 million behind clean water for 70 towns and cities.",
+   "title": "Two astronauts working outside the space station today finished a three-spacewalk repair that brought a failed cooling loop back to life, and the replacement pump is now running normally high above the Earth.",
    "host": "Isabella",
-   "start": 105
+   "start": 128
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 154
+   "start": 185
   }
  ]
 }
