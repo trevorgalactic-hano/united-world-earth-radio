@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T20:52:00-06:00",
- "updated_label": "Tuesday, December 29, 2026 \u2014 the 8 PM hour (Central)",
- "duration_label": "4 minutes 27 seconds",
+ "updated": "2026-12-29T21:52:00-06:00",
+ "updated_label": "Tuesday, December 29, 2026 \u2014 the 9 PM hour (Central)",
+ "duration_label": "3 minutes 45 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,27 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "This evening I am seeing more than eight hundred organisations turn a festival of lights into over seven hundred and ten thousand pounds of food, eighteen of twenty garden dormice survive on an Estonian island the species had vanished from, a spacecraft borrow the gravity of Venus on Christmas Eve to climb toward the poles of the Sun, and a new medicine become the first approved treatment aimed directly at muscle loss in spinal muscular atrophy.",
-   "host": "Isabella",
-   "start": 68
-  },
-  {
-   "title": "A wireless chip no wider than a grain of rice is giving people who lost the centre of their sight to macular degeneration their reading back, and three years on, the letters are still there.",
+   "title": "Two small California coastal police departments will spend the months ahead turning just over two hundred thousand dollars in state safety grants into checkpoints, patrols, helmets and lessons aimed at getting every neighbour home alive.",
    "host": "Trevor",
-   "start": 115
+   "start": 67
   },
   {
-   "title": "A Florida county commissioner has once again handed his entire public salary to the food charity he promised a dying friend he would never let go hungry, and then stayed to volunteer beside the people it feeds.",
+   "title": "HISTORY LESSON: Seventy-six years ago tomorrow, a boy was born in Aarhus, Denmark, who would grow up to build C++, the programming language quietly carrying much of the modern world's fastest and most demanding software.",
    "host": "Isabella",
-   "start": 164
+   "start": 120
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 211
+   "start": 176
   }
  ]
 }
