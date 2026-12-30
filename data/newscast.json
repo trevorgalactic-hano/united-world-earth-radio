@@ -1,39 +1,34 @@
 {
- "updated": "2026-12-30T08:52:00-06:00",
- "updated_label": "Wednesday, December 30, 2026 \u2014 the 8 AM hour (Central)",
- "duration_label": "4 minutes 22 seconds",
+ "updated": "2026-12-30T09:52:00-06:00",
+ "updated_label": "Wednesday, December 30, 2026 — the 9 AM hour (Central)",
+ "duration_label": "3 minutes 20 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome \u2014 the hour's headlines",
+   "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
    "start": 22
   },
   {
-   "title": "This Wednesday morning I am seeing three Oklahoma dogs fly in three hops to safety in Wisconsin, a London Christmas dinner built from one woman's grief welcome more than one hundred guests, wild Europe mark fifteen years with vultures breeding again in Bulgaria and beavers back near Loch Ness, and five hundred New Yorkers finish a Lichtenstein mural one dot at a time.",
+   "title": "A five-year-old Michigan boy is running down hospital hallways on a heart valve built to grow with him, the first of its kind cleared in America, and it may spare thousands of children a childhood of repeated open-heart surgery.",
    "host": "Trevor",
-   "start": 69
+   "start": 59
   },
   {
-   "title": "Twenty-five years after a small New Zealand trust set out to save its region's kiwi, the bird has come off the threatened list in its care, and the neighbours who did it gave nearly eight thousand hours this year alone.",
+   "title": "Scotland's public railway closes its year counting what its stations gave back: six and a half million pounds of community good, a thousand volunteers, and fifty thousand hours of neighbours improving the places where their towns begin their journeys.",
    "host": "Isabella",
-   "start": 119
-  },
-  {
-   "title": "A heart-health programme rebuilt around Indigenous language, teaching, and mindfulness has passed its first test with the people it was designed for, and its makers say culture is not decoration on the medicine but part of how the medicine works.",
-   "host": "Trevor",
-   "start": 166
+   "start": 109
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 216
+   "start": 155
   }
  ]
 }
