@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T03:52:00-06:00",
- "updated_label": "Wednesday, December 30, 2026 \u2014 the 3 AM hour (Central)",
- "duration_label": "3 minutes 30 seconds",
+ "updated": "2026-12-30T04:52:00-06:00",
+ "updated_label": "Wednesday, December 30, 2026 \u2014 the 4 AM hour (Central)",
+ "duration_label": "3 minutes 21 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "One hundred and twenty-five Indiana towns have each been given the means to ask their own residents what their parks should become, and Logansport is one of them, with one hundred thousand dollars to plan before a single path is moved.",
+   "title": "In the forests where China's rarest big cats nearly vanished, patient patrols and restored woodland have more than doubled the wild tigers and leopards since 2017, and the forest itself is coming back with them.",
    "host": "Trevor",
-   "start": 60
+   "start": 59
   },
   {
-   "title": "Life that thrives beside volcanic vents turns out to carry an ancient, exact way of rewriting its own RNA, and researchers have now identified the enzymes behind it.",
+   "title": "A gel spun from silk has taught ordinary heart muscle to keep its own beat in a large animal, holding a living rhythm for weeks with no battery, no wires and no implanted device.",
    "host": "Isabella",
-   "start": 113
+   "start": 111
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 168
+   "start": 160
   }
  ]
 }
