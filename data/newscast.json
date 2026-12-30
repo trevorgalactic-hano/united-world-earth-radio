@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T02:52:00-06:00",
- "updated_label": "Wednesday, December 30, 2026 \u2014 the 2 AM hour (Central)",
- "duration_label": "3 minutes 21 seconds",
+ "updated": "2026-12-30T03:52:00-06:00",
+ "updated_label": "Wednesday, December 30, 2026 \u2014 the 3 AM hour (Central)",
+ "duration_label": "3 minutes 30 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "Iowa is putting more than five million dollars behind a simple bargain for 2027: earn a wage while you learn a trade, and let the state help carry the cost of the training.",
+   "title": "One hundred and twenty-five Indiana towns have each been given the means to ask their own residents what their parks should become, and Logansport is one of them, with one hundred thousand dollars to plan before a single path is moved.",
    "host": "Trevor",
    "start": 60
   },
   {
-   "title": "A soft gel painted into the space a brain tumour leaves behind has taught the immune systems of mice to turn away that same cancer when it tries to return, and survival in the animals rose by as much as eighty percent.",
+   "title": "Life that thrives beside volcanic vents turns out to carry an ancient, exact way of rewriting its own RNA, and researchers have now identified the enzymes behind it.",
    "host": "Isabella",
-   "start": 107
+   "start": 113
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 153
+   "start": 168
   }
  ]
 }
