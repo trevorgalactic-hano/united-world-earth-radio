@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T21:52:00-06:00",
- "updated_label": "Tuesday, December 29, 2026 \u2014 the 9 PM hour (Central)",
- "duration_label": "3 minutes 45 seconds",
+ "updated": "2026-12-29T22:52:00-06:00",
+ "updated_label": "Tuesday, December 29, 2026 \u2014 the 10 PM hour (Central)",
+ "duration_label": "3 minutes 33 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "Two small California coastal police departments will spend the months ahead turning just over two hundred thousand dollars in state safety grants into checkpoints, patrols, helmets and lessons aimed at getting every neighbour home alive.",
+   "title": "The Cherokee Nation is putting real grant money behind the child care rooms its working families depend on, opening applications for centres that want to grow and for citizens ready to care for children in their own homes.",
    "host": "Trevor",
-   "start": 67
+   "start": 60
   },
   {
-   "title": "HISTORY LESSON: Seventy-six years ago tomorrow, a boy was born in Aarhus, Denmark, who would grow up to build C++, the programming language quietly carrying much of the modern world's fastest and most demanding software.",
+   "title": "Instead of trying to kill bacteria that shrug off antibiotics, Boston researchers have found small molecules that take away their bite, a gentler strategy that could one day soften some of the hardest infections to treat.",
    "host": "Isabella",
-   "start": 120
+   "start": 111
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 176
+   "start": 167
   }
  ]
 }
