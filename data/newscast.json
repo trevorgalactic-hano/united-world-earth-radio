@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T11:52:00-06:00",
- "updated_label": "Wednesday, December 30, 2026 \u2014 the 11 AM hour (Central)",
- "duration_label": "3 minutes 23 seconds",
+ "updated": "2026-12-30T12:52:00-06:00",
+ "updated_label": "Wednesday, December 30, 2026 \u2014 the 12 PM hour (Central)",
+ "duration_label": "3 minutes 24 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "In Nigeria's Kaduna State, mothers are surviving childbirth in growing numbers and young children are living who would not have, because a government chose to rebuild its smallest clinics first.",
+   "title": "Senegal buried half as many malaria victims this year as last, and its youngest children led the fall, because a national programme kept doing the unglamorous work district by district.",
    "host": "Trevor",
-   "start": 58
+   "start": 59
   },
   {
-   "title": "Four lynx cubs were born wild in the Black Forest this year, the first kittens there in about one hundred and eighty years, and one of their mothers arrived entirely on her own.",
+   "title": "In Mogadishu this week, Somali police officers finished training built around one duty above the rest: protecting children, side by side with the neighbourhoods they serve.",
    "host": "Isabella",
-   "start": 108
+   "start": 114
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 156
+   "start": 159
   }
  ]
 }
