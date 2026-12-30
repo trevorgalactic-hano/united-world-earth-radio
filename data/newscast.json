@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-30T14:52:00-06:00",
- "updated_label": "Wednesday, December 30, 2026 \u2014 the 2 PM hour (Central)",
- "duration_label": "3 minutes 12 seconds",
+ "updated": "2026-12-30T15:52:00-06:00",
+ "updated_label": "Wednesday, December 30, 2026 — the 3 PM hour (Central)",
+ "duration_label": "3 minutes 22 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome \u2014 the hour's headlines",
+   "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Through one long night in Peshawar, six young hearts received new valves through a vein in the leg \u2014 no opened chests, no bills for their families, and every patient home again.",
+   "title": "Florida closed 2026 with keys in thousands of new hands: 6,688 families bought a first home, and the teachers, nurses and officers among them got help with the down payment.",
    "host": "Trevor",
-   "start": 60
+   "start": 61
   },
   {
-   "title": "Ghana took the clinic to the village instead of waiting for the village to come to the clinic, and found more than seven hundred illnesses nobody knew they had.",
+   "title": "Scientists read 652 million fragments of DNA from dung, soil and water, and the protected parks of Africa answered back healthier than the land beyond their borders.",
    "host": "Isabella",
-   "start": 105
+   "start": 109
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 152
+   "start": 156
   }
  ]
 }
