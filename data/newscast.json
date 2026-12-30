@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T07:52:00-06:00",
- "updated_label": "Wednesday, December 30, 2026 \u2014 the 7 AM hour (Central)",
- "duration_label": "3 minutes 25 seconds",
+ "updated": "2026-12-30T08:52:00-06:00",
+ "updated_label": "Wednesday, December 30, 2026 \u2014 the 8 AM hour (Central)",
+ "duration_label": "4 minutes 22 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,27 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "Four stoneware jugs made by a man who was never allowed to own his own work now belong to his descendants, and the museum that held them will borrow them back so that everyone can keep learning from his hands.",
+   "title": "This Wednesday morning I am seeing three Oklahoma dogs fly in three hops to safety in Wisconsin, a London Christmas dinner built from one woman's grief welcome more than one hundred guests, wild Europe mark fifteen years with vultures breeding again in Bulgaria and beavers back near Loch Ness, and five hundred New Yorkers finish a Lichtenstein mural one dot at a time.",
    "host": "Trevor",
-   "start": 64
+   "start": 69
   },
   {
-   "title": "A young jaguar that no researcher had ever recorded crossed in front of a desert camera in southern Arizona this month, only the third of his kind confirmed there in a year and a half, and the pattern of his spots proved he was new.",
+   "title": "Twenty-five years after a small New Zealand trust set out to save its region's kiwi, the bird has come off the threatened list in its care, and the neighbours who did it gave nearly eight thousand hours this year alone.",
    "host": "Isabella",
-   "start": 112
+   "start": 119
+  },
+  {
+   "title": "A heart-health programme rebuilt around Indigenous language, teaching, and mindfulness has passed its first test with the people it was designed for, and its makers say culture is not decoration on the medicine but part of how the medicine works.",
+   "host": "Trevor",
+   "start": 166
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 161
+   "start": 216
   }
  ]
 }
