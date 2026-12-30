@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T06:52:00-06:00",
- "updated_label": "Wednesday, December 30, 2026 \u2014 the 6 AM hour (Central)",
- "duration_label": "4 minutes 20 seconds",
+ "updated": "2026-12-30T07:52:00-06:00",
+ "updated_label": "Wednesday, December 30, 2026 \u2014 the 7 AM hour (Central)",
+ "duration_label": "3 minutes 25 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Oman has switched on the largest wind farms in its history and a solar plant of more than two hundred thousand panels, and together they will remake how the country's own oil fields are powered for the next eighteen years.",
+   "title": "Four stoneware jugs made by a man who was never allowed to own his own work now belong to his descendants, and the museum that held them will borrow them back so that everyone can keep learning from his hands.",
    "host": "Trevor",
-   "start": 61
+   "start": 64
   },
   {
-   "title": "Three helicopters will one day let go in the sky over Mars and fly themselves down to its surface, and the shield that must carry them safely through the fire of arrival is being built by NASA's own hands, at a scale its builders have never attempted before.",
+   "title": "A young jaguar that no researcher had ever recorded crossed in front of a desert camera in southern Arizona this month, only the third of his kind confirmed there in a year and a half, and the pattern of his spots proved he was new.",
    "host": "Isabella",
-   "start": 139
+   "start": 112
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 214
+   "start": 161
   }
  ]
 }
