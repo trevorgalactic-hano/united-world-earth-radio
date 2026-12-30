@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T22:52:00-06:00",
- "updated_label": "Tuesday, December 29, 2026 \u2014 the 10 PM hour (Central)",
- "duration_label": "3 minutes 33 seconds",
+ "updated": "2026-12-29T23:52:00-06:00",
+ "updated_label": "Tuesday, December 29, 2026 \u2014 the 11 PM hour (Central)",
+ "duration_label": "3 minutes 29 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "The Cherokee Nation is putting real grant money behind the child care rooms its working families depend on, opening applications for centres that want to grow and for citizens ready to care for children in their own homes.",
+   "title": "New York State is closing out 2026 with more than a billion dollars committed to nine developments that will build or preserve more than 2,500 affordable homes for families from Brooklyn to the Mohawk Valley.",
    "host": "Trevor",
-   "start": 60
+   "start": 64
   },
   {
-   "title": "Instead of trying to kill bacteria that shrug off antibiotics, Boston researchers have found small molecules that take away their bite, a gentler strategy that could one day soften some of the hardest infections to treat.",
+   "title": "A targeted medicine that carries its payload straight to the cancer cell has just given women with returning endometrial cancer nearly seven extra months of life in a worldwide trial of 776 patients.",
    "host": "Isabella",
-   "start": 111
+   "start": 113
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 167
+   "start": 168
   }
  ]
 }
