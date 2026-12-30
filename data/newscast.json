@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T05:52:00-06:00",
- "updated_label": "Wednesday, December 30, 2026 \u2014 the 5 AM hour (Central)",
- "duration_label": "3 minutes 48 seconds",
+ "updated": "2026-12-30T06:52:00-06:00",
+ "updated_label": "Wednesday, December 30, 2026 \u2014 the 6 AM hour (Central)",
+ "duration_label": "4 minutes 20 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "In a trial of thirty-nine people whose kidney tumours were thought too awkward to remove safely, two medicines given before surgery shrank every single tumour, and every patient kept part of the kidney the cancer had threatened.",
+   "title": "Oman has switched on the largest wind farms in its history and a solar plant of more than two hundred thousand panels, and together they will remake how the country's own oil fields are powered for the next eighteen years.",
    "host": "Trevor",
-   "start": 60
+   "start": 61
   },
   {
-   "title": "On the highest great plateau on Earth, a conservation law written for one region is being measured in returning antelope and snow leopards, steadier ecosystems, and courts that have closed more than one hundred and sixty thousand environmental cases.",
+   "title": "Three helicopters will one day let go in the sky over Mars and fly themselves down to its surface, and the shield that must carry them safely through the fire of arrival is being built by NASA's own hands, at a scale its builders have never attempted before.",
    "host": "Isabella",
-   "start": 119
+   "start": 139
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 185
+   "start": 214
   }
  ]
 }
