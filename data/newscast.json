@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T10:52:00-06:00",
- "updated_label": "Wednesday, December 30, 2026 \u2014 the 10 AM hour (Central)",
- "duration_label": "3 minutes 22 seconds",
+ "updated": "2026-12-30T11:52:00-06:00",
+ "updated_label": "Wednesday, December 30, 2026 \u2014 the 11 AM hour (Central)",
+ "duration_label": "3 minutes 23 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "A humble block that builders already bury inside concrete walls has learned to feel its own cracks and send word to engineers long before any eye could spot them.",
+   "title": "In Nigeria's Kaduna State, mothers are surviving childbirth in growing numbers and young children are living who would not have, because a government chose to rebuild its smallest clinics first.",
    "host": "Trevor",
-   "start": 54
+   "start": 58
   },
   {
-   "title": "Two giant bubbles of radio light, each more than three hundred thousand light-years across, stand side by side around one quiet galaxy, and they may finally explain the strangest circles in the sky.",
+   "title": "Four lynx cubs were born wild in the Black Forest this year, the first kittens there in about one hundred and eighty years, and one of their mothers arrived entirely on her own.",
    "host": "Isabella",
-   "start": 111
+   "start": 108
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 160
+   "start": 156
   }
  ]
 }
