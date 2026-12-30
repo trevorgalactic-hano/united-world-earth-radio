@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-30T00:52:00-06:00",
- "updated_label": "Wednesday, December 30, 2026 \u2014 the 12 AM hour (Central)",
- "duration_label": "3 minutes 39 seconds",
+ "updated": "2026-12-30T01:52:00-06:00",
+ "updated_label": "Wednesday, December 30, 2026 — the 1 AM hour (Central)",
+ "duration_label": "3 minutes 25 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome \u2014 the hour's headlines",
+   "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
    "start": 21
   },
   {
-   "title": "North Carolina has put more than $1.3 million of state equipment money into the hands of ninety-two volunteer rescue and fire crews, and two foothill counties that answer calls along the mountain roads are among its largest shares.",
+   "title": "Michigan has beaten the New Year deadline and opened a new door for its schoolchildren, so that money given for tutoring, books and laptops can stay in Michigan and go to work for Michigan students.",
    "host": "Trevor",
-   "start": 58
+   "start": 60
   },
   {
-   "title": "Westchester County is ending the year with more than eighteen and a half million state dollars spread across thirty-four home-town projects, from flood drains and dam safety to soccer fields and housing.",
+   "title": "A friendly television rivalry has now raised $7.6 million for research into children's cancer, and a Georgia teenager who learned to walk again is the reason nobody involved is treating it as a game.",
    "host": "Isabella",
-   "start": 118
+   "start": 107
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 176
+   "start": 156
   }
  ]
 }
