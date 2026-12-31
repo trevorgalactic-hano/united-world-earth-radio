@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T14:52:00-06:00",
- "updated_label": "Thursday, December 31, 2026 \u2014 the 2 PM hour (Central)",
- "duration_label": "3 minutes 14 seconds",
+ "updated": "2026-12-31T15:52:00-06:00",
+ "updated_label": "Thursday, December 31, 2026 \u2014 the 3 PM hour (Central)",
+ "duration_label": "3 minutes 26 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "New York closed the year by putting nearly 136 million dollars behind 1,056 homes for people who have had no home at all.",
+   "title": "California ended the year past three thousand Homekey+ homes, and 854 of them are reserved for veterans who served this country.",
    "host": "Trevor",
-   "start": 58
+   "start": 59
   },
   {
-   "title": "Ninety days after a major stroke, more than half of the patients whose blocked brain artery was flushed with chilled salt water during clot removal were living independently, against four in ten who received the same flush at room temperature.",
+   "title": "Rhode Island ends the year with a report card of its own \u2014 record graduations, fuller classrooms, and a reading ranking climbed eleven places since 2019.",
    "host": "Isabella",
-   "start": 104
+   "start": 109
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 153
+   "start": 162
   }
  ]
 }
