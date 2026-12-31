@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T00:52:00-06:00",
- "updated_label": "Thursday, December 31, 2026 \u2014 the 12 AM hour (Central)",
- "duration_label": "3 minutes 13 seconds",
+ "updated": "2026-12-31T01:52:00-06:00",
+ "updated_label": "Thursday, December 31, 2026 \u2014 the 1 AM hour (Central)",
+ "duration_label": "3 minutes 18 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Nevada ended its year with a law a decade in the making: more than 650,000 acres protected, and room set aside for the homes its growing towns need.",
+   "title": "A Texas Republican and a New York Democrat wrote one law together, and as of this week the families of fallen and disabled officers will no longer wait years for an answer.",
    "host": "Trevor",
-   "start": 62
+   "start": 60
   },
   {
-   "title": "Tomorrow is the 146th birthday of George Marshall, the soldier who won a war and then won the Nobel Peace Prize for rebuilding the continent it had broken.",
+   "title": "Fifty-four years ago tonight, a ballplayer boarded an overloaded plane in the dark because earthquake survivors needed help and he intended to see the help arrive.",
    "host": "Isabella",
-   "start": 108
+   "start": 107
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 155
+   "start": 154
   }
  ]
 }
