@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-31T15:52:00-06:00",
- "updated_label": "Thursday, December 31, 2026 \u2014 the 3 PM hour (Central)",
- "duration_label": "3 minutes 26 seconds",
+ "updated": "2026-12-31T16:52:00-06:00",
+ "updated_label": "Thursday, December 31, 2026 — the 4 PM hour (Central)",
+ "duration_label": "3 minutes 20 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome \u2014 the hour's headlines",
+   "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "California ended the year past three thousand Homekey+ homes, and 854 of them are reserved for veterans who served this country.",
+   "title": "More than 224,000 times this year, a Midwesterner rolled up a sleeve so a stranger in a hospital bed would have blood when it mattered.",
    "host": "Trevor",
-   "start": 59
+   "start": 57
   },
   {
-   "title": "Rhode Island ends the year with a report card of its own \u2014 record graduations, fuller classrooms, and a reading ranking climbed eleven places since 2019.",
+   "title": "Illinois aimed an AI map at the counties cancer screening forgot, and its first year found four cancers while they were still at stage one.",
    "host": "Isabella",
-   "start": 109
+   "start": 104
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 162
+   "start": 156
   }
  ]
 }
