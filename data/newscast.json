@@ -1,34 +1,39 @@
 {
- "updated": "2026-12-30T20:52:00-06:00",
- "updated_label": "Wednesday, December 30, 2026 — the 8 PM hour (Central)",
- "duration_label": "3 minutes 24 seconds",
+ "updated": "2026-12-30T21:52:00-06:00",
+ "updated_label": "Wednesday, December 30, 2026 \u2014 the 9 PM hour (Central)",
+ "duration_label": "4 minutes 0 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome — the hour's headlines",
+   "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
    "start": 21
   },
   {
-   "title": "New York is sending more than $92 million to 38 towns and cities so that the next flood meets a rebuilt stream bank, a bigger culvert and a shoreline ready to hold.",
+   "title": "A Bronx shelter that mothers and children sleep in tonight is becoming 236 permanent homes of their own, and the money to build them was signed into the public record this morning.",
    "host": "Trevor",
-   "start": 62
+   "start": 60
   },
   {
-   "title": "Kenosha County's deputies, dispatchers and jail officers are getting a quarter of a million dollars of care aimed at the people who answer the worst calls, and at the families who wait up for them.",
+   "title": "In one Georgia county, breakfast and lunch at school now cost a family nothing, and the cafeteria lines have nearly doubled because of it.",
    "host": "Isabella",
-   "start": 115
+   "start": 104
+  },
+  {
+   "title": "This Wednesday evening I am seeing a Northumberland man run the three hundred and sixty-fourth half marathon of his year for the hospice that cared for his mother, a California teenager who has broken more than fifty bones build a movement so that other young people are heard, a Hanoi museum bring more than thirty stored paintings into the light, and a Kansas school club spend its own money to help keep a fossil museum open.",
+   "host": "Trevor",
+   "start": 152
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 166
+   "start": 196
   }
  ]
 }
