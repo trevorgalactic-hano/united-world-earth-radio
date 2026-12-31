@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T21:52:00-06:00",
- "updated_label": "Wednesday, December 30, 2026 \u2014 the 9 PM hour (Central)",
- "duration_label": "4 minutes 0 seconds",
+ "updated": "2026-12-30T22:52:00-06:00",
+ "updated_label": "Wednesday, December 30, 2026 \u2014 the 10 PM hour (Central)",
+ "duration_label": "3 minutes 24 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,27 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "A Bronx shelter that mothers and children sleep in tonight is becoming 236 permanent homes of their own, and the money to build them was signed into the public record this morning.",
+   "title": "A coat handed out on a Houston trail found a mother who had been missing for eighteen months, and by Christmas Eve she was home in her daughter's arms.",
    "host": "Trevor",
-   "start": 60
+   "start": 64
   },
   {
-   "title": "In one Georgia county, breakfast and lunch at school now cost a family nothing, and the cafeteria lines have nearly doubled because of it.",
+   "title": "California just rewarded two more cities for making homes easier to build, and its builders are now putting up half again as many houses as they did eight years ago.",
    "host": "Isabella",
-   "start": 104
-  },
-  {
-   "title": "This Wednesday evening I am seeing a Northumberland man run the three hundred and sixty-fourth half marathon of his year for the hospice that cared for his mother, a California teenager who has broken more than fifty bones build a movement so that other young people are heard, a Hanoi museum bring more than thirty stored paintings into the light, and a Kansas school club spend its own money to help keep a fossil museum open.",
-   "host": "Trevor",
-   "start": 152
+   "start": 110
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 196
+   "start": 161
   }
  ]
 }
