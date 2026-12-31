@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T03:52:00-06:00",
- "updated_label": "Thursday, December 31, 2026 \u2014 the 3 AM hour (Central)",
- "duration_label": "3 minutes 20 seconds",
+ "updated": "2026-12-31T04:52:00-06:00",
+ "updated_label": "Thursday, December 31, 2026 \u2014 the 4 AM hour (Central)",
+ "duration_label": "3 minutes 31 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "HISTORY LESSON: One hundred and sixty-four years ago tonight, a nation of watchers stayed up past midnight to hear whether freedom had come, and churches still keep that watch every New Year's Eve.",
+   "title": "A careful eye at the colonoscopy table was followed by about half as many cancers over the next decade, in a study of more than 137,000 patients.",
    "host": "Trevor",
-   "start": 63
+   "start": 62
   },
   {
-   "title": "Two nations are raising an army of sterile flies, one hundred million a week, so that ranch families never fight the screwworm alone.",
+   "title": "A ten-minute breath at the kitchen table may carry help to the cystic fibrosis patients the breakthrough drugs could not reach.",
    "host": "Isabella",
-   "start": 105
+   "start": 110
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 152
+   "start": 163
   }
  ]
 }
