@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T12:52:00-06:00",
- "updated_label": "Thursday, December 31, 2026 \u2014 the 12 PM hour (Central)",
- "duration_label": "3 minutes 16 seconds",
+ "updated": "2026-12-31T13:52:00-06:00",
+ "updated_label": "Thursday, December 31, 2026 \u2014 the 1 PM hour (Central)",
+ "duration_label": "3 minutes 35 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Nearly six hundred thousand people turned to one county health system in 2026, and on the last day of the year its doctors, nurses and neighbours are showing what a safety net looks like when it is strengthened on purpose.",
+   "title": "On the last day of 2026, Washington put more than 188 million dollars behind safer highways, honest truck licensing, and drivers trained to spot trafficking.",
    "host": "Trevor",
    "start": 58
   },
   {
-   "title": "Kentucky finishes the water fund: $500 million, nearly 1,000 projects, and every county reached.",
+   "title": "A robotic hand that anyone can print for under six hundred dollars can pick up a raspberry without crushing it, because its builders gave it stiff bones and soft knuckles.",
    "host": "Isabella",
-   "start": 108
+   "start": 112
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 155
+   "start": 170
   }
  ]
 }
