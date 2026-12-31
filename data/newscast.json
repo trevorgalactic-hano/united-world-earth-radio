@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T17:52:00-06:00",
- "updated_label": "Wednesday, December 30, 2026 \u2014 the 5 PM hour (Central)",
+ "updated": "2026-12-30T18:52:00-06:00",
+ "updated_label": "Wednesday, December 30, 2026 \u2014 the 6 PM hour (Central)",
  "duration_label": "3 minutes 17 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "Senegal buried half as many malaria victims this year as last, and the children under five who once filled the wards are going home instead.",
+   "title": "In Port Moresby, a volunteer with a megaphone is making sure that no girl who missed her school vaccination day misses her protection against cervical cancer.",
    "host": "Trevor",
-   "start": 58
+   "start": 62
   },
   {
-   "title": "Two concussions made him wonder whether he should retire, and a blood clot in his lung ended his next season a game early \u2014 and this year his own team-mates named him their man of courage.",
+   "title": "America's drug regulator has agreed to review a rival version of the cancer immunotherapy Keytruda, and the application rests on a complete trial of 555 patients.",
    "host": "Isabella",
-   "start": 109
+   "start": 108
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 158
+   "start": 161
   }
  ]
 }
