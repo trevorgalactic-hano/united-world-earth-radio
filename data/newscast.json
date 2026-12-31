@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T04:52:00-06:00",
- "updated_label": "Thursday, December 31, 2026 \u2014 the 4 AM hour (Central)",
- "duration_label": "3 minutes 31 seconds",
+ "updated": "2026-12-31T05:52:00-06:00",
+ "updated_label": "Thursday, December 31, 2026 \u2014 the 5 AM hour (Central)",
+ "duration_label": "3 minutes 32 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "A careful eye at the colonoscopy table was followed by about half as many cancers over the next decade, in a study of more than 137,000 patients.",
+   "title": "A children's services director who led what inspectors called the fastest turnaround in the country has been honoured in the King's New Year list for three decades of putting children first.",
    "host": "Trevor",
-   "start": 62
+   "start": 65
   },
   {
-   "title": "A ten-minute breath at the kitchen table may carry help to the cystic fibrosis patients the breakthrough drugs could not reach.",
+   "title": "For women treated for the earliest form of breast cancer, a hormone therapy long debated was linked to about half the rate of the cancer returning in the same breast, in a study of 13,822 patients.",
    "host": "Isabella",
-   "start": 110
+   "start": 112
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 163
+   "start": 165
   }
  ]
 }
