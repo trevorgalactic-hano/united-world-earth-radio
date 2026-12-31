@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T23:52:00-06:00",
- "updated_label": "Wednesday, December 30, 2026 \u2014 the 11 PM hour (Central)",
- "duration_label": "3 minutes 20 seconds",
+ "updated": "2026-12-31T00:52:00-06:00",
+ "updated_label": "Thursday, December 31, 2026 \u2014 the 12 AM hour (Central)",
+ "duration_label": "3 minutes 13 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "In Ireland this year, one hundred and twelve donors gave strangers a second life, and two hundred and seventy-seven people received a transplant.",
+   "title": "Nevada ended its year with a law a decade in the making: more than 650,000 acres protected, and room set aside for the homes its growing towns need.",
    "host": "Trevor",
    "start": 62
   },
   {
-   "title": "On three Washington islands where a dentist can be a ferry ride away, a county coordinator helped deliver more than five hundred thousand dollars of dental care this year.",
+   "title": "Tomorrow is the 146th birthday of George Marshall, the soldier who won a war and then won the Nobel Peace Prize for rebuilding the continent it had broken.",
    "host": "Isabella",
-   "start": 112
+   "start": 108
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 157
+   "start": 155
   }
  ]
 }
