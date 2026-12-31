@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T22:52:00-06:00",
- "updated_label": "Wednesday, December 30, 2026 \u2014 the 10 PM hour (Central)",
- "duration_label": "3 minutes 24 seconds",
+ "updated": "2026-12-30T23:52:00-06:00",
+ "updated_label": "Wednesday, December 30, 2026 \u2014 the 11 PM hour (Central)",
+ "duration_label": "3 minutes 20 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "A coat handed out on a Houston trail found a mother who had been missing for eighteen months, and by Christmas Eve she was home in her daughter's arms.",
+   "title": "In Ireland this year, one hundred and twelve donors gave strangers a second life, and two hundred and seventy-seven people received a transplant.",
    "host": "Trevor",
-   "start": 64
+   "start": 62
   },
   {
-   "title": "California just rewarded two more cities for making homes easier to build, and its builders are now putting up half again as many houses as they did eight years ago.",
+   "title": "On three Washington islands where a dentist can be a ferry ride away, a county coordinator helped deliver more than five hundred thousand dollars of dental care this year.",
    "host": "Isabella",
-   "start": 110
+   "start": 112
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 161
+   "start": 157
   }
  ]
 }
