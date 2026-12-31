@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T06:52:00-06:00",
- "updated_label": "Thursday, December 31, 2026 \u2014 the 6 AM hour (Central)",
- "duration_label": "3 minutes 26 seconds",
+ "updated": "2026-12-31T07:52:00-06:00",
+ "updated_label": "Thursday, December 31, 2026 \u2014 the 7 AM hour (Central)",
+ "duration_label": "3 minutes 23 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "New York closed its year by putting more than ninety-two million dollars into the ground itself, so thirty-eight towns will meet the next flood from higher, stronger banks.",
+   "title": "Seventeen thousand overdose-reversal kits, eighty vaccination events, and nurses at the doors of new mothers: suburban Cook County just showed what prevention looks like when it is counted.",
    "host": "Trevor",
-   "start": 59
+   "start": 60
   },
   {
-   "title": "HISTORY LESSON: Tomorrow marks 135 years since a teenager from County Cork walked first through a new door in New York Harbor, and more than twelve million people followed her through it.",
+   "title": "More than half a million Indiana students are gaining a free and anonymous way to speak up before trouble reaches a classroom, with trained specialists listening around the clock.",
    "host": "Isabella",
-   "start": 107
+   "start": 110
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 159
+   "start": 157
   }
  ]
 }
