@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T19:52:00-06:00",
- "updated_label": "Wednesday, December 30, 2026 — the 7 PM hour (Central)",
- "duration_label": "3 minutes 15 seconds",
+ "updated": "2026-12-30T20:52:00-06:00",
+ "updated_label": "Wednesday, December 30, 2026 — the 8 PM hour (Central)",
+ "duration_label": "3 minutes 24 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "In Davie, Florida, the town employees who helped a flooded-out mother find a roof over her family came back carrying toys they had bought with their own money.",
+   "title": "New York is sending more than $92 million to 38 towns and cities so that the next flood meets a rebuilt stream bank, a bigger culvert and a shoreline ready to hold.",
    "host": "Trevor",
-   "start": 66
+   "start": 62
   },
   {
-   "title": "Thirty years after it was founded, New York City's emergency agency closed the hardest weather year in its memory with 1.67 million neighbours signed up to be warned in time.",
+   "title": "Kenosha County's deputies, dispatchers and jail officers are getting a quarter of a million dollars of care aimed at the people who answer the worst calls, and at the families who wait up for them.",
    "host": "Isabella",
-   "start": 114
+   "start": 115
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 162
+   "start": 166
   }
  ]
 }
