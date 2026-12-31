@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-31T16:52:00-06:00",
- "updated_label": "Thursday, December 31, 2026 — the 4 PM hour (Central)",
- "duration_label": "3 minutes 20 seconds",
+ "updated": "2026-12-31T17:52:00-06:00",
+ "updated_label": "Thursday, December 31, 2026 \u2014 the 5 PM hour (Central)",
+ "duration_label": "3 minutes 23 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome — the hour's headlines",
+   "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
    "start": 21
   },
   {
-   "title": "More than 224,000 times this year, a Midwesterner rolled up a sleeve so a stranger in a hospital bed would have blood when it mattered.",
+   "title": "New York City ended the year with fewer babies born carrying syphilis than in any recent memory, after the sharpest one-year fall in more than a decade.",
    "host": "Trevor",
-   "start": 57
+   "start": 60
   },
   {
-   "title": "Illinois aimed an AI map at the counties cancer screening forgot, and its first year found four cancers while they were still at stage one.",
+   "title": "Cambridge scientists found a back door into a material that cannot carry electricity, and lit the first LED from it.",
    "host": "Isabella",
-   "start": 104
+   "start": 105
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
