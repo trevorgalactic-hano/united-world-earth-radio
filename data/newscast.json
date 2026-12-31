@@ -1,34 +1,39 @@
 {
- "updated": "2026-12-31T07:52:00-06:00",
- "updated_label": "Thursday, December 31, 2026 \u2014 the 7 AM hour (Central)",
- "duration_label": "3 minutes 23 seconds",
+ "updated": "2026-12-31T08:52:00-06:00",
+ "updated_label": "Thursday, December 31, 2026 — the 8 AM hour (Central)",
+ "duration_label": "4 minutes 48 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome \u2014 the hour's headlines",
+   "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Seventeen thousand overdose-reversal kits, eighty vaccination events, and nurses at the doors of new mothers: suburban Cook County just showed what prevention looks like when it is counted.",
-   "host": "Trevor",
-   "start": 60
-  },
-  {
-   "title": "More than half a million Indiana students are gaining a free and anonymous way to speak up before trouble reaches a classroom, with trained specialists listening around the clock.",
+   "title": "This Thursday morning I am seeing a lost Adirondack dog brought home by a trail of hot dogs after three weeks among coyotes, wildcats breeding in Somerset woods for the first time in more than a century, Mexico open nearly one thousand public hospitals to every emergency patient free of charge from tomorrow, and fifteen thousand torchbearers light Edinburgh for charity.",
    "host": "Isabella",
-   "start": 110
+   "start": 69
+  },
+  {
+   "title": "Kentucky is putting more than $386,000 into mentors, diversion and family support so young people can be reached before a courtroom ever is.",
+   "host": "Trevor",
+   "start": 124
+  },
+  {
+   "title": "Twelve right whale calves have been found so far this winter, and one of them belongs to a mother the researchers once feared they had lost for good.",
+   "host": "Isabella",
+   "start": 184
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 157
+   "start": 237
   }
  ]
 }
