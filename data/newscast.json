@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T13:52:00-06:00",
- "updated_label": "Thursday, December 31, 2026 \u2014 the 1 PM hour (Central)",
- "duration_label": "3 minutes 35 seconds",
+ "updated": "2026-12-31T14:52:00-06:00",
+ "updated_label": "Thursday, December 31, 2026 \u2014 the 2 PM hour (Central)",
+ "duration_label": "3 minutes 14 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "On the last day of 2026, Washington put more than 188 million dollars behind safer highways, honest truck licensing, and drivers trained to spot trafficking.",
+   "title": "New York closed the year by putting nearly 136 million dollars behind 1,056 homes for people who have had no home at all.",
    "host": "Trevor",
    "start": 58
   },
   {
-   "title": "A robotic hand that anyone can print for under six hundred dollars can pick up a raspberry without crushing it, because its builders gave it stiff bones and soft knuckles.",
+   "title": "Ninety days after a major stroke, more than half of the patients whose blocked brain artery was flushed with chilled salt water during clot removal were living independently, against four in ten who received the same flush at room temperature.",
    "host": "Isabella",
-   "start": 112
+   "start": 104
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 170
+   "start": 153
   }
  ]
 }
