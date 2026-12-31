@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T09:52:00-06:00",
- "updated_label": "Thursday, December 31, 2026 \u2014 the 9 AM hour (Central)",
- "duration_label": "3 minutes 27 seconds",
+ "updated": "2026-12-31T10:52:00-06:00",
+ "updated_label": "Thursday, December 31, 2026 \u2014 the 10 AM hour (Central)",
+ "duration_label": "3 minutes 17 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "More than two thousand people were reported saved from choking by one small suction device in 2026, and in November the reported count passed seven thousand.",
+   "title": "A California community health network kept blood pressure controlled in more than eighty of every hundred of its seventeen thousand patients with hypertension, and the CDC has named it a national champion.",
    "host": "Trevor",
-   "start": 61
+   "start": 62
   },
   {
-   "title": "Six rare species were confirmed on Scotland's trust lands in 2026, and black grouse set a record of twenty-three display grounds, proof that patient habitat work brings wildlife back.",
+   "title": "A new year is not kept by a grand promise made at midnight, but by a small duty done again at daylight, one honest day at a time.",
    "host": "Isabella",
    "start": 108
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 157
+   "start": 150
   }
  ]
 }
