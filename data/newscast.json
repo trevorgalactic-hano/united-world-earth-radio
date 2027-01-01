@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T12:52:00-06:00",
- "updated_label": "Friday, January 1, 2027 \u2014 the 12 PM hour (Central)",
- "duration_label": "4 minutes 32 seconds",
+ "updated": "2027-01-01T13:52:00-06:00",
+ "updated_label": "Friday, January 1, 2027 \u2014 the 1 PM hour (Central)",
+ "duration_label": "3 minutes 28 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Louisiana children woke up to safer accounts this morning, as a new law made every minor's profile private by default and put adult strangers behind a parent's permission.",
+   "title": "Romania's multiple sclerosis patients began the year collecting their medicines at the neighbourhood pharmacy instead of travelling to a hospital, because the treatment finally came to them.",
    "host": "Trevor",
-   "start": 65
+   "start": 63
   },
   {
-   "title": "Seven crested ibises stood together at dusk in one small Sichuan county town, the same number that once made up every living member of their species on Earth.",
+   "title": "Israel opened the new year by doubling the yearly care allowance for its wounded service members to twelve thousand shekels, and by opening that door for the first time to those healing from physical wounds.",
    "host": "Isabella",
-   "start": 142
+   "start": 116
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 223
+   "start": 164
   }
  ]
 }
