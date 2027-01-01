@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T03:52:00-06:00",
- "updated_label": "Friday, January 1, 2027 \u2014 the 3 AM hour (Central)",
+ "updated": "2027-01-01T04:52:00-06:00",
+ "updated_label": "Friday, January 1, 2027 \u2014 the 4 AM hour (Central)",
  "duration_label": "3 minutes 10 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "January's Social Security payments arrive larger for some seventy-six million Americans, because the law promised their benefits would keep pace with prices and the promise kept itself.",
+   "title": "A Wisconsin baby would not wait for the hospital, so a dispatcher's calm voice delivered her beside a winter road while the ambulance was still on its way.",
    "host": "Trevor",
    "start": 59
   },
   {
-   "title": "New York is starting 2027 by putting parents back in charge of children's feeds, locking strangers out of baby monitors, and making the inhaler that saves a child's breath cost nothing at the counter.",
+   "title": "The new year reached the world one cradle at a time, and its first American arrival needed only nine seconds of 2027 to get here.",
    "host": "Isabella",
-   "start": 102
+   "start": 106
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 146
+   "start": 149
   }
  ]
 }
