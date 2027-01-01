@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T08:52:00-06:00",
- "updated_label": "Friday, January 1, 2027 \u2014 the 8 AM hour (Central)",
- "duration_label": "4 minutes 21 seconds",
+ "updated": "2027-01-01T09:52:00-06:00",
+ "updated_label": "Friday, January 1, 2027 \u2014 the 9 AM hour (Central)",
+ "duration_label": "3 minutes 18 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,19 @@
    "start": 21
   },
   {
-   "title": "This Friday morning I am seeing a forty-nine-year-old spacecraft speak science again from more than a light-day away, an eighty-six-year-old neighbour come home to a warm house on Cape Cod, a quarter of a million seabirds freed from ferrets on Rathlin Island, and a night bird heard again in India's Garo Hills after seventy-five silent years.",
-   "host": "Isabella",
-   "start": 66
-  },
-  {
-   "title": "In Solihull, one hundred and twelve people skipped the rehabilitation ward and healed where healing often works best: in their own homes.",
+   "title": "A cancer therapy that once cost more than a million yuan in China now carries an insurance price of 288,600 yuan, and it leads one hundred and seven medicines newly covered from today.",
    "host": "Trevor",
-   "start": 119
+   "start": 63
   },
   {
-   "title": "Five cheetah cubs opened the new year at Kuno, and a species India lost seventy-five years ago now counts forty-nine of its own born on Indian soil.",
+   "title": "A riverside shrub once feared lost for good is taking root again on the Yangtze, with about sixty-eight of every hundred replanted seedlings still alive after eight months.",
    "host": "Isabella",
-   "start": 165
+   "start": 112
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 215
+   "start": 159
   }
  ]
 }
