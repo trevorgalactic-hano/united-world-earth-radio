@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T17:52:00-06:00",
- "updated_label": "Thursday, December 31, 2026 \u2014 the 5 PM hour (Central)",
- "duration_label": "3 minutes 23 seconds",
+ "updated": "2026-12-31T18:52:00-06:00",
+ "updated_label": "Thursday, December 31, 2026 \u2014 the 6 PM hour (Central)",
+ "duration_label": "3 minutes 20 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,17 +13,17 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "New York City ended the year with fewer babies born carrying syphilis than in any recent memory, after the sharpest one-year fall in more than a decade.",
+   "title": "For thirty-five years, one New Jersey town has rung in the new year with no bar at all \u2014 just eighty stages, forty films, and a paper crane falling at nine o'clock for the children.",
    "host": "Trevor",
-   "start": 60
+   "start": 68
   },
   {
-   "title": "Cambridge scientists found a back door into a material that cannot carry electricity, and lit the first LED from it.",
+   "title": "A small plug for a small pouch in the heart has won federal approval, giving people with an irregular heartbeat a new way to lower their stroke risk without a lifetime of blood thinners.",
    "host": "Isabella",
-   "start": 105
+   "start": 108
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
