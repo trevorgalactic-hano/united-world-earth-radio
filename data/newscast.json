@@ -1,44 +1,39 @@
 {
- "updated": "2027-01-01T07:52:00-06:00",
- "updated_label": "Friday, January 1, 2027 — the 7 AM hour (Central)",
- "duration_label": "4 minutes 56 seconds",
+ "updated": "2027-01-01T08:52:00-06:00",
+ "updated_label": "Friday, January 1, 2027 \u2014 the 8 AM hour (Central)",
+ "duration_label": "4 minutes 21 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome — the hour's headlines",
+   "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "Maryland opened the new year by widening the circle of care: a mother's mind checked at her baby's appointments, a cancer patient's hair defended during treatment, and a brace treated as part of a working life.",
-   "host": "Trevor",
-   "start": 64
-  },
-  {
-   "title": "Webb has read the dust of a star that died centuries ago and found its final hours written there: deep layers stirring, merging, and remaking the star from inside before it ever exploded.",
+   "title": "This Friday morning I am seeing a forty-nine-year-old spacecraft speak science again from more than a light-day away, an eighty-six-year-old neighbour come home to a warm house on Cape Cod, a quarter of a million seabirds freed from ferrets on Rathlin Island, and a night bird heard again in India's Garo Hills after seventy-five silent years.",
    "host": "Isabella",
-   "start": 113
+   "start": 66
   },
   {
-   "title": "Washington started the new year by telling its smallest employers that a new mother's chair, her breaks, and her job itself are no longer too much to ask.",
+   "title": "In Solihull, one hundred and twelve people skipped the rehabilitation ward and healed where healing often works best: in their own homes.",
    "host": "Trevor",
-   "start": 162
+   "start": 119
   },
   {
-   "title": "While Britain slept off its celebrations, thousands of young volunteers were already on its streets with litter pickers, and their next stop was the care home down the road.",
+   "title": "Five cheetah cubs opened the new year at Kuno, and a species India lost seventy-five years ago now counts forty-nine of its own born on Indian soil.",
    "host": "Isabella",
-   "start": 209
+   "start": 165
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 253
+   "start": 215
   }
  ]
 }
