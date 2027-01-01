@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T00:52:00-06:00",
- "updated_label": "Friday, January 1, 2027 \u2014 the 12 AM hour (Central)",
- "duration_label": "3 minutes 20 seconds",
+ "updated": "2027-01-01T01:52:00-06:00",
+ "updated_label": "Friday, January 1, 2027 \u2014 the 1 AM hour (Central)",
+ "duration_label": "3 minutes 9 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "This New Year's Eve, the loudest night of the year learned to whisper, so children who cannot bear the bangs could count down with everyone else.",
+   "title": "The new year arrived with a raise already inside it for more than six million American workers, put there by laws their states passed years ago.",
    "host": "Trevor",
-   "start": 59
+   "start": 60
   },
   {
-   "title": "The world's forests have quietly learned to breathe in a quarter more carbon than they did a century ago, and a hundred years of tree rings are the witnesses.",
+   "title": "America began 2027 on foot, with more than fifteen hundred guided walks waiting at state park trailheads in all fifty states.",
    "host": "Isabella",
    "start": 106
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 155
+   "start": 147
   }
  ]
 }
