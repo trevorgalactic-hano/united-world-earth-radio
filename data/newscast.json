@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T01:52:00-06:00",
- "updated_label": "Friday, January 1, 2027 \u2014 the 1 AM hour (Central)",
- "duration_label": "3 minutes 9 seconds",
+ "updated": "2027-01-01T02:52:00-06:00",
+ "updated_label": "Friday, January 1, 2027 \u2014 the 2 AM hour (Central)",
+ "duration_label": "3 minutes 12 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "The new year arrived with a raise already inside it for more than six million American workers, put there by laws their states passed years ago.",
+   "title": "Fifteen of America's costliest prescriptions got a negotiated price at midnight, and the medicine bill for more than five million older Americans starts the year lower than it ended the last one.",
    "host": "Trevor",
-   "start": 60
+   "start": 55
   },
   {
-   "title": "America began 2027 on foot, with more than fifteen hundred guided walks waiting at state park trailheads in all fifty states.",
+   "title": "From today, every dollar a low-paid worker manages to save for old age can draw fifty cents of federal matching money into the same account.",
    "host": "Isabella",
-   "start": 106
+   "start": 103
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 147
+   "start": 149
   }
  ]
 }
