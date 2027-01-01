@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T10:52:00-06:00",
- "updated_label": "Friday, January 1, 2027 \u2014 the 10 AM hour (Central)",
- "duration_label": "3 minutes 31 seconds",
+ "updated": "2027-01-01T11:52:00-06:00",
+ "updated_label": "Friday, January 1, 2027 \u2014 the 11 AM hour (Central)",
+ "duration_label": "4 minutes 5 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "A married couple on the same payroll no longer has to split twelve weeks between them when a baby arrives, because a one-sentence bipartisan law signed on December 30 has doubled what their household can take.",
+   "title": "California closed its last door on child marriage this morning, setting eighteen as the youngest age to wed, with no signature from a parent and no order from a judge able to open it again.",
    "host": "Trevor",
-   "start": 67
+   "start": 63
   },
   {
-   "title": "A film of graphene barely a tenth of a millimetre thick has learned to feel its own bending, and with that one sense it kept a pole heavier than itself standing for more than thirteen hours.",
+   "title": "Australia stopped treating free vocational training as an experiment today, making at least one hundred thousand tuition-free TAFE places a permanent promise renewed every year.",
    "host": "Isabella",
-   "start": 114
+   "start": 121
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 165
+   "start": 196
   }
  ]
 }
