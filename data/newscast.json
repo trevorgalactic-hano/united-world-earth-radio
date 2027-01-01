@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T19:52:00-06:00",
- "updated_label": "Thursday, December 31, 2026 \u2014 the 7 PM hour (Central)",
- "duration_label": "3 minutes 17 seconds",
+ "updated": "2026-12-31T20:52:00-06:00",
+ "updated_label": "Thursday, December 31, 2026 \u2014 the 8 PM hour (Central)",
+ "duration_label": "4 minutes 26 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,24 @@
    "start": 22
   },
   {
-   "title": "A small New York town ended its year by unloading seven tons of food and handing it to more than 131 of its own families, no forms, no questions, no one turned away.",
+   "title": "This Thursday evening I am seeing a seventy-seven-year-old volunteer driver honoured after twenty-five years of taking patients to hospital, a daily pill shrink lung tumours that had already outlasted other medicines, Florida count more than one hundred ninety-three thousand sea turtle nests in one year, and Alexandria neighbours carry flowers, cards and gift bags to older adults at home.",
    "host": "Trevor",
-   "start": 65
+   "start": 74
   },
   {
-   "title": "While much of Britain sleeps off the old year, young Muslim volunteers will be out at dawn on New Year's Day with brooms in their hands and gifts for the care homes they plan to visit next.",
+   "title": "America's medicine cabinet gained more brand-new medicines in 2026 than in any year on record, and nearly half of them were made for the rarest illnesses of all.",
    "host": "Isabella",
-   "start": 109
+   "start": 131
+  },
+  {
+   "title": "In Wyoming, one foundation's promise doubled every year-end dollar given to the state food bank, right down to the last day of the year.",
+   "host": "Trevor",
+   "start": 178
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 149
+   "start": 221
   }
  ]
 }
