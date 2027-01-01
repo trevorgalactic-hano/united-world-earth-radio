@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T16:52:00-06:00",
- "updated_label": "Friday, January 1, 2027 \u2014 the 4 PM hour (Central)",
- "duration_label": "3 minutes 25 seconds",
+ "updated": "2027-01-01T17:52:00-06:00",
+ "updated_label": "Friday, January 1, 2027 \u2014 the 5 PM hour (Central)",
+ "duration_label": "3 minutes 28 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "In Neenah, Wisconsin, a small rescue for unwanted exotic pets has now placed more than fourteen thousand animals in new homes, and fewer owners are giving animals up at all.",
+   "title": "In East Tennessee, volunteers have now stitched, crocheted and quilted 57,815 handmade blankets for children in hard moments, and every single one was a hug a stranger chose to make.",
    "host": "Trevor",
-   "start": 62
+   "start": 63
   },
   {
-   "title": "A river in Ireland that lost twenty thousand fish to pollution last year is watching salmon build their spawning nests again, because the poisoning stopped and the water was given a chance.",
+   "title": "In Waterbury, Connecticut, hundreds of volunteers rang in the new year by making more than two thousand sandwiches in under twenty minutes, and every one of them was for a neighbour they may never meet.",
    "host": "Isabella",
    "start": 110
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 158
+   "start": 159
   }
  ]
 }
