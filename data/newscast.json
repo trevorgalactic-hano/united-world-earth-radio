@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T21:52:00-06:00",
- "updated_label": "Thursday, December 31, 2026 \u2014 the 9 PM hour (Central)",
- "duration_label": "3 minutes 37 seconds",
+ "updated": "2026-12-31T22:52:00-06:00",
+ "updated_label": "Thursday, December 31, 2026 \u2014 the 10 PM hour (Central)",
+ "duration_label": "3 minutes 35 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "When Seward's New Year's Eve fireworks were moved to another weekend, one family asked the town a simple question, and the whole town answered by building a festival of its own.",
+   "title": "Two years of watching have confirmed it: a medicine that brings the body's own defender cells to the tumour is still giving people with relapsed small-cell lung cancer more life than chemotherapy does.",
    "host": "Trevor",
-   "start": 63
+   "start": 62
   },
   {
-   "title": "Three and a half centuries after a giant star tore itself apart, the Webb telescope has read its scattered dust closely enough to see what the star was doing in its final hours.",
+   "title": "Webb has found minerals that form only where water has worked on rock on a dark asteroid travelling with Jupiter, the first carbonates ever seen on a Trojan.",
    "host": "Isabella",
-   "start": 113
+   "start": 117
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 165
+   "start": 168
   }
  ]
 }
