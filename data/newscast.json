@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T18:52:00-06:00",
- "updated_label": "Thursday, December 31, 2026 \u2014 the 6 PM hour (Central)",
- "duration_label": "3 minutes 20 seconds",
+ "updated": "2026-12-31T19:52:00-06:00",
+ "updated_label": "Thursday, December 31, 2026 \u2014 the 7 PM hour (Central)",
+ "duration_label": "3 minutes 17 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "For thirty-five years, one New Jersey town has rung in the new year with no bar at all \u2014 just eighty stages, forty films, and a paper crane falling at nine o'clock for the children.",
+   "title": "A small New York town ended its year by unloading seven tons of food and handing it to more than 131 of its own families, no forms, no questions, no one turned away.",
    "host": "Trevor",
-   "start": 68
+   "start": 65
   },
   {
-   "title": "A small plug for a small pouch in the heart has won federal approval, giving people with an irregular heartbeat a new way to lower their stroke risk without a lifetime of blood thinners.",
+   "title": "While much of Britain sleeps off the old year, young Muslim volunteers will be out at dawn on New Year's Day with brooms in their hands and gifts for the care homes they plan to visit next.",
    "host": "Isabella",
-   "start": 108
+   "start": 109
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 156
+   "start": 149
   }
  ]
 }
