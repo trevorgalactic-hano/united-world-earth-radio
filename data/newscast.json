@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T04:52:00-06:00",
- "updated_label": "Friday, January 1, 2027 \u2014 the 4 AM hour (Central)",
- "duration_label": "3 minutes 10 seconds",
+ "updated": "2027-01-01T05:52:00-06:00",
+ "updated_label": "Friday, January 1, 2027 \u2014 the 5 AM hour (Central)",
+ "duration_label": "3 minutes 19 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "A Wisconsin baby would not wait for the hospital, so a dispatcher's calm voice delivered her beside a winter road while the ambulance was still on its way.",
+   "title": "Britain rang in the new year by closing the cigarette counter to an entire generation, for life, and a child born yesterday will never be sold tobacco at any age.",
    "host": "Trevor",
-   "start": 59
+   "start": 60
   },
   {
-   "title": "The new year reached the world one cradle at a time, and its first American arrival needed only nine seconds of 2027 to get here.",
+   "title": "Ukraine opened its new year by honouring the rescuers who kept a capital warm, flew a baby's liver across a war, and then crossed a continent to fight another country's fires.",
    "host": "Isabella",
-   "start": 106
+   "start": 109
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 149
+   "start": 157
   }
  ]
 }
