@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T13:52:00-06:00",
- "updated_label": "Friday, January 1, 2027 \u2014 the 1 PM hour (Central)",
- "duration_label": "3 minutes 28 seconds",
+ "updated": "2027-01-01T14:52:00-06:00",
+ "updated_label": "Friday, January 1, 2027 \u2014 the 2 PM hour (Central)",
+ "duration_label": "3 minutes 41 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "Romania's multiple sclerosis patients began the year collecting their medicines at the neighbourhood pharmacy instead of travelling to a hospital, because the treatment finally came to them.",
+   "title": "Six years after treatment began, patients whose cancer of the nasopharynx had returned or spread were living a median of nearly five and a half years when an immune medicine joined their chemotherapy \u2014 almost twice as long as chemotherapy alone gave them.",
    "host": "Trevor",
-   "start": 63
+   "start": 68
   },
   {
-   "title": "Israel opened the new year by doubling the yearly care allowance for its wounded service members to twelve thousand shekels, and by opening that door for the first time to those healing from physical wounds.",
+   "title": "A great university has widened its door: from this autumn, Chicago will charge no tuition to students whose families earn up to a quarter of a million dollars.",
    "host": "Isabella",
-   "start": 116
+   "start": 124
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 164
+   "start": 175
   }
  ]
 }
