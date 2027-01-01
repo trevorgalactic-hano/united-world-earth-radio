@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T15:52:00-06:00",
- "updated_label": "Friday, January 1, 2027 \u2014 the 3 PM hour (Central)",
- "duration_label": "3 minutes 44 seconds",
+ "updated": "2027-01-01T16:52:00-06:00",
+ "updated_label": "Friday, January 1, 2027 \u2014 the 4 PM hour (Central)",
+ "duration_label": "3 minutes 25 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "Georgia rang in the new year by giving the Black Sea's last natural sturgeon nursery a reserve of its own, and the oldest fish in the river a guarded place to spawn.",
+   "title": "In Neenah, Wisconsin, a small rescue for unwanted exotic pets has now placed more than fourteen thousand animals in new homes, and fewer owners are giving animals up at all.",
    "host": "Trevor",
-   "start": 66
+   "start": 62
   },
   {
-   "title": "Fifteen students from one Irish school are carrying nine science projects to the national exhibition in Dublin next week \u2014 the largest team that school has ever sent.",
+   "title": "A river in Ireland that lost twenty thousand fish to pollution last year is watching salmon build their spawning nests again, because the poisoning stopped and the water was given a chance.",
    "host": "Isabella",
-   "start": 116
+   "start": 110
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 178
+   "start": 158
   }
  ]
 }
