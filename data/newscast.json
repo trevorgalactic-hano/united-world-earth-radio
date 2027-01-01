@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T22:52:00-06:00",
- "updated_label": "Thursday, December 31, 2026 \u2014 the 10 PM hour (Central)",
- "duration_label": "3 minutes 35 seconds",
+ "updated": "2026-12-31T23:52:00-06:00",
+ "updated_label": "Thursday, December 31, 2026 \u2014 the 11 PM hour (Central)",
+ "duration_label": "3 minutes 46 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Two years of watching have confirmed it: a medicine that brings the body's own defender cells to the tumour is still giving people with relapsed small-cell lung cancer more life than chemotherapy does.",
+   "title": "In the richest flower kingdom on Earth, the newest reserves exist because private landowners handed their own land to nature, for good.",
    "host": "Trevor",
-   "start": 62
+   "start": 65
   },
   {
-   "title": "Webb has found minerals that form only where water has worked on rock on a dark asteroid travelling with Jupiter, the first carbonates ever seen on a Trojan.",
+   "title": "HISTORY LESSON: Tomorrow marks 28 years since eleven countries woke up sharing one money, a currency that existed only on screens and ledgers for its first three years.",
    "host": "Isabella",
-   "start": 117
+   "start": 118
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 168
+   "start": 172
   }
  ]
 }
