@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T14:52:00-06:00",
- "updated_label": "Friday, January 1, 2027 \u2014 the 2 PM hour (Central)",
- "duration_label": "3 minutes 41 seconds",
+ "updated": "2027-01-01T15:52:00-06:00",
+ "updated_label": "Friday, January 1, 2027 \u2014 the 3 PM hour (Central)",
+ "duration_label": "3 minutes 44 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Six years after treatment began, patients whose cancer of the nasopharynx had returned or spread were living a median of nearly five and a half years when an immune medicine joined their chemotherapy \u2014 almost twice as long as chemotherapy alone gave them.",
+   "title": "Georgia rang in the new year by giving the Black Sea's last natural sturgeon nursery a reserve of its own, and the oldest fish in the river a guarded place to spawn.",
    "host": "Trevor",
-   "start": 68
+   "start": 66
   },
   {
-   "title": "A great university has widened its door: from this autumn, Chicago will charge no tuition to students whose families earn up to a quarter of a million dollars.",
+   "title": "Fifteen students from one Irish school are carrying nine science projects to the national exhibition in Dublin next week \u2014 the largest team that school has ever sent.",
    "host": "Isabella",
-   "start": 124
+   "start": 116
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 175
+   "start": 178
   }
  ]
 }
