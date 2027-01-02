@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02T04:52:00-06:00",
- "updated_label": "Saturday, January 2, 2027 \u2014 the 4 AM hour (Central)",
- "duration_label": "3 minutes 40 seconds",
+ "updated": "2027-01-02T05:52:00-06:00",
+ "updated_label": "Saturday, January 2, 2027 \u2014 the 5 AM hour (Central)",
+ "duration_label": "3 minutes 28 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,22 +13,22 @@
   {
    "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "For the first time in eighty-one years, a woman leads the United Nations, and her first act in office was to plead for a month of quiet guns in Congo so that aid could reach the people hiding from the war.",
+   "title": "Off the Guangdong coast, a machine drank seawater for eighty straight hours and gave back sixteen thousand cubic metres of pure hydrogen, with no desalination plant in between.",
    "host": "Trevor",
-   "start": 67
+   "start": 63
   },
   {
-   "title": "A satellite built to survey all the world's waters has found 5,166 breaks in its rivers that no map had ever recorded, and now the people who protect rivers finally know where the obstacles stand.",
+   "title": "At Yale, one tunable translator now lets quantum machines that speak at many different microwave pitches all talk down the same strand of optical fibre.",
    "host": "Isabella",
-   "start": 114
+   "start": 113
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 170
+   "start": 164
   }
  ]
 }
