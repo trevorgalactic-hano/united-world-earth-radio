@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02T10:52:00-06:00",
- "updated_label": "Saturday, January 2, 2027 \u2014 the 10 AM hour (Central)",
- "duration_label": "3 minutes 20 seconds",
+ "updated": "2027-01-02T11:52:00-06:00",
+ "updated_label": "Saturday, January 2, 2027 \u2014 the 11 AM hour (Central)",
+ "duration_label": "3 minutes 8 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "A Minnesota Santa offered his friend a kidney, learned they were no match, and gave it to a stranger anyway \u2014 and that one gift has now carried life to two people, including a four-year-old boy.",
+   "title": "For the thirty-ninth year running, one Texas woman set a table for her whole town, and about seven hundred neighbours sat down to eat, including the ones who could not come to her.",
    "host": "Trevor",
-   "start": 59
+   "start": 61
   },
   {
-   "title": "A brain implant built to restore speech has learned to listen for meaning itself, and in its first test it picked the very sentence a man with ALS intended out of more than a hundred thousand choices.",
+   "title": "Seventeen volunteers left their New Year's Eve behind, climbed into the snow on Ben Lui, and brought two stranded young walkers home before the midnight bells.",
    "host": "Isabella",
-   "start": 107
+   "start": 105
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 156
+   "start": 146
   }
  ]
 }
