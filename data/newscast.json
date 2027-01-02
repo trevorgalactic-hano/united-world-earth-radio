@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02T02:52:00-06:00",
- "updated_label": "Saturday, January 2, 2027 — the 2 AM hour (Central)",
- "duration_label": "4 minutes 44 seconds",
+ "updated": "2027-01-02T03:52:00-06:00",
+ "updated_label": "Saturday, January 2, 2027 — the 3 AM hour (Central)",
+ "duration_label": "3 minutes 34 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,32 +13,22 @@
   {
    "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "In Accra, the clothes nobody wanted are being pressed into boards that quiet rooms and sing: a trader's dead stock now earns her money twice, and almost nothing has to be burned or buried.",
+   "title": "A billion worn-out tires a year may have found honest work at last: Swedish researchers have washed the sulfur out of tire carbon until it is clean enough to help make steel.",
    "host": "Trevor",
-   "start": 64
+   "start": 65
   },
   {
-   "title": "Florida is opening a new governorship with work gloves instead of confetti: today, in all sixty-seven counties, an official Day of Service sends volunteers to build homes, pack food and look after veterans and seniors.",
+   "title": "Eighty thousand electrons at once: an Indian-led team, working with American partners, has taught the world's largest computers to simulate magnetic materials at a scale that was out of reach until now.",
    "host": "Isabella",
-   "start": 112
-  },
-  {
-   "title": "New York rang in 2027 by raising the value of time at home with family: paid family leave now reaches higher for every covered worker, and construction hands who move from job to job can finally qualify for it too.",
-   "host": "Trevor",
-   "start": 159
-  },
-  {
-   "title": "Eight Houston families lost their homes on Christmas morning, and by New Year's Eve their neighbours, their sheriff's office and their city council had put beds under their children, food on their tables and a whole street's worth of help at their doors.",
-   "host": "Isabella",
-   "start": 202
+   "start": 113
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 245
+   "start": 166
   }
  ]
 }
