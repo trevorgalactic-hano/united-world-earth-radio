@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02T08:52:00-06:00",
- "updated_label": "Saturday, January 2, 2027 \u2014 the 8 AM hour (Central)",
- "duration_label": "4 minutes 14 seconds",
+ "updated": "2027-01-02T09:52:00-06:00",
+ "updated_label": "Saturday, January 2, 2027 \u2014 the 9 AM hour (Central)",
+ "duration_label": "3 minutes 17 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,24 +16,19 @@
    "start": 22
   },
   {
-   "title": "This Saturday morning I am seeing help arrive on time in North Charleston, a storm-postponed beach clean go ahead in Cornwall, a teenager pay the parking for more than a thousand cancer patients, and a rock tour turn every ticket into medicine and meals.",
+   "title": "When the snow sealed the roads in Kashmir, the rescue began at people's front doors: homes, mosques, and hotel kitchens opened to thousands of stranded strangers, free of charge.",
    "host": "Trevor",
-   "start": 62
+   "start": 58
   },
   {
-   "title": "Six new radar eyes are circling Italy tonight, able to watch a hillside creep a few millimetres a month through cloud and darkness, so a town can be warned while warning still helps.",
+   "title": "Fifteen days of digging in Himalayan soil turned up nine earthworm species no scientist had ever named, each one known, so far, from a single hillside.",
    "host": "Isabella",
-   "start": 115
-  },
-  {
-   "title": "In Miramichi, the new year began by naming nine neighbours who have unlocked halls, run canteens, and driven friends to appointments for as long as fifty years, and by saying thank you out loud.",
-   "host": "Trevor",
-   "start": 168
+   "start": 109
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 217
+   "start": 158
   }
  ]
 }
