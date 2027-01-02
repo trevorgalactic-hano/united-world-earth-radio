@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T20:52:00-06:00",
- "updated_label": "Friday, January 1, 2027 — the 8 PM hour (Central)",
- "duration_label": "4 minutes 50 seconds",
+ "updated": "2027-01-01T21:52:00-06:00",
+ "updated_label": "Friday, January 1, 2027 — the 9 PM hour (Central)",
+ "duration_label": "3 minutes 14 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -13,27 +13,22 @@
   {
    "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "This Friday evening I am seeing a silent church organ sing again, a Maine town run on neighbour power, a home for two hundred rescued animals, and volunteer drivers carry neighbours to the doctor.",
-   "host": "Isabella",
-   "start": 71
-  },
-  {
-   "title": "A new antibiotic pairing beat a standard hospital drug by twenty points in a nine-country trial.",
+   "title": "Five researchers in India have built a medicine carrier that shields its cargo through the stomach, opens only in the intestine, and glows so scientists can follow it.",
    "host": "Trevor",
-   "start": 132
+   "start": 58
   },
   {
-   "title": "Hamilton, Montana, has public ice again for the first time since the 1990s, and the rink its neighbours paid for is free to every skater, every day.",
+   "title": "Two swans who each nearly died alone, one against a campervan and one in a farm slurry pit, healed side by side in Somerset and were set free together.",
    "host": "Isabella",
-   "start": 193
+   "start": 107
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 244
+   "start": 152
   }
  ]
 }
