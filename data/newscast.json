@@ -1,34 +1,44 @@
 {
- "updated": "2027-01-02T00:52:00-06:00",
- "updated_label": "Saturday, January 2, 2027 \u2014 the 12 AM hour (Central)",
- "duration_label": "3 minutes 30 seconds",
+ "updated": "2027-01-02T02:52:00-06:00",
+ "updated_label": "Saturday, January 2, 2027 — the 2 AM hour (Central)",
+ "duration_label": "4 minutes 44 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome \u2014 the hour's headlines",
+   "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "Kidney stones, stiffening heart valves and worrying breast lumps all begin the same quiet way, and researchers have now mapped that shared first step, which means one discovery could one day help doctors stop all three.",
+   "title": "In Accra, the clothes nobody wanted are being pressed into boards that quiet rooms and sing: a trader's dead stock now earns her money twice, and almost nothing has to be burned or buried.",
    "host": "Trevor",
    "start": 64
   },
   {
-   "title": "Every hit a San Francisco outfielder collected last season carried a promise with it, and this week the promise arrived in Seoul as support for children learning to move, play and heal.",
+   "title": "Florida is opening a new governorship with work gloves instead of confetti: today, in all sixty-seven counties, an official Day of Service sends volunteers to build homes, pack food and look after veterans and seniors.",
    "host": "Isabella",
-   "start": 117
+   "start": 112
+  },
+  {
+   "title": "New York rang in 2027 by raising the value of time at home with family: paid family leave now reaches higher for every covered worker, and construction hands who move from job to job can finally qualify for it too.",
+   "host": "Trevor",
+   "start": 159
+  },
+  {
+   "title": "Eight Houston families lost their homes on Christmas morning, and by New Year's Eve their neighbours, their sheriff's office and their city council had put beds under their children, food on their tables and a whole street's worth of help at their doors.",
+   "host": "Isabella",
+   "start": 202
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 165
+   "start": 245
   }
  ]
 }
