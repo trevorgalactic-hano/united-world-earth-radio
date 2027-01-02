@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T21:52:00-06:00",
- "updated_label": "Friday, January 1, 2027 — the 9 PM hour (Central)",
- "duration_label": "3 minutes 14 seconds",
+ "updated": "2027-01-01T22:52:00-06:00",
+ "updated_label": "Friday, January 1, 2027 — the 10 PM hour (Central)",
+ "duration_label": "3 minutes 10 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 22
   },
   {
-   "title": "Five researchers in India have built a medicine carrier that shields its cargo through the stomach, opens only in the intestine, and glows so scientists can follow it.",
+   "title": "After two years of bipartisan work, America has a new NASA law again, pointing the space agency back to the Moon and keeping its great station flying to 2032.",
    "host": "Trevor",
-   "start": 58
+   "start": 59
   },
   {
-   "title": "Two swans who each nearly died alone, one against a campervan and one in a farm slurry pit, healed side by side in Somerset and were set free together.",
+   "title": "A sailboat built by North Carolina middle schoolers has crossed the whole Atlantic Ocean alone and come ashore in England, carrying friendship as its only cargo.",
    "host": "Isabella",
-   "start": 107
+   "start": 109
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 152
+   "start": 153
   }
  ]
 }
