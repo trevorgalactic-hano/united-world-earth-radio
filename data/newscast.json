@@ -1,34 +1,39 @@
 {
- "updated": "2027-01-01T19:52:00-06:00",
- "updated_label": "Friday, January 1, 2027 \u2014 the 7 PM hour (Central)",
- "duration_label": "3 minutes 13 seconds",
+ "updated": "2027-01-01T20:52:00-06:00",
+ "updated_label": "Friday, January 1, 2027 — the 8 PM hour (Central)",
+ "duration_label": "4 minutes 50 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome \u2014 the hour's headlines",
+   "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 21
+   "start": 23
   },
   {
-   "title": "A mother of four gave her kidney to a four-year-old she had met only hours before, and a little girl who lived on dialysis six days a week no longer needs the machine.",
-   "host": "Trevor",
-   "start": 61
-  },
-  {
-   "title": "From this new year, most American health plans must cover the cervical cancer test a woman collects herself, in private, with nothing charged to her.",
+   "title": "This Friday evening I am seeing a silent church organ sing again, a Maine town run on neighbour power, a home for two hundred rescued animals, and volunteer drivers carry neighbours to the doctor.",
    "host": "Isabella",
-   "start": 105
+   "start": 71
+  },
+  {
+   "title": "A new antibiotic pairing beat a standard hospital drug by twenty points in a nine-country trial.",
+   "host": "Trevor",
+   "start": 132
+  },
+  {
+   "title": "Hamilton, Montana, has public ice again for the first time since the 1990s, and the rink its neighbours paid for is free to every skater, every day.",
+   "host": "Isabella",
+   "start": 193
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 149
+   "start": 244
   }
  ]
 }
