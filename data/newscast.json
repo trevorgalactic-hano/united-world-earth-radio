@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T18:52:00-06:00",
- "updated_label": "Friday, January 1, 2027 \u2014 the 6 PM hour (Central)",
- "duration_label": "3 minutes 23 seconds",
+ "updated": "2027-01-01T19:52:00-06:00",
+ "updated_label": "Friday, January 1, 2027 \u2014 the 7 PM hour (Central)",
+ "duration_label": "3 minutes 13 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "Rome started 2027 by throwing open its museums, theatres and squares to everyone at no charge \u2014 more than 120 celebrations of art in a single day.",
+   "title": "A mother of four gave her kidney to a four-year-old she had met only hours before, and a little girl who lived on dialysis six days a week no longer needs the machine.",
    "host": "Trevor",
-   "start": 60
+   "start": 61
   },
   {
-   "title": "In Hartford County, volunteers and officers together put five thousand turkeys on family tables this holiday season, because a meal shared is a neighbourhood held together.",
+   "title": "From this new year, most American health plans must cover the cervical cancer test a woman collects herself, in private, with nothing charged to her.",
    "host": "Isabella",
-   "start": 108
+   "start": 105
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 157
+   "start": 149
   }
  ]
 }
