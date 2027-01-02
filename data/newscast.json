@@ -1,34 +1,39 @@
 {
- "updated": "2027-01-02T07:52:00-06:00",
- "updated_label": "Saturday, January 2, 2027 — the 7 AM hour (Central)",
- "duration_label": "3 minutes 13 seconds",
+ "updated": "2027-01-02T08:52:00-06:00",
+ "updated_label": "Saturday, January 2, 2027 \u2014 the 8 AM hour (Central)",
+ "duration_label": "4 minutes 14 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
   {
-   "title": "Station jingle — HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
+   "title": "Station jingle \u2014 HANO T, with Trevor Charles Nelson & Isabella Mary Nelson",
    "host": "Trevor & Isabella",
    "start": 0
   },
   {
-   "title": "Welcome — the hour's headlines",
+   "title": "Welcome \u2014 the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 23
+   "start": 22
   },
   {
-   "title": "On an English beach, the Christmas tree a family took down in January goes back to work in February, buried in the sand, where its branches have grown a town's sea wall ninety metres wider.",
+   "title": "This Saturday morning I am seeing help arrive on time in North Charleston, a storm-postponed beach clean go ahead in Cornwall, a teenager pay the parking for more than a thousand cancer patients, and a rock tour turn every ticket into medicine and meals.",
    "host": "Trevor",
-   "start": 64
+   "start": 62
   },
   {
-   "title": "At dawn on Saturday, more than four hundred volunteers spread across Nepal's lakes and marshes to count waterbirds one flock at a time, because a country cannot protect what it has not counted.",
+   "title": "Six new radar eyes are circling Italy tonight, able to watch a hillside creep a few millimetres a month through cloud and darkness, so a town can be warned while warning still helps.",
    "host": "Isabella",
-   "start": 105
+   "start": 115
+  },
+  {
+   "title": "In Miramichi, the new year began by naming nine neighbours who have unlocked halls, run canteens, and driven friends to appointments for as long as fifty years, and by saying thank you out loud.",
+   "host": "Trevor",
+   "start": 168
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 152
+   "start": 217
   }
  ]
 }
