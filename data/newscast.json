@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T22:52:00-06:00",
- "updated_label": "Friday, January 1, 2027 — the 10 PM hour (Central)",
+ "updated": "2027-01-01T23:52:00-06:00",
+ "updated_label": "Friday, January 1, 2027 — the 11 PM hour (Central)",
  "duration_label": "3 minutes 10 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
@@ -13,22 +13,22 @@
   {
    "title": "Welcome — the hour's headlines",
    "host": "Trevor & Isabella",
-   "start": 22
+   "start": 21
   },
   {
-   "title": "After two years of bipartisan work, America has a new NASA law again, pointing the space agency back to the Moon and keeping its great station flying to 2032.",
+   "title": "California is putting real public money behind quantum computing, and the new center in San Diego is built to share the machines with students and researchers across the whole state.",
    "host": "Trevor",
-   "start": 59
+   "start": 61
   },
   {
-   "title": "A sailboat built by North Carolina middle schoolers has crossed the whole Atlantic Ocean alone and come ashore in England, carrying friendship as its only cargo.",
+   "title": "California has just closed the biggest clean-energy year in its history, adding more than eight thousand megawatts to its grid while its batteries quietly grew from almost nothing to one of the largest fleets on Earth.",
    "host": "Isabella",
-   "start": 109
+   "start": 106
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 153
+   "start": 148
   }
  ]
 }
