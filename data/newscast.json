@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02T05:52:00-06:00",
- "updated_label": "Saturday, January 2, 2027 \u2014 the 5 AM hour (Central)",
- "duration_label": "3 minutes 28 seconds",
+ "updated": "2027-01-02T06:52:00-06:00",
+ "updated_label": "Saturday, January 2, 2027 \u2014 the 6 AM hour (Central)",
+ "duration_label": "3 minutes 23 seconds",
  "file": "audio/newscast-latest.mp3",
  "hosts": "Trevor & Isabella Nelson AI",
  "segments": [
@@ -16,19 +16,19 @@
    "start": 21
   },
   {
-   "title": "Off the Guangdong coast, a machine drank seawater for eighty straight hours and gave back sixteen thousand cubic metres of pure hydrogen, with no desalination plant in between.",
+   "title": "In Tulsa, a person with nowhere to turn at two in the morning can now press one button and find a volunteer awake on the other side of a screen, ready to open a locker of help.",
    "host": "Trevor",
-   "start": 63
+   "start": 65
   },
   {
-   "title": "At Yale, one tunable translator now lets quantum machines that speak at many different microwave pitches all talk down the same strand of optical fibre.",
+   "title": "On a Japanese island a thousand kilometres from the mainland, a pigeon found nowhere else on Earth climbed from fewer than eighty birds to nearly a thousand adults once people removed the cats humans had brought.",
    "host": "Isabella",
-   "start": 113
+   "start": 110
   },
   {
    "title": "The lesson of the hour, and farewell until the next",
    "host": "Trevor & Isabella",
-   "start": 164
+   "start": 159
   }
  ]
 }
